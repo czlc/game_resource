@@ -24,6 +24,13 @@
       "asset_id": "nature_lite/branch_001",
       "name": "branch_001",
       "display_name": "树枝",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "棕色",
+        "森林"
+      ],
       "category": "Nature/Wood",
       "source": "source/model/LowPolyNaturePackLite/models/branch01.fbx",
       "dimensions": [
@@ -40,6 +47,14 @@
       "asset_id": "nature_lite/berry_bush_blue",
       "name": "berry_bush_blue",
       "display_name": "蓝莓灌木",
+      "keywords": [
+        "灌木",
+        "浆果",
+        "蓝莓",
+        "树丛",
+        "绿色",
+        "蓝色"
+      ],
       "category": "Nature/Bush",
       "source": "source/model/LowPolyNaturePackLite/models/bush_berries_blue.fbx",
       "dimensions": [
@@ -56,6 +71,13 @@
       "asset_id": "nature_lite/berry_bush_empty",
       "name": "berry_bush_empty",
       "display_name": "无果灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "草丛",
+        "绿色",
+        "森林"
+      ],
       "category": "Nature/Bush",
       "source": "source/model/LowPolyNaturePackLite/models/bush_berries_empty.fbx",
       "dimensions": [
@@ -72,6 +94,14 @@
       "asset_id": "nature_lite/berry_bush_red",
       "name": "berry_bush_red",
       "display_name": "红莓灌木",
+      "keywords": [
+        "灌木",
+        "浆果",
+        "红莓",
+        "野果",
+        "绿色",
+        "红色"
+      ],
       "category": "Nature/Bush",
       "source": "source/model/LowPolyNaturePackLite/models/bush_berries_red.fbx",
       "dimensions": [
@@ -88,6 +118,14 @@
       "asset_id": "nature_lite/dead_tree_001",
       "name": "dead_tree_001",
       "display_name": "枯树 01",
+      "keywords": [
+        "枯树",
+        "干树",
+        "死树",
+        "树干",
+        "棕色",
+        "荒野"
+      ],
       "category": "Nature/Tree",
       "source": "source/model/LowPolyNaturePackLite/models/dead_tree.fbx",
       "dimensions": [
@@ -104,6 +142,14 @@
       "asset_id": "nature_lite/wood_fence_001",
       "name": "wood_fence_001",
       "display_name": "木栅栏",
+      "keywords": [
+        "栅栏",
+        "围栏",
+        "篱笆",
+        "木头",
+        "棕色",
+        "护栏"
+      ],
       "category": "Prop/Fence",
       "source": "source/model/LowPolyNaturePackLite/models/fence.fbx",
       "dimensions": [
@@ -120,6 +166,14 @@
       "asset_id": "nature_lite/flower_orange",
       "name": "flower_orange",
       "display_name": "橙花",
+      "keywords": [
+        "花",
+        "小花",
+        "花朵",
+        "野花",
+        "橙色",
+        "草地"
+      ],
       "category": "Nature/Flower",
       "source": "source/model/LowPolyNaturePackLite/models/flower02_orange.fbx",
       "dimensions": [
@@ -136,6 +190,14 @@
       "asset_id": "nature_lite/flower_pink",
       "name": "flower_pink",
       "display_name": "粉花",
+      "keywords": [
+        "花",
+        "小花",
+        "花朵",
+        "野花",
+        "粉色",
+        "草地"
+      ],
       "category": "Nature/Flower",
       "source": "source/model/LowPolyNaturePackLite/models/flower02_pink.fbx",
       "dimensions": [
@@ -152,6 +214,14 @@
       "asset_id": "nature_lite/flower_yellow",
       "name": "flower_yellow",
       "display_name": "黄花",
+      "keywords": [
+        "花",
+        "小花",
+        "花朵",
+        "野花",
+        "黄色",
+        "草地"
+      ],
       "category": "Nature/Flower",
       "source": "source/model/LowPolyNaturePackLite/models/flower02_yellow.fbx",
       "dimensions": [
@@ -168,6 +238,14 @@
       "asset_id": "nature_lite/grass_001",
       "name": "grass_001",
       "display_name": "草丛 01",
+      "keywords": [
+        "草",
+        "杂草",
+        "草丛",
+        "青草",
+        "绿色",
+        "草地"
+      ],
       "category": "Nature/Grass",
       "source": "source/model/LowPolyNaturePackLite/models/grass01.fbx",
       "dimensions": [
@@ -184,6 +262,14 @@
       "asset_id": "nature_lite/grass_002",
       "name": "grass_002",
       "display_name": "草丛 02",
+      "keywords": [
+        "草",
+        "青草",
+        "小草",
+        "草叶",
+        "绿色",
+        "草地"
+      ],
       "category": "Nature/Grass",
       "source": "source/model/LowPolyNaturePackLite/models/grass03.fbx",
       "dimensions": [
@@ -200,6 +286,14 @@
       "asset_id": "nature_lite/grass_patch_001",
       "name": "grass_patch_001",
       "display_name": "成片草丛",
+      "keywords": [
+        "草丛",
+        "野草",
+        "茂密",
+        "青草",
+        "绿色",
+        "草地"
+      ],
       "category": "Nature/Grass",
       "source": "source/model/LowPolyNaturePackLite/models/grass_array01.fbx",
       "dimensions": [
@@ -216,6 +310,13 @@
       "asset_id": "nature_lite/wide_mushroom_brown",
       "name": "wide_mushroom_brown",
       "display_name": "宽帽棕蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌子",
+        "香菇",
+        "棕色",
+        "森林"
+      ],
       "category": "Nature/Mushroom",
       "source": "source/model/LowPolyNaturePackLite/models/hat_mushroom_brown.fbx",
       "dimensions": [
@@ -232,6 +333,14 @@
       "asset_id": "nature_lite/wide_mushroom_red",
       "name": "wide_mushroom_red",
       "display_name": "宽帽红蘑菇",
+      "keywords": [
+        "蘑菇",
+        "红蘑菇",
+        "毒蘑菇",
+        "菌子",
+        "红色",
+        "森林"
+      ],
       "category": "Nature/Mushroom",
       "source": "source/model/LowPolyNaturePackLite/models/hat_mushroom_red.fbx",
       "dimensions": [
@@ -248,6 +357,14 @@
       "asset_id": "nature_lite/hills_001",
       "name": "hills_001",
       "display_name": "丘陵 01",
+      "keywords": [
+        "丘陵",
+        "草地",
+        "地形",
+        "山坡",
+        "绿色",
+        "地表"
+      ],
       "category": "Nature/Terrain",
       "source": "source/model/LowPolyNaturePackLite/models/hills01.fbx",
       "dimensions": [
@@ -264,6 +381,14 @@
       "asset_id": "nature_lite/hills_002",
       "name": "hills_002",
       "display_name": "丘陵 02",
+      "keywords": [
+        "草地",
+        "丘陵",
+        "缓坡",
+        "地形",
+        "绿色",
+        "地表"
+      ],
       "category": "Nature/Terrain",
       "source": "source/model/LowPolyNaturePackLite/models/hills02.fbx",
       "dimensions": [
@@ -280,6 +405,14 @@
       "asset_id": "nature_lite/log_001",
       "name": "log_001",
       "display_name": "原木",
+      "keywords": [
+        "原木",
+        "倒木",
+        "木头",
+        "树干",
+        "空心木",
+        "棕色"
+      ],
       "category": "Nature/Wood",
       "source": "source/model/LowPolyNaturePackLite/models/log.fbx",
       "dimensions": [
@@ -296,6 +429,15 @@
       "asset_id": "nature_lite/mountain_001",
       "name": "mountain_001",
       "display_name": "山体",
+      "keywords": [
+        "山",
+        "山峰",
+        "雪山",
+        "山脉",
+        "地形",
+        "灰色",
+        "白色"
+      ],
       "category": "Nature/Terrain",
       "source": "source/model/LowPolyNaturePackLite/models/mountain01.fbx",
       "dimensions": [
@@ -312,6 +454,13 @@
       "asset_id": "nature_lite/mushroom_brown",
       "name": "mushroom_brown",
       "display_name": "棕蘑菇",
+      "keywords": [
+        "蘑菇",
+        "小蘑菇",
+        "菌子",
+        "棕色",
+        "森林"
+      ],
       "category": "Nature/Mushroom",
       "source": "source/model/LowPolyNaturePackLite/models/mushrooom01_brown.fbx",
       "dimensions": [
@@ -328,6 +477,14 @@
       "asset_id": "nature_lite/mushroom_red",
       "name": "mushroom_red",
       "display_name": "红蘑菇",
+      "keywords": [
+        "蘑菇",
+        "红蘑菇",
+        "毒蘑菇",
+        "小蘑菇",
+        "红色",
+        "森林"
+      ],
       "category": "Nature/Mushroom",
       "source": "source/model/LowPolyNaturePackLite/models/mushrooom01_red.fbx",
       "dimensions": [
@@ -344,6 +501,14 @@
       "asset_id": "nature_lite/pine_tree_001",
       "name": "pine_tree_001",
       "display_name": "松树",
+      "keywords": [
+        "松树",
+        "针叶树",
+        "冷杉",
+        "大树",
+        "森林",
+        "绿色"
+      ],
       "category": "Nature/Tree",
       "source": "source/model/LowPolyNaturePackLite/models/pine01.fbx",
       "dimensions": [
@@ -360,6 +525,14 @@
       "asset_id": "nature_lite/plant_001",
       "name": "plant_001",
       "display_name": "植物",
+      "keywords": [
+        "植物",
+        "绿植",
+        "树苗",
+        "枝叶",
+        "绿色",
+        "森林"
+      ],
       "category": "Nature/Plant",
       "source": "source/model/LowPolyNaturePackLite/models/plant02.fbx",
       "dimensions": [
@@ -376,6 +549,13 @@
       "asset_id": "nature_lite/rock_001",
       "name": "rock_001",
       "display_name": "岩石 01",
+      "keywords": [
+        "岩石",
+        "石头",
+        "巨石",
+        "石堆",
+        "灰色"
+      ],
       "category": "Nature/Rock",
       "source": "source/model/LowPolyNaturePackLite/models/rock.fbx",
       "dimensions": [
@@ -392,6 +572,13 @@
       "asset_id": "nature_lite/rock_002",
       "name": "rock_002",
       "display_name": "岩石 02",
+      "keywords": [
+        "巨石",
+        "大石头",
+        "岩石",
+        "石头",
+        "灰色"
+      ],
       "category": "Nature/Rock",
       "source": "source/model/LowPolyNaturePackLite/models/rock_big01.fbx",
       "dimensions": [
@@ -408,6 +595,13 @@
       "asset_id": "nature_lite/bush_001",
       "name": "bush_001",
       "display_name": "灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "圆灌木",
+        "绿色",
+        "森林"
+      ],
       "category": "Nature/Bush",
       "source": "source/model/LowPolyNaturePackLite/models/simple_bush.fbx",
       "dimensions": [
@@ -424,6 +618,13 @@
       "asset_id": "nature_lite/stone_001",
       "name": "stone_001",
       "display_name": "石块",
+      "keywords": [
+        "石块",
+        "石头",
+        "岩石",
+        "石墩",
+        "灰色"
+      ],
       "category": "Nature/Rock",
       "source": "source/model/LowPolyNaturePackLite/models/stone01.fbx",
       "dimensions": [
@@ -440,7 +641,15 @@
       "asset_id": "nature_lite/tent_blue",
       "name": "tent_blue",
       "display_name": "蓝帐篷",
-      "category": "Prop/Camping",
+      "keywords": [
+        "帐篷",
+        "露营",
+        "营地",
+        "野营",
+        "蓝色",
+        "户外"
+      ],
+      "category": "Prop/Decor",
       "source": "source/model/LowPolyNaturePackLite/models/tent_blue.fbx",
       "dimensions": [
         12.936,
@@ -456,7 +665,15 @@
       "asset_id": "nature_lite/tent_red",
       "name": "tent_red",
       "display_name": "红帐篷",
-      "category": "Prop/Camping",
+      "keywords": [
+        "帐篷",
+        "露营",
+        "营地",
+        "野营",
+        "红色",
+        "户外"
+      ],
+      "category": "Prop/Decor",
       "source": "source/model/LowPolyNaturePackLite/models/tent_red.fbx",
       "dimensions": [
         12.936,
@@ -472,6 +689,14 @@
       "asset_id": "nature_lite/ground_tile_001",
       "name": "ground_tile_001",
       "display_name": "平面地块",
+      "keywords": [
+        "草地",
+        "地块",
+        "坡地",
+        "地形",
+        "绿色",
+        "地表"
+      ],
       "category": "Nature/Terrain",
       "source": "source/model/LowPolyNaturePackLite/models/tile_flat.fbx",
       "dimensions": [
@@ -488,6 +713,14 @@
       "asset_id": "nature_lite/leaf_tree_001",
       "name": "leaf_tree_001",
       "display_name": "阔叶树",
+      "keywords": [
+        "大树",
+        "阔叶树",
+        "绿树",
+        "树冠",
+        "森林",
+        "绿色"
+      ],
       "category": "Nature/Tree",
       "source": "source/model/LowPolyNaturePackLite/models/tree01.fbx",
       "dimensions": [
@@ -504,6 +737,14 @@
       "asset_id": "nature_lite/dead_tree_002",
       "name": "dead_tree_002",
       "display_name": "枯树 02",
+      "keywords": [
+        "枯树",
+        "干树",
+        "死树",
+        "断枝",
+        "棕色",
+        "荒野"
+      ],
       "category": "Nature/Tree",
       "source": "source/model/LowPolyNaturePackLite/models/tree_dead01.fbx",
       "dimensions": [

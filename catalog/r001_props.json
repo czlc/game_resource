@@ -42,7 +42,7 @@
         "小猫",
         "小龙"
       ],
-      "category": "Prop/Interactive",
+      "category": "Gameplay/Interactive",
       "source": "source/model/r001/PetFollowerSelector.fbx",
       "dimensions": [
         5.718,
@@ -69,7 +69,7 @@
         "跑门",
         "弧形墙"
       ],
-      "category": "Platformer/Obstacle",
+      "category": "Gameplay/Obstacle",
       "source": "source/model/r001/Wave.fbx",
       "dimensions": [
         60.0,

@@ -31,9 +31,9 @@ for p in [S_EXPORT, S_MODEL / 'previews']:
 
 # Source object -> (name, Chinese name, category, keywords). Names never change once published.
 names = {
- 'boat':          ('rowboat_001', '小划艇', 'Prop/Boat', ['船', '小船', '划艇', '木船', '渔船', '水上']),
- 'boat2':         ('fishing_boat_001', '带篷渔船', 'Prop/Boat', ['船', '渔船', '木船', '篷', '遮阳', '水上', '捕鱼']),
- 'boat3':         ('fishing_boat_002', '双桨木船', 'Prop/Boat', ['船', '木船', '划艇', '船桨', '水上', '捕鱼']),
+ 'boat':          ('rowboat_001', '小划艇', 'Prop/Vehicle', ['船', '小船', '划艇', '木船', '渔船', '水上']),
+ 'boat2':         ('fishing_boat_001', '带篷渔船', 'Prop/Vehicle', ['船', '渔船', '木船', '篷', '遮阳', '水上', '捕鱼']),
+ 'boat3':         ('fishing_boat_002', '双桨木船', 'Prop/Vehicle', ['船', '木船', '划艇', '船桨', '水上', '捕鱼']),
  'fence':         ('wood_fence_001', '木栅栏', 'Prop/Fence', ['栅栏', '围栏', '篱笆', '木头', '护栏']),
  'fence2':        ('wood_fence_002', '木栅栏 02', 'Prop/Fence', ['栅栏', '围栏', '篱笆', '木头', '护栏']),
  'fence_post':    ('fence_post_001', '栏杆桩', 'Prop/Fence', ['桩', '木桩', '柱子', '栏杆', '码头']),
@@ -41,10 +41,10 @@ names = {
  'fence_rope2':   ('rope_fence_002', '绳索栏杆 中', 'Prop/Fence', ['绳子', '绳索', '栏杆', '码头', '围栏']),
  'fence_rope3':   ('rope_fence_003', '绳索栏杆 长', 'Prop/Fence', ['绳子', '绳索', '栏杆', '码头', '围栏']),
  'fishing_cabin': ('fishing_cabin_001', '渔屋', 'Building/House', ['房子', '小屋', '木屋', '渔村', '建筑', '海边']),
- 'net':           ('fishing_net_001', '渔网架', 'Prop/Fishing', ['渔网', '网', '捕鱼', '晾网', '渔村']),
- 'platform':      ('pier_001', '码头平台 01', 'Building/Pier', ['码头', '栈桥', '木平台', '海边', '水上']),
- 'platform2':     ('pier_002', '斜坡码头', 'Building/Pier', ['码头', '栈桥', '斜坡', '坡道', '海边', '水上']),
- 'platfrom3':     ('pier_deck_001', '码头木板', 'Building/Pier', ['码头', '木板', '地板', '栈桥', '平台']),
+ 'net':           ('fishing_net_001', '渔网架', 'Prop/Decor', ['渔网', '网', '捕鱼', '晾网', '渔村']),
+ 'platform':      ('pier_001', '码头平台 01', 'Building/Structure', ['码头', '栈桥', '木平台', '海边', '水上']),
+ 'platform2':     ('pier_002', '斜坡码头', 'Building/Structure', ['码头', '栈桥', '斜坡', '坡道', '海边', '水上']),
+ 'platfrom3':     ('pier_deck_001', '码头木板', 'Building/Structure', ['码头', '木板', '地板', '栈桥', '平台']),
 }
 assert len({n[0] for n in names.values()}) == len(names), 'Duplicate names'
 assert all(len(n[3]) >= 3 for n in names.values()), 'At least 3 keywords per asset'

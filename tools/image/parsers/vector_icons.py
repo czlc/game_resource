@@ -17,12 +17,17 @@ from publish import publish
 from build_browse import build
 
 PACK = 'vector_icons'
-SOURCE = 'source/icon/vector-icon-pack.zip'
-CONFIG = ROOT / 'tools/icon/packs/vector_icons.json'
+SOURCE = 'source/image/vector-icon-pack.zip'
+CONFIG = ROOT / 'tools/image/packs/vector_icons.json'
 LEXICON = Path(__file__).with_name('vector_icons_words.json')
-CATEGORIES = dict(zip(
-    ['Clothing','Currency','General','Holiday','Items','Materials','Music','Nature','Player','Shapes','Sports','Technology','Tools','Town & City','Transport','UI','Weapons','_THANK YOU'],
-    ['服饰装备','货币宝石','游戏功能','节日装饰','物品道具','制作材料','乐器','自然','角色动作','几何形状','体育健身','电子设备','生活工具','城镇设施','交通移动','界面操作','武器防具','货币宝石']))
+CATEGORIES = {
+    'Clothing': 'Icon/Clothing', 'Currency': 'Icon/Currency', 'General': 'Icon/General',
+    'Holiday': 'Icon/Holiday', 'Items': 'Icon/Item', 'Materials': 'Icon/Material',
+    'Music': 'Icon/Music', 'Nature': 'Icon/Nature', 'Player': 'Icon/Player',
+    'Shapes': 'Icon/Shape', 'Sports': 'Icon/Sport', 'Technology': 'Icon/Tech',
+    'Tools': 'Icon/Tool', 'Town & City': 'Icon/Town', 'Transport': 'Icon/Transport',
+    'UI': 'Icon/UI', 'Weapons': 'Icon/Weapon', '_THANK YOU': 'Icon/Currency',
+}
 
 
 def digest(data):
@@ -152,16 +157,16 @@ def main():
             assets.append(dict(asset_id=f'{PACK}/{name}',name=name,display_name=label,keywords=keywords,
                 category=CATEGORIES[key.split('/')[0]],source=path,source_key=key,source_sha256=digest(raw),
                 source_variants=sorted(p for _,p in candidates),source_dimensions=original,padding_offset=list(offset),
-                preview=f'resource/icon/{PACK}/{name}.png', output=f'roblox/icon/{PACK}/{name}.png',
+                preview=f'resource/image/{PACK}/{name}.png', output=f'roblox/image/{PACK}/{name}.png',
                 dimensions=[side,side],style='outline',color_space='sRGB',colors=palette,
                 output_sha256=digest((output/f'{name}.png').read_bytes())))
-    catalog = dict(pack=PACK,kind='icon',title='描边彩色游戏图标',source=SOURCE,source_sha256=digest(archive_bytes),
-        tool='tools/icon/parsers/vector_icons.py',usage='在浏览页挑选 PNG，复制到游戏工程 core/res/assets/，由游戏上传；彩色版保持 ImageColor3 为白色。',
+    catalog = dict(pack=PACK,kind='image',title='描边彩色游戏图标',source=SOURCE,source_sha256=digest(archive_bytes),
+        tool='tools/image/parsers/vector_icons.py',usage='在浏览页挑选 PNG，复制到游戏工程 core/res/assets/，由游戏上传；彩色版保持 ImageColor3 为白色。',
         selection=dict(style='outline',colors='all',mask=False,size='largest_original',square='transparent_padding'),
         statistics=dict(selected=len(assets),size_variants_removed=sum(len(g)-1 for g in groups.values()),excluded=dict(excluded)),assets=assets)
     dump(stage/'catalog.json',catalog); dump(stage/'config.json',config)
     assert len(list(resource.glob('*.png')))==len(assets)==len(list(output.glob('*.png')))
-    publish(dirs=[(resource,ROOT/f'resource/icon/{PACK}'),(output,ROOT/f'roblox/icon/{PACK}')],
+    publish(dirs=[(resource,ROOT/f'resource/image/{PACK}'),(output,ROOT/f'roblox/image/{PACK}')],
             files=[(stage/'catalog.json',ROOT/f'catalog/{PACK}.json'),(stage/'config.json',CONFIG)])
     build()
     print(json.dumps(catalog['statistics']))

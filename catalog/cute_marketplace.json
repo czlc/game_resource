@@ -521,7 +521,7 @@
         "锤子",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 01.prefab",
       "dimensions": [
         5.361,
@@ -545,7 +545,7 @@
         "胡萝卜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 02.prefab",
       "dimensions": [
         2.992,
@@ -569,7 +569,7 @@
         "苹果",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 03.prefab",
       "dimensions": [
         2.463,
@@ -593,7 +593,7 @@
         "苹果",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 04.prefab",
       "dimensions": [
         2.533,
@@ -617,7 +617,7 @@
         "甜瓜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 05.prefab",
       "dimensions": [
         2.181,
@@ -641,7 +641,7 @@
         "土豆",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 06.prefab",
       "dimensions": [
         2.942,
@@ -665,7 +665,7 @@
         "绿瓜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 07.prefab",
       "dimensions": [
         2.942,
@@ -689,7 +689,7 @@
         "南瓜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 08.prefab",
       "dimensions": [
         2.942,
@@ -714,7 +714,7 @@
         "梨",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 09.prefab",
       "dimensions": [
         4.258,
@@ -738,7 +738,7 @@
         "番茄",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 10.prefab",
       "dimensions": [
         2.942,
@@ -762,7 +762,7 @@
         "鱼",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 11.prefab",
       "dimensions": [
         2.942,
@@ -786,7 +786,7 @@
         "鱼",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 12.prefab",
       "dimensions": [
         4.725,
@@ -810,7 +810,7 @@
         "鱼",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 13.prefab",
       "dimensions": [
         3.735,
@@ -835,7 +835,7 @@
         "甜瓜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 14.prefab",
       "dimensions": [
         5.493,
@@ -860,7 +860,7 @@
         "鱼",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 15.prefab",
       "dimensions": [
         6.343,
@@ -884,7 +884,7 @@
         "甜瓜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 16.prefab",
       "dimensions": [
         2.992,
@@ -908,7 +908,7 @@
         "肉",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 17.prefab",
       "dimensions": [
         4.258,
@@ -932,7 +932,7 @@
         "面包",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 18.prefab",
       "dimensions": [
         2.942,
@@ -956,7 +956,7 @@
         "面包",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 19.prefab",
       "dimensions": [
         2.942,
@@ -980,7 +980,7 @@
         "面包",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 20.prefab",
       "dimensions": [
         2.942,
@@ -1004,7 +1004,7 @@
         "剑",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 21.prefab",
       "dimensions": [
         4.787,
@@ -1028,7 +1028,7 @@
         "剑",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 22.prefab",
       "dimensions": [
         5.444,
@@ -1052,7 +1052,7 @@
         "绿瓜",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 23.prefab",
       "dimensions": [
         2.533,
@@ -1076,7 +1076,7 @@
         "肉",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 24.prefab",
       "dimensions": [
         2.942,
@@ -1101,7 +1101,7 @@
         "火钳",
         "组合"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 25.prefab",
       "dimensions": [
         4.258,
@@ -1900,7 +1900,7 @@
         "干草捆",
         "组合"
       ],
-      "category": "Prop/Farm",
+      "category": "Prop/Decor",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 01.prefab",
       "dimensions": [
         7.489,
@@ -1924,7 +1924,7 @@
         "干草捆",
         "组合"
       ],
-      "category": "Prop/Farm",
+      "category": "Prop/Decor",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 02.prefab",
       "dimensions": [
         7.123,
@@ -1948,7 +1948,7 @@
         "干草捆",
         "组合"
       ],
-      "category": "Prop/Farm",
+      "category": "Prop/Decor",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 03.prefab",
       "dimensions": [
         7.572,
@@ -1972,7 +1972,7 @@
         "干草捆",
         "组合"
       ],
-      "category": "Prop/Farm",
+      "category": "Prop/Decor",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 04.prefab",
       "dimensions": [
         7.588,
@@ -4364,7 +4364,7 @@
         "番茄",
         "组合"
       ],
-      "category": "Prop/Cart",
+      "category": "Prop/Vehicle",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 01.prefab",
       "dimensions": [
         6.332,
@@ -4388,7 +4388,7 @@
         "干草捆",
         "组合"
       ],
-      "category": "Prop/Cart",
+      "category": "Prop/Vehicle",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 02.prefab",
       "dimensions": [
         6.332,
@@ -4414,7 +4414,7 @@
         "锤子",
         "组合"
       ],
-      "category": "Prop/Cart",
+      "category": "Prop/Vehicle",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 03.prefab",
       "dimensions": [
         6.332,
@@ -4439,7 +4439,7 @@
         "鱼",
         "组合"
       ],
-      "category": "Prop/Cart",
+      "category": "Prop/Vehicle",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 04.prefab",
       "dimensions": [
         6.332,
@@ -4464,7 +4464,7 @@
         "绿瓜",
         "组合"
       ],
-      "category": "Prop/Cart",
+      "category": "Prop/Vehicle",
       "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 05.prefab",
       "dimensions": [
         6.332,

@@ -22,7 +22,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VALID_KINDS = {'model', 'icon', 'vfx', 'texture', 'audio', 'animation'}
+VALID_KINDS = {'model', 'image', 'vfx', 'texture', 'audio', 'animation'}
 UNFINISHED_SUFFIXES = ('.baiduyun.p.downloading', '.baiduyun.downloading', '.crdownload', '.part')
 LARGE_BIN_EXTS = {'.fbx', '.blend', '.unitypackage', '.rbxl', '.webp', '.zip', '.7z', '.rar'}
 LARGE_NON_LFS_BYTES = 5 * 1024 * 1024  # 5 MiB
@@ -37,7 +37,10 @@ def load_category_zh():
 def parse_conventions_parsers():
     text = (ROOT / 'conventions.html').read_text(encoding='utf-8')
     sec = text.split('<h3>现有解析器</h3>', 1)[1].split('</table>', 1)[0]
-    return re.findall(r'<tr><td><code>([a-z0-9_]+)</code></td><td>([a-z]+)</td>', sec)
+    rows = []
+    for m in re.finditer(r'<tr><td><code>([a-z0-9_]+)</code></td><td>([a-z]+)</td><td>(.*?)</td>', sec):
+        rows.append((m.group(1), m.group(2), '未发布产物' in m.group(3)))
+    return rows
 
 
 def is_local_model_fbx(rel_path):
@@ -132,11 +135,12 @@ def main():
 
             cat = a.get('category', '')
             if cat:
-                if not cat.isascii():
+                parts = cat.split('/')
+                if not cat.isascii() or len(parts) != 2:
                     non_ascii_cats[f'{cp.stem}:{cat}'] += 1
                 else:
-                    for seg in cat.split('/'):
-                        if seg and seg not in cat_zh:
+                    for seg in parts:
+                        if seg not in cat_zh:
                             untranslated_ascii_cats[cat] += 1
                             break
 
@@ -191,12 +195,12 @@ def main():
             warn(f'tools/browse_hidden.json 包含 {len(stale_hidden)} 个不存在的素材 ID: {stale_hidden[:5]}')
 
     # 3. Docs & conventions parser table
-    table_entries = dict(parse_conventions_parsers())
+    table_entries = {pack: (kind, unpublished) for pack, kind, unpublished in parse_conventions_parsers()}
     for pack in sorted(catalog_packs):
         if pack not in table_entries:
             err(f'conventions.html §3 现有解析器表未登记 catalog/{pack}.json')
-    for pack, kind in sorted(table_entries.items()):
-        if pack not in catalog_packs:
+    for pack, (kind, unpublished) in sorted(table_entries.items()):
+        if pack not in catalog_packs and not unpublished:
             warn(f'conventions.html §3 登记了 {pack} ({kind})，但没有对应的 catalog/{pack}.json')
 
     doc_files = [ROOT / p for p in ('readme.html', 'index.html', 'conventions.html', 'tools/readme.html', 'roblox/readme.html')]

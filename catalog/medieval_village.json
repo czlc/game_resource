@@ -37,7 +37,7 @@
         "储物",
         "容器"
       ],
-      "category": "Prop/Barrel",
+      "category": "Prop/Container",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#barrel_1",
       "dimensions": [
         6.828,
@@ -60,7 +60,7 @@
         "酒馆",
         "木架"
       ],
-      "category": "Prop/Barrel",
+      "category": "Prop/Container",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#beer_barrel",
       "dimensions": [
         10.747,
@@ -83,7 +83,7 @@
         "储物",
         "容器"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#box_1",
       "dimensions": [
         5.504,
@@ -106,7 +106,7 @@
         "储物",
         "容器"
       ],
-      "category": "Prop/Crate",
+      "category": "Prop/Container",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#box_2",
       "dimensions": [
         5.983,
@@ -129,7 +129,7 @@
         "爆炸",
         "矿山"
       ],
-      "category": "Prop/Explosive",
+      "category": "Gameplay/Obstacle",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#dynamite_closed",
       "dimensions": [
         5.561,
@@ -152,7 +152,7 @@
         "爆炸",
         "矿山"
       ],
-      "category": "Prop/Explosive",
+      "category": "Gameplay/Obstacle",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#dynamite_open",
       "dimensions": [
         5.504,
@@ -267,7 +267,7 @@
         "农场",
         "建筑"
       ],
-      "category": "Building/Farm",
+      "category": "Building/Facility",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#grain_storage",
       "dimensions": [
         16.404,
@@ -290,7 +290,7 @@
         "农场",
         "牧场"
       ],
-      "category": "Prop/Farm",
+      "category": "Prop/Decor",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#hay_1",
       "dimensions": [
         12.418,
@@ -313,7 +313,7 @@
         "农场",
         "牧场"
       ],
-      "category": "Prop/Farm",
+      "category": "Prop/Decor",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#hay_2",
       "dimensions": [
         12.133,
@@ -385,7 +385,7 @@
         "建筑",
         "奇幻"
       ],
-      "category": "Building/Tower",
+      "category": "Building/Structure",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#magic_tower",
       "dimensions": [
         22.349,
@@ -409,7 +409,7 @@
         "采矿",
         "建筑"
       ],
-      "category": "Building/Mine",
+      "category": "Building/Facility",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#mine",
       "dimensions": [
         47.156,
@@ -432,7 +432,7 @@
         "采矿",
         "轨道"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Vehicle",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#minecart_empty",
       "dimensions": [
         7.818,
@@ -455,7 +455,7 @@
         "宝石",
         "采矿"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Vehicle",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#minecart_full",
       "dimensions": [
         7.818,
@@ -478,7 +478,7 @@
         "水晶",
         "采矿"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Container",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#mineral_barrel",
       "dimensions": [
         7.029,
@@ -501,7 +501,7 @@
         "矿车",
         "采矿"
       ],
-      "category": "Prop/Rail",
+      "category": "Building/Structure",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_1",
       "dimensions": [
         6.838,
@@ -524,7 +524,7 @@
         "矿车",
         "采矿"
       ],
-      "category": "Prop/Rail",
+      "category": "Building/Structure",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_2",
       "dimensions": [
         13.402,
@@ -547,7 +547,7 @@
         "矿车",
         "采矿"
       ],
-      "category": "Prop/Rail",
+      "category": "Building/Structure",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_3",
       "dimensions": [
         19.967,
@@ -570,7 +570,7 @@
         "转弯",
         "矿车"
       ],
-      "category": "Prop/Rail",
+      "category": "Building/Structure",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_4",
       "dimensions": [
         16.72,
@@ -639,7 +639,7 @@
         "工坊",
         "建筑"
       ],
-      "category": "Building/Workshop",
+      "category": "Building/Facility",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#sawmill",
       "dimensions": [
         32.928,
@@ -663,7 +663,7 @@
         "工坊",
         "建筑"
       ],
-      "category": "Building/Workshop",
+      "category": "Building/Facility",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#smithy",
       "dimensions": [
         26.572,
@@ -758,7 +758,7 @@
         "摊位",
         "建筑"
       ],
-      "category": "Building/Shop",
+      "category": "Building/Facility",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#weapons_shop",
       "dimensions": [
         46.656,
@@ -781,7 +781,7 @@
         "风车房",
         "建筑"
       ],
-      "category": "Building/Farm",
+      "category": "Building/Facility",
       "source": "source/model/Medieval_Pack/medieval_village_pack.glb#windmill",
       "dimensions": [
         26.821,

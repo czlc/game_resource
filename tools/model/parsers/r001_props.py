@@ -39,8 +39,8 @@ for p in [S_EXPORT, S_MODEL / 'previews']:
 
 # Source object -> (name, Chinese name, category, keywords). Names never change once published.
 names = {
- 'Wave_Export': ('wave_wall', '巨浪墙', 'Platformer/Obstacle', ['巨浪', '海浪', '浪墙', '大浪', '水', '跑酷', '障碍', '跑门', '弧形墙']),
- 'PetFollowerSelector_Export': ('pet_follower_selector', '跟随宠物选择台', 'Prop/Interactive', ['宠物', '跟随宠物', '选择台', '宠物选择', '入口', '告示牌', '爪印', '坡道', '草地平台', '鲨鱼', '小猫', '小龙']),
+ 'Wave_Export': ('wave_wall', '巨浪墙', 'Gameplay/Obstacle', ['巨浪', '海浪', '浪墙', '大浪', '水', '跑酷', '障碍', '跑门', '弧形墙']),
+ 'PetFollowerSelector_Export': ('pet_follower_selector', '跟随宠物选择台', 'Gameplay/Interactive', ['宠物', '跟随宠物', '选择台', '宠物选择', '入口', '告示牌', '爪印', '坡道', '草地平台', '鲨鱼', '小猫', '小龙']),
 }
 # Textures the game lays over an asset (not bound to its mesh): source object -> {file in the source folder: published name}
 COMPANIONS = {'Wave_Export': {'WaveCaustics.png': 'wave_wall_caustics.png'}}

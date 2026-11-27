@@ -20,9 +20,9 @@ from publish import publish
 from build_browse import build
 
 PACK = 'gui_bundle'
-SOURCE = ROOT/'source/icon/Unity GUI Bundle 10 Styles 2.0.2/2.0.2'
+SOURCE = ROOT/'source/image/Unity GUI Bundle 10 Styles 2.0.2/2.0.2'
 WORK = ROOT/'tools/work/gui_bundle'
-CONFIG = ROOT/'tools/icon/packs/gui_bundle.json'
+CONFIG = ROOT/'tools/image/packs/gui_bundle.json'
 STYLES = {
     'GUI - BlueSky': ('blue_sky','蓝天'),
     'GUI - Casual Fantasy': ('casual_fantasy','休闲奇幻'),
@@ -137,12 +137,12 @@ def tokens(stem):
 
 def category(path):
     s=path.lower()
-    for words,label in [(('background','backimage'),'界面背景'),(('countryflag','languageflag','icon_flag','icons_flag'),'旗帜标识'),
-                        (('character','demo_play'),'角色与场景'),(('actiontext','action_text'),'提示文字'),
-                        (('button','/btn'),'按钮控件'),(('slider','sliders'),'进度滑条'),(('popup',),'弹窗面板'),
-                        (('frame',),'边框底板'),(('label','ribbon','title'),'标题标签'),(('rune','equip','itemicon','item_icon'),'物品技能')]:
+    for words,label in [(('background','backimage'),'Graphic/Background'),(('countryflag','languageflag','icon_flag','icons_flag'),'Graphic/Flag'),
+                        (('character','demo_play'),'Graphic/Illustration'),(('actiontext','action_text'),'UI/Text'),
+                        (('button','/btn'),'UI/Button'),(('slider','sliders'),'UI/Bar'),(('popup',),'UI/Panel'),
+                        (('frame',),'UI/Frame'),(('label','ribbon','title'),'UI/Banner'),(('rune','equip','itemicon','item_icon'),'Icon/Item')]:
         if any(w in s for w in words): return label
-    return '界面符号' if 'icon' in s else '界面装饰'
+    return 'Icon/UI' if 'icon' in s else 'UI/Decor'
 
 
 def palette(im):
@@ -299,10 +299,10 @@ def main():
             source_meta_sha256=item['meta_sha256'],source_variants=variants,source_dimensions=item['size'],sprite_rect=sprite['rect'] if sprite else None,
             source_border=border,adjusted_border=adjusted_border,source_pivot=sprite['pivot'] if sprite else item['pivot'],source_sprite=sprite['name'] if sprite else None,
             dimensions=list(im.size),crop_dimensions=original_size,inserted_center_seams=seams,colors=color,slice_center=slice_center,roblox_settings=settings,
-            preview=f'resource/icon/{PACK}/previews/{name}.png',resource=f'resource/icon/{PACK}/{name}.png',output=f'roblox/icon/{PACK}/{name}.png',
+            preview=f'resource/image/{PACK}/previews/{name}.png',resource=f'resource/image/{PACK}/{name}.png',output=f'roblox/image/{PACK}/{name}.png',
             output_sha256=sha((stage/f'roblox/{name}.png').read_bytes())))
         if index%250==0:print('BUILD',index,'/',len(groups),flush=True)
-    catalog=dict(pack=PACK,kind='icon',title='十种风格游戏界面',source=SOURCE.parent.relative_to(ROOT).as_posix(),tool='tools/icon/parsers/gui_bundle.py',
+    catalog=dict(pack=PACK,kind='image',title='十种风格游戏界面',source=SOURCE.parent.relative_to(ROOT).as_posix(),tool='tools/image/parsers/gui_bundle.py',
         usage='按风格和用途筛选 PNG；九宫格组件使用每件记录的 roblox_settings。仅整理图像，不转换 Unity Prefab 布局或脚本。',
         source_packages=[dict(path=(SOURCE/r['package']).relative_to(ROOT).as_posix(),sha256=r['sha256'],style=style_for(r['package'])[0]) for r in rows],
         selection=dict(mode='representative_sample',per_style=20,styles='all',generated_masks=False,dimensions='largest_source_per_known_resolution_family',max_output_edge=1024),
@@ -319,7 +319,7 @@ def main():
         if (ROOT/f'catalog/{PACK}.json').read_bytes()!=(stage/'catalog.json').read_bytes() or CONFIG.read_bytes()!=(stage/'config.json').read_bytes():raise ValueError('Rebuild changed catalog or names')
         print('CHECK stable IDs and byte-identical outputs',len(assets),flush=True)
     else:
-        publish(dirs=[(stage/'resource',ROOT/f'resource/icon/{PACK}'),(stage/'roblox',ROOT/f'roblox/icon/{PACK}')],
+        publish(dirs=[(stage/'resource',ROOT/f'resource/image/{PACK}'),(stage/'roblox',ROOT/f'roblox/image/{PACK}')],
                 files=[(stage/'catalog.json',ROOT/f'catalog/{PACK}.json'),(stage/'config.json',CONFIG)])
         build()
     print(json.dumps(catalog['statistics']),flush=True)

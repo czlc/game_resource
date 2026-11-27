@@ -24,16 +24,7 @@ tools/check_repo.py              只读全局巡检：检查 catalog、关键词
 tools/model/reference.blend      参考人物与 stud 方块（由 tools/model/make_reference.py 生成）
 tools/work/                      中间数据（不提交）
 </code></pre>
-<p>现有</p>
-<pre><code>model/parsers/nature_lite.py         LowPolyNaturePackLite 的导入、预览与 FBX 导出（Blender 后台），说明见 nature_lite.html
-model/parsers/nature_lite_validate.py 重新打开与往返检查
-model/parsers/nature_lite_scale.py   参考人物与模型的同比例对照图
-model/parsers/nature_lite_inspect.py 只读检查源 FBX
-icon/parsers/gui_bundle.py          十种风格界面解析器；流程见 icon/parsers/gui_bundle.html
-icon/parsers/vector_icons.py        描边彩色图标解析器；流程见 icon/parsers/vector_icons.html
-vfx/parsers/soulshroud.lua           SoulShroud 特效包的解析器；流程见 vfx/readme.html
-vfx/                                  特效共用工具：stager.lua、calibrate.py、record.py、build_catalog.py、export_rbxm.luau
-</code></pre>
+<p>现有解析器完整清单统一维护在根目录 <a href="../conventions.html#parsers">conventions.html §3</a>，本页不再重复列举。</p>
 <p>每个工具应说明：用途与运行环境、运行命令与参数、输入与输出路径、是否覆盖已有结果、已知限制。
 路径用相对于库根目录的路径或显式参数，不写死个人电脑盘符。</p>
 </article>

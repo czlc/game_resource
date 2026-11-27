@@ -37,7 +37,7 @@
         "渔船",
         "水上"
       ],
-      "category": "Prop/Boat",
+      "category": "Prop/Vehicle",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#boat",
       "dimensions": [
         11.869,
@@ -62,7 +62,7 @@
         "水上",
         "捕鱼"
       ],
-      "category": "Prop/Boat",
+      "category": "Prop/Vehicle",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#boat2",
       "dimensions": [
         18.521,
@@ -86,7 +86,7 @@
         "水上",
         "捕鱼"
       ],
-      "category": "Prop/Boat",
+      "category": "Prop/Vehicle",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#boat3",
       "dimensions": [
         16.873,
@@ -271,7 +271,7 @@
         "晾网",
         "渔村"
       ],
-      "category": "Prop/Fishing",
+      "category": "Prop/Decor",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#net",
       "dimensions": [
         15.452,
@@ -294,7 +294,7 @@
         "海边",
         "水上"
       ],
-      "category": "Building/Pier",
+      "category": "Building/Structure",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#platform",
       "dimensions": [
         19.45,
@@ -318,7 +318,7 @@
         "海边",
         "水上"
       ],
-      "category": "Building/Pier",
+      "category": "Building/Structure",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#platform2",
       "dimensions": [
         19.688,
@@ -341,7 +341,7 @@
         "栈桥",
         "平台"
       ],
-      "category": "Building/Pier",
+      "category": "Building/Structure",
       "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#platfrom3",
       "dimensions": [
         14.775,

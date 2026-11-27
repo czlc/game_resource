@@ -5861,7 +5861,7 @@
         "矿",
         "铜板"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Decor",
       "source": "source/model/Natural_Plants/Blend_C1832.blend#ziran.295",
       "dimensions": [
         1.562,
@@ -6186,7 +6186,7 @@
         "矿",
         "铜块"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Decor",
       "source": "source/model/Natural_Plants/Blend_C1832.blend#ziran.309",
       "dimensions": [
         1.826,
@@ -6279,7 +6279,7 @@
         "矿",
         "金板"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Decor",
       "source": "source/model/Natural_Plants/Blend_C1832.blend#ziran.313",
       "dimensions": [
         2.534,
@@ -6515,7 +6515,7 @@
         "矿",
         "金三角"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Decor",
       "source": "source/model/Natural_Plants/Blend_C1832.blend#ziran.323",
       "dimensions": [
         2.032,
@@ -6658,7 +6658,7 @@
         "金板",
         "厚"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Decor",
       "source": "source/model/Natural_Plants/Blend_C1832.blend#ziran.329",
       "dimensions": [
         1.6,
@@ -6704,7 +6704,7 @@
         "矿",
         "银板"
       ],
-      "category": "Prop/Mine",
+      "category": "Prop/Decor",
       "source": "source/model/Natural_Plants/Blend_C1832.blend#ziran.331",
       "dimensions": [
         1.6,

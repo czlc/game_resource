@@ -38,7 +38,7 @@ Left out: "exclude" markers, and anything with no particle emitter, Beam or Trai
 Tags: 单层 (one or two emitters and nothing else), 爆发型 (fired by :Emit), and performance notes.
 Plain Python; runs build_browse.py at the end.
 """
-import colorsys, hashlib, json, os, runpy, shutil, subprocess, sys
+import colorsys, hashlib, json, os, re, runpy, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -47,6 +47,69 @@ GROUPS = {  # category -> (name prefix, catalog category, Chinese)
     'beam': ('beam', 'VFX/Beam', '光束'), 'environment': ('env', 'VFX/Environment', '环境'),
 }
 LONG_LIFE = 2.0  # seconds; particles living longer get the long warm-up
+
+# Generic English VFX vocabulary -> Chinese keywords (pack-agnostic, see conventions.html §3 & §5)
+VFX_LEXICON = {
+    'absorb': ['吸收', '聚气'], 'aura': ['光环', '气场'], 'auras': ['光环', '气场'],
+    'beam': ['光束', '射线'], 'blast': ['冲击波', '爆破'], 'blasts': ['冲击波', '爆破'],
+    'brazier': ['火盆', '燃烧'], 'cloud': ['云雾', '云团'], 'cyberpunk': ['赛博', '科技'],
+    'dark': ['暗影', '黑暗'], 'dragon': ['龙', '龙息'], 'dust': ['微尘', '光尘'],
+    'electric': ['电流', '雷电'], 'energy': ['能量'], 'explosion': ['爆炸', '爆破'],
+    'field': ['力场', '结界'], 'fire': ['火焰', '火'], 'flame': ['火焰', '烈焰'],
+    'fog': ['雾气', '迷雾'], 'force': ['力场', '护盾'], 'frost': ['冰霜', '寒冰'],
+    'glow': ['发光', '微光'], 'ground': ['地面'], 'heal': ['治疗', '恢复'],
+    'ice': ['冰', '冰霜'], 'impact': ['受击', '冲击'], 'impacts': ['受击', '冲击'],
+    'ki': ['气功', '能量波'], 'lava': ['熔岩', '岩浆'], 'leaves': ['落叶', '树叶'],
+    'light': ['光芒', '光'], 'lightning': ['闪电', '雷电', '电'], 'magic': ['魔法'],
+    'poison': ['毒', '毒雾'], 'portal': ['传送门', '空间门'], 'portals': ['传送门', '空间门'],
+    'rain': ['雨', '降雨'], 'ripple': ['波纹', '涟漪'], 'ripples': ['波纹', '涟漪'],
+    'rock': ['岩石', '碎石'], 'rocks': ['岩石', '碎石'], 'shield': ['护盾', '防护罩'],
+    'slash': ['斩击', '剑气'], 'smoke': ['烟雾', '烟尘'], 'snow': ['雪', '雪花'],
+    'spark': ['火花', '火星'], 'sparks': ['火花', '火星'], 'spell': ['施法', '魔法'],
+    'spellcasting': ['施法', '魔法'], 'sphere': ['球体', '光球'], 'splash': ['飞溅', '水花'],
+    'star': ['星星', '星光'], 'storm': ['风暴', '雷暴'], 'sunshine': ['阳光', '圣光'],
+    'surge': ['电涌', '雷电'], 'swirl': ['漩涡', '旋风'], 'swirls': ['漩涡', '旋风'],
+    'sword': ['剑', '武器附魔'], 'thunder': ['雷电', '闪电'], 'tree': ['树木'],
+    'water': ['水', '水流'], 'waterfall': ['瀑布', '水流'], 'weather': ['天气'],
+    'wind': ['风', '气流'],
+}
+
+
+def auto_keywords(ref, colour, m, notes, blend):
+    """Derive generic Chinese keywords from source name tokens, colour and measured mechanics."""
+    kws = []
+    # Translate generic English terms from the source path
+    for tok in re.findall(r'[A-Za-z]+', ref.lower()):
+        for w in VFX_LEXICON.get(tok, ()):
+            if w not in kws:
+                kws.append(w)
+    if colour:
+        c = colour + '色'
+        if c not in kws:
+            kws.append(c)
+    if m.get('bursts'):
+        kws.append('爆发')
+    elif m.get('liveParticles', 0) > 0:
+        kws.append('持续')
+    if m.get('beams', 0) > 0:
+        kws.extend(['光束', '射线'])
+    if m.get('trails', 0) > 0:
+        kws.append('拖尾')
+    if blend == 'additive':
+        kws.append('发光')
+    if m.get('humanoid'):
+        kws.extend(['角色', '环绕'])
+    return kws
+
+
+def merge_keywords(manual, auto):
+    out, seen = [], set()
+    for w in list(manual or ()) + list(auto or ()):
+        w = str(w).strip()
+        if w and w not in seen:
+            seen.add(w)
+            out.append(w)
+    return out
 
 def find_lune():
     for c in (os.environ.get('LUNE'), str(Path.home() / 'bin/lune/lune.exe'), shutil.which('lune')):
@@ -171,7 +234,7 @@ def main():
     shutil.rmtree(stage, ignore_errors=True)
     (stage / 'previews').mkdir(parents=True)
     (stage / 'rbxm').mkdir()
-    assets, missing = [], []
+    assets, missing, meta_by_name = [], [], {}
     for m in metrics:
         marks = set(cfg['markers'].get(m['ref'], '').split('+'))
         if 'exclude' in marks or not emits(m):
@@ -194,9 +257,11 @@ def main():
         else:
             missing.append(name)
         asset_id = f'{pack}/{name}'
+        meta_by_name[name] = (m, colour, notes)
         assets.append({
             'asset_id': asset_id, 'name': name,
             'display_name': f'{colour}{"色" if colour else ""}{zh} {name.rsplit("_", 1)[1]}',
+            'keywords': [],
             'category': cat,
             'source': m['ref'],  # path inside the source file, as the pack's parser writes it
             'work_index': m['i'],  # its row in tools/work/<pack>/metrics.json (this measurement session)
@@ -221,9 +286,17 @@ def main():
     # blend mode from the effects themselves (LightEmission): additive ones need LightEmission = 1
     # wherever their textures are reused, or black texture backgrounds show as black squares
     values = json.loads((stage / 'rbxm' / '_blend.json').read_text(encoding='utf-8'))
+    manual_kw = cfg.get('keywords', {})
+    few_kw = []
     for a in assets:
         v = values.get(a['name']) or []
         a['blend'] = ('additive' if all(x >= 0.99 for x in v) else 'alpha' if all(x <= 0.01 for x in v) else 'mixed') if v else None
+        m, colour, notes = meta_by_name[a['name']]
+        a['keywords'] = merge_keywords(manual_kw.get(a['source']), auto_keywords(a['source'], colour, m, notes, a['blend']))
+        if len(a['keywords']) < 3:
+            few_kw.append(a['name'])
+    if few_kw:
+        sys.exit(f'FAILED: {len(few_kw)} effects have fewer than 3 keywords (e.g. {few_kw[:5]}); add them to tools/vfx/packs/{pack}.json')
     staged_catalog.write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding='utf-8')
     lacking = [a['name'] for a in assets if a['name'] not in built]
     if lacking:

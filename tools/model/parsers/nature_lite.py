@@ -56,42 +56,44 @@ def collection(name):
     return c
 
 # Asset ID is PACK/name. Keep a published name unchanged even if the source file is renamed.
+# Source stem -> (name, Chinese name, category, keywords).
 names = {
- 'branch01':('branch_001','树枝','Nature/Wood'),
- 'bush_berries_blue':('berry_bush_blue','蓝莓灌木','Nature/Bush'),
- 'bush_berries_empty':('berry_bush_empty','无果灌木','Nature/Bush'),
- 'bush_berries_red':('berry_bush_red','红莓灌木','Nature/Bush'),
- 'dead_tree':('dead_tree_001','枯树 01','Nature/Tree'),
- 'tree_dead01':('dead_tree_002','枯树 02','Nature/Tree'),
- 'tree01':('leaf_tree_001','阔叶树','Nature/Tree'),
- 'pine01':('pine_tree_001','松树','Nature/Tree'),
- 'fence':('wood_fence_001','木栅栏','Prop/Fence'),
- 'flower02_orange':('flower_orange','橙花','Nature/Flower'),
- 'flower02_pink':('flower_pink','粉花','Nature/Flower'),
- 'flower02_yellow':('flower_yellow','黄花','Nature/Flower'),
- 'grass01':('grass_001','草丛 01','Nature/Grass'),
- 'grass03':('grass_002','草丛 02','Nature/Grass'),
- 'grass_array01':('grass_patch_001','成片草丛','Nature/Grass'),
- 'hat_mushroom_brown':('wide_mushroom_brown','宽帽棕蘑菇','Nature/Mushroom'),
- 'hat_mushroom_red':('wide_mushroom_red','宽帽红蘑菇','Nature/Mushroom'),
- 'mushrooom01_brown':('mushroom_brown','棕蘑菇','Nature/Mushroom'),
- 'mushrooom01_red':('mushroom_red','红蘑菇','Nature/Mushroom'),
- 'hills01':('hills_001','丘陵 01','Nature/Terrain'),
- 'hills02':('hills_002','丘陵 02','Nature/Terrain'),
- 'mountain01':('mountain_001','山体','Nature/Terrain'),
- 'tile_flat':('ground_tile_001','平面地块','Nature/Terrain'),
- 'log':('log_001','原木','Nature/Wood'),
- 'plant02':('plant_001','植物','Nature/Plant'),
- 'rock':('rock_001','岩石 01','Nature/Rock'),
- 'rock_big01':('rock_002','岩石 02','Nature/Rock'),
- 'simple_bush':('bush_001','灌木','Nature/Bush'),
- 'stone01':('stone_001','石块','Nature/Rock'),
- 'tent_blue':('tent_blue','蓝帐篷','Prop/Camping'),
- 'tent_red':('tent_red','红帐篷','Prop/Camping'),
+ 'branch01':           ('branch_001', '树枝', 'Nature/Wood', ['树枝', '枯枝', '木头', '棕色', '森林']),
+ 'bush_berries_blue':  ('berry_bush_blue', '蓝莓灌木', 'Nature/Bush', ['灌木', '浆果', '蓝莓', '树丛', '绿色', '蓝色']),
+ 'bush_berries_empty': ('berry_bush_empty', '无果灌木', 'Nature/Bush', ['灌木', '树丛', '草丛', '绿色', '森林']),
+ 'bush_berries_red':   ('berry_bush_red', '红莓灌木', 'Nature/Bush', ['灌木', '浆果', '红莓', '野果', '绿色', '红色']),
+ 'dead_tree':          ('dead_tree_001', '枯树 01', 'Nature/Tree', ['枯树', '干树', '死树', '树干', '棕色', '荒野']),
+ 'tree_dead01':        ('dead_tree_002', '枯树 02', 'Nature/Tree', ['枯树', '干树', '死树', '断枝', '棕色', '荒野']),
+ 'tree01':             ('leaf_tree_001', '阔叶树', 'Nature/Tree', ['大树', '阔叶树', '绿树', '树冠', '森林', '绿色']),
+ 'pine01':             ('pine_tree_001', '松树', 'Nature/Tree', ['松树', '针叶树', '冷杉', '大树', '森林', '绿色']),
+ 'fence':              ('wood_fence_001', '木栅栏', 'Prop/Fence', ['栅栏', '围栏', '篱笆', '木头', '棕色', '护栏']),
+ 'flower02_orange':    ('flower_orange', '橙花', 'Nature/Flower', ['花', '小花', '花朵', '野花', '橙色', '草地']),
+ 'flower02_pink':      ('flower_pink', '粉花', 'Nature/Flower', ['花', '小花', '花朵', '野花', '粉色', '草地']),
+ 'flower02_yellow':    ('flower_yellow', '黄花', 'Nature/Flower', ['花', '小花', '花朵', '野花', '黄色', '草地']),
+ 'grass01':            ('grass_001', '草丛 01', 'Nature/Grass', ['草', '杂草', '草丛', '青草', '绿色', '草地']),
+ 'grass03':            ('grass_002', '草丛 02', 'Nature/Grass', ['草', '青草', '小草', '草叶', '绿色', '草地']),
+ 'grass_array01':      ('grass_patch_001', '成片草丛', 'Nature/Grass', ['草丛', '野草', '茂密', '青草', '绿色', '草地']),
+ 'hat_mushroom_brown': ('wide_mushroom_brown', '宽帽棕蘑菇', 'Nature/Mushroom', ['蘑菇', '菌子', '香菇', '棕色', '森林']),
+ 'hat_mushroom_red':   ('wide_mushroom_red', '宽帽红蘑菇', 'Nature/Mushroom', ['蘑菇', '红蘑菇', '毒蘑菇', '菌子', '红色', '森林']),
+ 'mushrooom01_brown':  ('mushroom_brown', '棕蘑菇', 'Nature/Mushroom', ['蘑菇', '小蘑菇', '菌子', '棕色', '森林']),
+ 'mushrooom01_red':    ('mushroom_red', '红蘑菇', 'Nature/Mushroom', ['蘑菇', '红蘑菇', '毒蘑菇', '小蘑菇', '红色', '森林']),
+ 'hills01':            ('hills_001', '丘陵 01', 'Nature/Terrain', ['丘陵', '草地', '地形', '山坡', '绿色', '地表']),
+ 'hills02':            ('hills_002', '丘陵 02', 'Nature/Terrain', ['草地', '丘陵', '缓坡', '地形', '绿色', '地表']),
+ 'mountain01':         ('mountain_001', '山体', 'Nature/Terrain', ['山', '山峰', '雪山', '山脉', '地形', '灰色', '白色']),
+ 'tile_flat':          ('ground_tile_001', '平面地块', 'Nature/Terrain', ['草地', '地块', '坡地', '地形', '绿色', '地表']),
+ 'log':                ('log_001', '原木', 'Nature/Wood', ['原木', '倒木', '木头', '树干', '空心木', '棕色']),
+ 'plant02':            ('plant_001', '植物', 'Nature/Plant', ['植物', '绿植', '树苗', '枝叶', '绿色', '森林']),
+ 'rock':               ('rock_001', '岩石 01', 'Nature/Rock', ['岩石', '石头', '巨石', '石堆', '灰色']),
+ 'rock_big01':         ('rock_002', '岩石 02', 'Nature/Rock', ['巨石', '大石头', '岩石', '石头', '灰色']),
+ 'simple_bush':        ('bush_001', '灌木', 'Nature/Bush', ['灌木', '树丛', '圆灌木', '绿色', '森林']),
+ 'stone01':            ('stone_001', '石块', 'Nature/Rock', ['石块', '石头', '岩石', '石墩', '灰色']),
+ 'tent_blue':          ('tent_blue', '蓝帐篷', 'Prop/Decor', ['帐篷', '露营', '营地', '野营', '蓝色', '户外']),
+ 'tent_red':           ('tent_red', '红帐篷', 'Prop/Decor', ['帐篷', '露营', '营地', '野营', '红色', '户外']),
 }
 files = sorted((SOURCE / 'models').glob('*.fbx'))
 assert set(p.stem for p in files) == set(names), 'Source entries changed; review mapping first'
 assert len({n[0] for n in names.values()}) == len(names), 'Duplicate names'
+assert all(len(n[3]) >= 3 for n in names.values()), 'At least 3 keywords per asset'
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -169,7 +171,7 @@ for path in files:
                     (min(v.y for v in base)+max(v.y for v in base))/2, lo.z])
     mesh.transform(Matrix.Translation(-pivot) @ o.matrix_world)
     o.matrix_world = Matrix.Identity(4)
-    display, chinese, category = names[path.stem]
+    display, chinese, category, keywords = names[path.stem]
     o.name = display; mesh.name = display + '_mesh'
     for c in list(o.users_collection): c.objects.unlink(o)
     cats[category].objects.link(o)
@@ -187,7 +189,7 @@ for path in files:
     uv = mesh.uv_layers.active
     assert uv and len(mesh.vertices) and len(mesh.polygons)
     assert all(math.isfinite(x) for d in uv.data for x in d.uv)
-    data = {'asset_id':asset_id,'name':display,'display_name':chinese,'category':category,
+    data = {'asset_id':asset_id,'name':display,'display_name':chinese,'keywords':keywords,'category':category,
       'source':rel(path),'dimensions':[round(v,3) for v in hi-lo],'triangles':len(mesh.loop_triangles)}
     assert data['triangles'] <= 20000
     assets.append((o,data))
@@ -394,7 +396,7 @@ cards=[]
 for o,d in assets:
     img_link=os.path.relpath(ROOT/d['preview'],MODEL).replace('\\','/')
     file_link=os.path.relpath(ROOT/d['output'],MODEL).replace('\\','/')
-    cards.append(f'<article data-search="{html.escape(d["display_name"]+" "+o.name+" "+d["category"])}"><img src="{img_link}" loading="lazy"><h2>{html.escape(d["display_name"])}</h2><p>{o.name} · {d["category"]}</p><p>{d["triangles"]} triangles · '+ ' × '.join(f'{v:.2f}' for v in d['dimensions'])+f'</p><a href="{file_link}">FBX（贴图）</a> · <a href="{file_link[:-4]}_vc.fbx">FBX（顶点色）</a><small>{d["asset_id"]}</small></article>')
+    cards.append(f'<article data-search="{html.escape(d["display_name"]+" "+" ".join(d["keywords"])+" "+o.name+" "+d["category"])}"><img src="{img_link}" loading="lazy"><h2>{html.escape(d["display_name"])}</h2><p>{o.name} · {d["category"]}</p><p>{d["triangles"]} triangles · '+ ' × '.join(f'{v:.2f}' for v in d['dimensions'])+f'</p><a href="{file_link}">FBX（贴图）</a> · <a href="{file_link[:-4]}_vc.fbx">FBX（顶点色）</a><small>{d["asset_id"]}</small></article>')
 page='''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>自然与露营素材库</title><style>body{font:16px system-ui;background:#eef2ee;color:#233b32;margin:28px}header{max-width:1000px;margin:0 auto 30px}input{padding:12px;width:90%;max-width:600px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}article{background:white;padding:15px;border-radius:12px}img{width:100%;border-radius:8px}h2{font-size:20px}p,small{overflow-wrap:anywhere}small{display:block;font-size:11px;color:#65766c;margin-top:12px}a{color:#14684c}</style><header><h1>自然与露营素材库</h1><p>'''+str(len(assets))+''' 件 · 来源 LowPolyNaturePackLite · 每个 FBX 在自身落脚原点 · 模型库包含人物与单位方块</p><p>尺寸顺序：Blender X / Y / Z，按项目 stud 比例。预览按单件自动取景，不代表相同缩放。</p><p>已导出本地文件，尚未上传或在 Studio 内验证。导入时 Scale Unit 选择 Stud；细节见交付说明。</p>'''
 readme_link=Path(os.path.relpath(EXPORT/'readme.html',MODEL)).as_posix()
 page+=f'<p><a href="library.blend">打开模型库 blend</a> · <a href="{readme_link}">Roblox 导入说明</a></p><input id="search" placeholder="搜索中文名、英文名或类别"></header><div class="grid">'+''.join(cards)+'''</div><script>document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.querySelectorAll('article').forEach(a=>a.hidden=!a.dataset.search.toLowerCase().includes(q))})</script></html>'''
