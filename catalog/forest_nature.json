@@ -1,0 +1,3956 @@
+{
+  "pack": "forest_nature",
+  "kind": "model",
+  "title": "Low-Poly Forest Nature Set (J280)",
+  "source": "source/model/Low_Poly_Forest_Nature_Set",
+  "tool": "tools/model/parsers/forest_nature.py",
+  "usage": "FBX 按 roblox/model/forest_nature/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/forest_nature/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/forest_nature/library.blend",
+  "processing": {
+    "scale": 1.0,
+    "units": "whole pack x1: already at stud scale, trees 4-46 studs",
+    "axis": "Blender source, Z-up, no rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "source palette tex/texture_gradient.png, embedded and beside the FBX"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/forest_nature/texture_gradient.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "forest_nature/amanita_group_red",
+      "name": "amanita_group_red",
+      "display_name": "毒蝇伞 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "毒蝇伞",
+        "毒蘑菇",
+        "红色",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Amanita_group_red",
+      "dimensions": [
+        0.429,
+        0.344,
+        0.297
+      ],
+      "triangles": 792,
+      "output": "roblox/model/forest_nature/amanita_group_red.fbx",
+      "output_vc": "roblox/model/forest_nature/amanita_group_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/amanita_group_red.png"
+    },
+    {
+      "asset_id": "forest_nature/amanita_red",
+      "name": "amanita_red",
+      "display_name": "毒蝇伞",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "毒蝇伞",
+        "毒蘑菇",
+        "红色"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Amanita_red",
+      "dimensions": [
+        0.319,
+        0.319,
+        0.297
+      ],
+      "triangles": 264,
+      "output": "roblox/model/forest_nature/amanita_red.fbx",
+      "output_vc": "roblox/model/forest_nature/amanita_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/amanita_red.png"
+    },
+    {
+      "asset_id": "forest_nature/branch_average_bare",
+      "name": "branch_average_bare",
+      "display_name": "中型树枝 光秃",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "森林",
+        "光秃"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Branch_average_bare",
+      "dimensions": [
+        5.329,
+        1.92,
+        1.082
+      ],
+      "triangles": 94,
+      "output": "roblox/model/forest_nature/branch_average_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/branch_average_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/branch_average_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/branch_average_leaves",
+      "name": "branch_average_leaves",
+      "display_name": "中型树枝 带叶",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "森林",
+        "带叶"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Branch_average_leaves",
+      "dimensions": [
+        5.43,
+        2.6,
+        1.417
+      ],
+      "triangles": 334,
+      "output": "roblox/model/forest_nature/branch_average_leaves.fbx",
+      "output_vc": "roblox/model/forest_nature/branch_average_leaves_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/branch_average_leaves.png"
+    },
+    {
+      "asset_id": "forest_nature/branch_big_bare",
+      "name": "branch_big_bare",
+      "display_name": "大树枝 光秃",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "森林",
+        "光秃"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Branch_big_bare",
+      "dimensions": [
+        6.81,
+        3.333,
+        1.208
+      ],
+      "triangles": 208,
+      "output": "roblox/model/forest_nature/branch_big_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/branch_big_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/branch_big_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/branch_big_leaves",
+      "name": "branch_big_leaves",
+      "display_name": "大树枝 带叶",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "森林",
+        "带叶"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Branch_big_leaves",
+      "dimensions": [
+        6.998,
+        4.409,
+        2.187
+      ],
+      "triangles": 438,
+      "output": "roblox/model/forest_nature/branch_big_leaves.fbx",
+      "output_vc": "roblox/model/forest_nature/branch_big_leaves_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/branch_big_leaves.png"
+    },
+    {
+      "asset_id": "forest_nature/branch_small_bare",
+      "name": "branch_small_bare",
+      "display_name": "小树枝 光秃",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "森林",
+        "光秃"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Branch_small_bare",
+      "dimensions": [
+        2.929,
+        0.653,
+        0.305
+      ],
+      "triangles": 36,
+      "output": "roblox/model/forest_nature/branch_small_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/branch_small_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/branch_small_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/branch_small_leaves",
+      "name": "branch_small_leaves",
+      "display_name": "小树枝 带叶",
+      "keywords": [
+        "树枝",
+        "枯枝",
+        "木头",
+        "森林",
+        "带叶"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Branch_small_leaves",
+      "dimensions": [
+        3.016,
+        1.24,
+        0.487
+      ],
+      "triangles": 76,
+      "output": "roblox/model/forest_nature/branch_small_leaves.fbx",
+      "output_vc": "roblox/model/forest_nature/branch_small_leaves_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/branch_small_leaves.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_average",
+      "name": "bush_average",
+      "display_name": "中型灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_average",
+      "dimensions": [
+        4.676,
+        4.481,
+        4.08
+      ],
+      "triangles": 342,
+      "output": "roblox/model/forest_nature/bush_average.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_average.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_average_bare",
+      "name": "bush_average_bare",
+      "display_name": "中型灌木 光秃",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "光秃"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_average_bare",
+      "dimensions": [
+        4.263,
+        3.275,
+        3.36
+      ],
+      "triangles": 576,
+      "output": "roblox/model/forest_nature/bush_average_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_average_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_average_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_average_blueberry",
+      "name": "bush_average_blueberry",
+      "display_name": "中型灌木 蓝莓",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "蓝莓",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_average_blueberry",
+      "dimensions": [
+        4.718,
+        4.481,
+        4.08
+      ],
+      "triangles": 662,
+      "output": "roblox/model/forest_nature/bush_average_blueberry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_average_blueberry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_average_blueberry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_average_cowberry",
+      "name": "bush_average_cowberry",
+      "display_name": "中型灌木 越橘",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "越橘",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_average_cowberry",
+      "dimensions": [
+        4.718,
+        4.481,
+        4.08
+      ],
+      "triangles": 942,
+      "output": "roblox/model/forest_nature/bush_average_cowberry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_average_cowberry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_average_cowberry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_average_flowers",
+      "name": "bush_average_flowers",
+      "display_name": "中型灌木 开花",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "开花"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_average_flowers",
+      "dimensions": [
+        4.676,
+        4.481,
+        4.08
+      ],
+      "triangles": 1026,
+      "output": "roblox/model/forest_nature/bush_average_flowers.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_average_flowers_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_average_flowers.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_big",
+      "name": "bush_big",
+      "display_name": "大灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_big",
+      "dimensions": [
+        6.971,
+        6.77,
+        6.073
+      ],
+      "triangles": 406,
+      "output": "roblox/model/forest_nature/bush_big.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_big_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_big.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_big_bare",
+      "name": "bush_big_bare",
+      "display_name": "大灌木 光秃",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "光秃"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_big_bare",
+      "dimensions": [
+        6.874,
+        5.865,
+        5.057
+      ],
+      "triangles": 810,
+      "output": "roblox/model/forest_nature/bush_big_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_big_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_big_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_big_blueberry",
+      "name": "bush_big_blueberry",
+      "display_name": "大灌木 蓝莓",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "蓝莓",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_big_blueberry",
+      "dimensions": [
+        7.009,
+        6.858,
+        6.073
+      ],
+      "triangles": 826,
+      "output": "roblox/model/forest_nature/bush_big_blueberry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_big_blueberry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_big_blueberry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_big_cowberry",
+      "name": "bush_big_cowberry",
+      "display_name": "大灌木 越橘",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "越橘",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_big_cowberry",
+      "dimensions": [
+        7.009,
+        6.858,
+        6.073
+      ],
+      "triangles": 1266,
+      "output": "roblox/model/forest_nature/bush_big_cowberry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_big_cowberry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_big_cowberry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_big_flowers",
+      "name": "bush_big_flowers",
+      "display_name": "大灌木 开花",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "开花"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_big_flowers",
+      "dimensions": [
+        7.117,
+        6.77,
+        6.073
+      ],
+      "triangles": 1166,
+      "output": "roblox/model/forest_nature/bush_big_flowers.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_big_flowers_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_big_flowers.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_fern_average",
+      "name": "bush_fern_average",
+      "display_name": "中型蕨丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "蕨类",
+        "蕨"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_fern_average",
+      "dimensions": [
+        10.447,
+        9.178,
+        3.704
+      ],
+      "triangles": 492,
+      "output": "roblox/model/forest_nature/bush_fern_average.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_fern_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_fern_average.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_fern_big",
+      "name": "bush_fern_big",
+      "display_name": "大蕨丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "蕨类",
+        "蕨"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_fern_big",
+      "dimensions": [
+        13.233,
+        15.204,
+        4.766
+      ],
+      "triangles": 492,
+      "output": "roblox/model/forest_nature/bush_fern_big.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_fern_big_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_fern_big.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_fern_small",
+      "name": "bush_fern_small",
+      "display_name": "小蕨丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "蕨类",
+        "蕨"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_fern_small",
+      "dimensions": [
+        6.41,
+        7.076,
+        2.445
+      ],
+      "triangles": 492,
+      "output": "roblox/model/forest_nature/bush_fern_small.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_fern_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_fern_small.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_group_average",
+      "name": "bush_group_average",
+      "display_name": "中型灌木丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "一丛"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_group_average",
+      "dimensions": [
+        5.058,
+        5.198,
+        3.319
+      ],
+      "triangles": 596,
+      "output": "roblox/model/forest_nature/bush_group_average.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_group_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_group_average.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_group_big",
+      "name": "bush_group_big",
+      "display_name": "大灌木丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "一丛"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_group_big",
+      "dimensions": [
+        6.835,
+        6.72,
+        4.254
+      ],
+      "triangles": 886,
+      "output": "roblox/model/forest_nature/bush_group_big.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_group_big_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_group_big.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_group_small",
+      "name": "bush_group_small",
+      "display_name": "小灌木丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "一丛"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_group_small",
+      "dimensions": [
+        3.015,
+        2.799,
+        2.006
+      ],
+      "triangles": 596,
+      "output": "roblox/model/forest_nature/bush_group_small.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_group_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_group_small.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_plain_average",
+      "name": "bush_plain_average",
+      "display_name": "中型低矮灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "低矮"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_plain_average",
+      "dimensions": [
+        4.208,
+        4.114,
+        1.527
+      ],
+      "triangles": 436,
+      "output": "roblox/model/forest_nature/bush_plain_average.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_plain_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_plain_average.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_plain_big",
+      "name": "bush_plain_big",
+      "display_name": "大低矮灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "低矮"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_plain_big",
+      "dimensions": [
+        6.114,
+        6.069,
+        2.212
+      ],
+      "triangles": 404,
+      "output": "roblox/model/forest_nature/bush_plain_big.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_plain_big_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_plain_big.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_plain_small",
+      "name": "bush_plain_small",
+      "display_name": "小低矮灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "低矮"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_plain_small",
+      "dimensions": [
+        2.582,
+        2.115,
+        0.899
+      ],
+      "triangles": 396,
+      "output": "roblox/model/forest_nature/bush_plain_small.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_plain_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_plain_small.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_raspberries",
+      "name": "bush_raspberries",
+      "display_name": "树莓丛",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "树莓",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_raspberries",
+      "dimensions": [
+        3.028,
+        2.337,
+        7.048
+      ],
+      "triangles": 1538,
+      "output": "roblox/model/forest_nature/bush_raspberries.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_raspberries_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_raspberries.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_raspberries_bare",
+      "name": "bush_raspberries_bare",
+      "display_name": "树莓丛 光秃",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "树莓",
+        "浆果",
+        "光秃"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_raspberries_bare",
+      "dimensions": [
+        2.074,
+        1.636,
+        7.048
+      ],
+      "triangles": 266,
+      "output": "roblox/model/forest_nature/bush_raspberries_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_raspberries_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_raspberries_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_raspberries_berry",
+      "name": "bush_raspberries_berry",
+      "display_name": "树莓丛 结果",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "树莓",
+        "浆果",
+        "结果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_raspberries_berry",
+      "dimensions": [
+        3.028,
+        2.337,
+        7.048
+      ],
+      "triangles": 2538,
+      "output": "roblox/model/forest_nature/bush_raspberries_berry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_raspberries_berry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_raspberries_berry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_raspberries_flowers",
+      "name": "bush_raspberries_flowers",
+      "display_name": "树莓丛 开花",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "树莓",
+        "浆果",
+        "开花"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_raspberries_flowers",
+      "dimensions": [
+        3.028,
+        2.337,
+        7.048
+      ],
+      "triangles": 5110,
+      "output": "roblox/model/forest_nature/bush_raspberries_flowers.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_raspberries_flowers_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_raspberries_flowers.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_small",
+      "name": "bush_small",
+      "display_name": "小灌木",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_small",
+      "dimensions": [
+        3.171,
+        2.982,
+        2.833
+      ],
+      "triangles": 306,
+      "output": "roblox/model/forest_nature/bush_small.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_small.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_small_bare",
+      "name": "bush_small_bare",
+      "display_name": "小灌木 光秃",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "光秃"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_small_bare",
+      "dimensions": [
+        2.795,
+        2.042,
+        2.397
+      ],
+      "triangles": 468,
+      "output": "roblox/model/forest_nature/bush_small_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_small_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_small_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_small_blueberry",
+      "name": "bush_small_blueberry",
+      "display_name": "小灌木 蓝莓",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "蓝莓",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_small_blueberry",
+      "dimensions": [
+        3.243,
+        2.982,
+        2.833
+      ],
+      "triangles": 546,
+      "output": "roblox/model/forest_nature/bush_small_blueberry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_small_blueberry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_small_blueberry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_small_cowberry",
+      "name": "bush_small_cowberry",
+      "display_name": "小灌木 越橘",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "越橘",
+        "浆果"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_small_cowberry",
+      "dimensions": [
+        3.243,
+        2.982,
+        2.833
+      ],
+      "triangles": 746,
+      "output": "roblox/model/forest_nature/bush_small_cowberry.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_small_cowberry_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_small_cowberry.png"
+    },
+    {
+      "asset_id": "forest_nature/bush_small_flowers",
+      "name": "bush_small_flowers",
+      "display_name": "小灌木 开花",
+      "keywords": [
+        "灌木",
+        "树丛",
+        "植物",
+        "森林",
+        "开花"
+      ],
+      "category": "Nature/Bush",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Bush_small_flowers",
+      "dimensions": [
+        3.171,
+        2.982,
+        2.833
+      ],
+      "triangles": 990,
+      "output": "roblox/model/forest_nature/bush_small_flowers.fbx",
+      "output_vc": "roblox/model/forest_nature/bush_small_flowers_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/bush_small_flowers.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_bush_blue",
+      "name": "flower_bush_blue",
+      "display_name": "蓝色花丛",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "蓝色",
+        "花丛"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_bush_blue",
+      "dimensions": [
+        1.149,
+        0.993,
+        0.626
+      ],
+      "triangles": 376,
+      "output": "roblox/model/forest_nature/flower_bush_blue.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_bush_blue_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_bush_blue.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_bush_purple",
+      "name": "flower_bush_purple",
+      "display_name": "紫色花丛",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "紫色",
+        "花丛"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_bush_purple",
+      "dimensions": [
+        1.44,
+        1.312,
+        0.626
+      ],
+      "triangles": 376,
+      "output": "roblox/model/forest_nature/flower_bush_purple.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_bush_purple_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_bush_purple.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_bush_red",
+      "name": "flower_bush_red",
+      "display_name": "红色花丛",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "红色",
+        "花丛"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_bush_red",
+      "dimensions": [
+        1.352,
+        1.19,
+        0.626
+      ],
+      "triangles": 376,
+      "output": "roblox/model/forest_nature/flower_bush_red.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_bush_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_bush_red.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_bush_white",
+      "name": "flower_bush_white",
+      "display_name": "白色花丛",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "白色",
+        "花丛"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_bush_white",
+      "dimensions": [
+        1.409,
+        1.388,
+        0.625
+      ],
+      "triangles": 376,
+      "output": "roblox/model/forest_nature/flower_bush_white.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_bush_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_bush_white.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_bush_yellow",
+      "name": "flower_bush_yellow",
+      "display_name": "黄色花丛",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "黄色",
+        "花丛"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_bush_yellow",
+      "dimensions": [
+        1.152,
+        1.153,
+        0.626
+      ],
+      "triangles": 376,
+      "output": "roblox/model/forest_nature/flower_bush_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_bush_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_bush_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_high_blue",
+      "name": "flower_high_blue",
+      "display_name": "蓝色高茎花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "蓝色",
+        "高茎花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_high_blue",
+      "dimensions": [
+        0.592,
+        0.598,
+        1.133
+      ],
+      "triangles": 1116,
+      "output": "roblox/model/forest_nature/flower_high_blue.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_high_blue_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_high_blue.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_high_purple",
+      "name": "flower_high_purple",
+      "display_name": "紫色高茎花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "紫色",
+        "高茎花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_high_purple",
+      "dimensions": [
+        0.585,
+        0.593,
+        1.133
+      ],
+      "triangles": 1116,
+      "output": "roblox/model/forest_nature/flower_high_purple.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_high_purple_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_high_purple.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_high_red",
+      "name": "flower_high_red",
+      "display_name": "红色高茎花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "红色",
+        "高茎花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_high_red",
+      "dimensions": [
+        0.585,
+        0.593,
+        1.133
+      ],
+      "triangles": 1116,
+      "output": "roblox/model/forest_nature/flower_high_red.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_high_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_high_red.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_high_white",
+      "name": "flower_high_white",
+      "display_name": "白色高茎花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "白色",
+        "高茎花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_high_white",
+      "dimensions": [
+        0.585,
+        0.593,
+        1.133
+      ],
+      "triangles": 1116,
+      "output": "roblox/model/forest_nature/flower_high_white.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_high_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_high_white.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_high_yellow",
+      "name": "flower_high_yellow",
+      "display_name": "黄色高茎花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "黄色",
+        "高茎花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_high_yellow",
+      "dimensions": [
+        0.585,
+        0.593,
+        1.133
+      ],
+      "triangles": 1116,
+      "output": "roblox/model/forest_nature/flower_high_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_high_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_high_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_small_blue",
+      "name": "flower_small_blue",
+      "display_name": "蓝色小花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "蓝色",
+        "小花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_small_blue",
+      "dimensions": [
+        0.633,
+        0.355,
+        0.465
+      ],
+      "triangles": 378,
+      "output": "roblox/model/forest_nature/flower_small_blue.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_small_blue_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_small_blue.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_small_purple",
+      "name": "flower_small_purple",
+      "display_name": "紫色小花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "紫色",
+        "小花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_small_purple",
+      "dimensions": [
+        0.687,
+        0.269,
+        0.465
+      ],
+      "triangles": 378,
+      "output": "roblox/model/forest_nature/flower_small_purple.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_small_purple_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_small_purple.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_small_red",
+      "name": "flower_small_red",
+      "display_name": "红色小花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "红色",
+        "小花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_small_red",
+      "dimensions": [
+        0.642,
+        0.339,
+        0.465
+      ],
+      "triangles": 378,
+      "output": "roblox/model/forest_nature/flower_small_red.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_small_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_small_red.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_small_white",
+      "name": "flower_small_white",
+      "display_name": "白色小花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "白色",
+        "小花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_small_white",
+      "dimensions": [
+        0.695,
+        0.239,
+        0.465
+      ],
+      "triangles": 378,
+      "output": "roblox/model/forest_nature/flower_small_white.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_small_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_small_white.png"
+    },
+    {
+      "asset_id": "forest_nature/flower_small_yellow",
+      "name": "flower_small_yellow",
+      "display_name": "黄色小花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "装饰",
+        "黄色",
+        "小花"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Flower_small_yellow",
+      "dimensions": [
+        0.653,
+        0.26,
+        0.465
+      ],
+      "triangles": 378,
+      "output": "roblox/model/forest_nature/flower_small_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/flower_small_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/flower_small_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_bush_high_01",
+      "name": "grass_bush_high_01",
+      "display_name": "草丛 高 01",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "高草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_bush_high_01",
+      "dimensions": [
+        1.842,
+        1.924,
+        1.224
+      ],
+      "triangles": 242,
+      "output": "roblox/model/forest_nature/grass_bush_high_01.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_bush_high_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_bush_high_01.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_bush_high_02",
+      "name": "grass_bush_high_02",
+      "display_name": "草丛 高 02",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "高草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_bush_high_02",
+      "dimensions": [
+        1.857,
+        1.764,
+        1.5
+      ],
+      "triangles": 242,
+      "output": "roblox/model/forest_nature/grass_bush_high_02.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_bush_high_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_bush_high_02.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_bush_low_01",
+      "name": "grass_bush_low_01",
+      "display_name": "草丛 矮 01",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "矮草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_bush_low_01",
+      "dimensions": [
+        1.958,
+        1.648,
+        0.489
+      ],
+      "triangles": 242,
+      "output": "roblox/model/forest_nature/grass_bush_low_01.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_bush_low_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_bush_low_01.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_bush_low_02",
+      "name": "grass_bush_low_02",
+      "display_name": "草丛 矮 02",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "矮草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_bush_low_02",
+      "dimensions": [
+        1.543,
+        1.57,
+        0.454
+      ],
+      "triangles": 242,
+      "output": "roblox/model/forest_nature/grass_bush_low_02.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_bush_low_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_bush_low_02.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_plain_high_01",
+      "name": "grass_plain_high_01",
+      "display_name": "草 高 01",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "高草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_plain_high_01",
+      "dimensions": [
+        0.946,
+        0.542,
+        1.215
+      ],
+      "triangles": 220,
+      "output": "roblox/model/forest_nature/grass_plain_high_01.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_plain_high_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_plain_high_01.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_plain_high_02",
+      "name": "grass_plain_high_02",
+      "display_name": "草 高 02",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "高草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_plain_high_02",
+      "dimensions": [
+        0.929,
+        0.691,
+        1.242
+      ],
+      "triangles": 220,
+      "output": "roblox/model/forest_nature/grass_plain_high_02.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_plain_high_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_plain_high_02.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_plain_low_01",
+      "name": "grass_plain_low_01",
+      "display_name": "草 矮 01",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "矮草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_plain_low_01",
+      "dimensions": [
+        0.521,
+        0.5,
+        0.632
+      ],
+      "triangles": 220,
+      "output": "roblox/model/forest_nature/grass_plain_low_01.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_plain_low_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_plain_low_01.png"
+    },
+    {
+      "asset_id": "forest_nature/grass_plain_low_02",
+      "name": "grass_plain_low_02",
+      "display_name": "草 矮 02",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "矮草"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Grass_plain_low_02",
+      "dimensions": [
+        0.428,
+        0.6,
+        0.575
+      ],
+      "triangles": 220,
+      "output": "roblox/model/forest_nature/grass_plain_low_02.fbx",
+      "output_vc": "roblox/model/forest_nature/grass_plain_low_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/grass_plain_low_02.png"
+    },
+    {
+      "asset_id": "forest_nature/log_big_hollow",
+      "name": "log_big_hollow",
+      "display_name": "大原木 空心",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木",
+        "空心"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Log_big_hollow",
+      "dimensions": [
+        8.308,
+        2.264,
+        2.193
+      ],
+      "triangles": 148,
+      "output": "roblox/model/forest_nature/log_big_hollow.fbx",
+      "output_vc": "roblox/model/forest_nature/log_big_hollow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/log_big_hollow.png"
+    },
+    {
+      "asset_id": "forest_nature/log_big_knotty",
+      "name": "log_big_knotty",
+      "display_name": "大原木 多节",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木",
+        "多节"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Log_big_knotty",
+      "dimensions": [
+        8.277,
+        2.771,
+        2.848
+      ],
+      "triangles": 202,
+      "output": "roblox/model/forest_nature/log_big_knotty.fbx",
+      "output_vc": "roblox/model/forest_nature/log_big_knotty_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/log_big_knotty.png"
+    },
+    {
+      "asset_id": "forest_nature/log_big_regular",
+      "name": "log_big_regular",
+      "display_name": "大原木",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Log_big_regular",
+      "dimensions": [
+        8.308,
+        2.261,
+        2.193
+      ],
+      "triangles": 112,
+      "output": "roblox/model/forest_nature/log_big_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/log_big_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/log_big_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/log_small_hollow",
+      "name": "log_small_hollow",
+      "display_name": "小原木 空心",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木",
+        "空心"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Log_small_hollow",
+      "dimensions": [
+        5.391,
+        1.436,
+        1.406
+      ],
+      "triangles": 148,
+      "output": "roblox/model/forest_nature/log_small_hollow.fbx",
+      "output_vc": "roblox/model/forest_nature/log_small_hollow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/log_small_hollow.png"
+    },
+    {
+      "asset_id": "forest_nature/log_small_knotty",
+      "name": "log_small_knotty",
+      "display_name": "小原木 多节",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木",
+        "多节"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Log_small_knotty",
+      "dimensions": [
+        5.474,
+        2.073,
+        1.406
+      ],
+      "triangles": 202,
+      "output": "roblox/model/forest_nature/log_small_knotty.fbx",
+      "output_vc": "roblox/model/forest_nature/log_small_knotty_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/log_small_knotty.png"
+    },
+    {
+      "asset_id": "forest_nature/log_small_regular",
+      "name": "log_small_regular",
+      "display_name": "小原木",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Log_small_regular",
+      "dimensions": [
+        5.392,
+        1.458,
+        1.406
+      ],
+      "triangles": 112,
+      "output": "roblox/model/forest_nature/log_small_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/log_small_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/log_small_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_brown",
+      "name": "mushroom_big_brown",
+      "display_name": "棕色大蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "大蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_brown",
+      "dimensions": [
+        0.406,
+        0.427,
+        0.512
+      ],
+      "triangles": 132,
+      "output": "roblox/model/forest_nature/mushroom_big_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_group_brown",
+      "name": "mushroom_big_group_brown",
+      "display_name": "棕色大蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "大蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_group_brown",
+      "dimensions": [
+        0.677,
+        0.58,
+        0.512
+      ],
+      "triangles": 396,
+      "output": "roblox/model/forest_nature/mushroom_big_group_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_group_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_group_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_group_red",
+      "name": "mushroom_big_group_red",
+      "display_name": "红色大蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "大蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_group_red",
+      "dimensions": [
+        0.671,
+        0.566,
+        0.521
+      ],
+      "triangles": 396,
+      "output": "roblox/model/forest_nature/mushroom_big_group_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_group_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_group_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_group_white",
+      "name": "mushroom_big_group_white",
+      "display_name": "白色大蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "大蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_group_white",
+      "dimensions": [
+        0.599,
+        0.509,
+        0.463
+      ],
+      "triangles": 396,
+      "output": "roblox/model/forest_nature/mushroom_big_group_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_group_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_group_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_group_yellow",
+      "name": "mushroom_big_group_yellow",
+      "display_name": "黄色大蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "大蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_group_yellow",
+      "dimensions": [
+        0.659,
+        0.533,
+        0.477
+      ],
+      "triangles": 396,
+      "output": "roblox/model/forest_nature/mushroom_big_group_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_group_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_group_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_red",
+      "name": "mushroom_big_red",
+      "display_name": "红色大蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "大蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_red",
+      "dimensions": [
+        0.387,
+        0.408,
+        0.492
+      ],
+      "triangles": 132,
+      "output": "roblox/model/forest_nature/mushroom_big_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_white",
+      "name": "mushroom_big_white",
+      "display_name": "白色大蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "大蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_white",
+      "dimensions": [
+        0.406,
+        0.427,
+        0.517
+      ],
+      "triangles": 132,
+      "output": "roblox/model/forest_nature/mushroom_big_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_big_yellow",
+      "name": "mushroom_big_yellow",
+      "display_name": "黄色大蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "大蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_big_yellow",
+      "dimensions": [
+        0.384,
+        0.404,
+        0.49
+      ],
+      "triangles": 132,
+      "output": "roblox/model/forest_nature/mushroom_big_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_big_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_big_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_brown",
+      "name": "mushroom_flat_brown",
+      "display_name": "棕色扁蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "扁蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_brown",
+      "dimensions": [
+        0.388,
+        0.388,
+        0.326
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_flat_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_group_brown",
+      "name": "mushroom_flat_group_brown",
+      "display_name": "棕色扁蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "扁蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_group_brown",
+      "dimensions": [
+        0.531,
+        0.418,
+        0.326
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_flat_group_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_group_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_group_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_group_red",
+      "name": "mushroom_flat_group_red",
+      "display_name": "红色扁蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "扁蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_group_red",
+      "dimensions": [
+        0.52,
+        0.412,
+        0.326
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_flat_group_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_group_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_group_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_group_white",
+      "name": "mushroom_flat_group_white",
+      "display_name": "白色扁蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "扁蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_group_white",
+      "dimensions": [
+        0.527,
+        0.411,
+        0.327
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_flat_group_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_group_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_group_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_group_yellow",
+      "name": "mushroom_flat_group_yellow",
+      "display_name": "黄色扁蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "扁蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_group_yellow",
+      "dimensions": [
+        0.556,
+        0.446,
+        0.342
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_flat_group_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_group_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_group_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_red",
+      "name": "mushroom_flat_red",
+      "display_name": "红色扁蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "扁蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_red",
+      "dimensions": [
+        0.406,
+        0.406,
+        0.331
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_flat_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_white",
+      "name": "mushroom_flat_white",
+      "display_name": "白色扁蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "扁蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_white",
+      "dimensions": [
+        0.369,
+        0.368,
+        0.3
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_flat_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_flat_yellow",
+      "name": "mushroom_flat_yellow",
+      "display_name": "黄色扁蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "扁蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_flat_yellow",
+      "dimensions": [
+        0.362,
+        0.363,
+        0.315
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_flat_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_flat_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_flat_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_brown",
+      "name": "mushroom_high_brown",
+      "display_name": "棕色高蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "高蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_brown",
+      "dimensions": [
+        0.221,
+        0.221,
+        0.309
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_high_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_group_brown",
+      "name": "mushroom_high_group_brown",
+      "display_name": "棕色高蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "高蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_group_brown",
+      "dimensions": [
+        0.32,
+        0.264,
+        0.309
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_high_group_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_group_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_group_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_group_red",
+      "name": "mushroom_high_group_red",
+      "display_name": "红色高蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "高蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_group_red",
+      "dimensions": [
+        0.303,
+        0.25,
+        0.293
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_high_group_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_group_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_group_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_group_white",
+      "name": "mushroom_high_group_white",
+      "display_name": "白色高蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "高蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_group_white",
+      "dimensions": [
+        0.309,
+        0.255,
+        0.299
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_high_group_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_group_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_group_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_group_yellow",
+      "name": "mushroom_high_group_yellow",
+      "display_name": "黄色高蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "高蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_group_yellow",
+      "dimensions": [
+        0.343,
+        0.283,
+        0.331
+      ],
+      "triangles": 432,
+      "output": "roblox/model/forest_nature/mushroom_high_group_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_group_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_group_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_red",
+      "name": "mushroom_high_red",
+      "display_name": "红色高蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "高蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_red",
+      "dimensions": [
+        0.207,
+        0.207,
+        0.289
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_high_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_white",
+      "name": "mushroom_high_white",
+      "display_name": "白色高蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "高蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_white",
+      "dimensions": [
+        0.229,
+        0.227,
+        0.318
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_high_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_high_yellow",
+      "name": "mushroom_high_yellow",
+      "display_name": "黄色高蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "高蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_high_yellow",
+      "dimensions": [
+        0.198,
+        0.196,
+        0.274
+      ],
+      "triangles": 144,
+      "output": "roblox/model/forest_nature/mushroom_high_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_high_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_high_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_brown",
+      "name": "mushroom_wide_brown",
+      "display_name": "棕色宽蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "宽蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_brown",
+      "dimensions": [
+        0.307,
+        0.306,
+        0.285
+      ],
+      "triangles": 128,
+      "output": "roblox/model/forest_nature/mushroom_wide_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_group_brown",
+      "name": "mushroom_wide_group_brown",
+      "display_name": "棕色宽蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "棕色",
+        "宽蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_group_brown",
+      "dimensions": [
+        0.39,
+        0.296,
+        0.276
+      ],
+      "triangles": 384,
+      "output": "roblox/model/forest_nature/mushroom_wide_group_brown.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_group_brown_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_group_brown.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_group_red",
+      "name": "mushroom_wide_group_red",
+      "display_name": "红色宽蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "宽蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_group_red",
+      "dimensions": [
+        0.405,
+        0.306,
+        0.285
+      ],
+      "triangles": 384,
+      "output": "roblox/model/forest_nature/mushroom_wide_group_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_group_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_group_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_group_white",
+      "name": "mushroom_wide_group_white",
+      "display_name": "白色宽蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "宽蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_group_white",
+      "dimensions": [
+        0.353,
+        0.265,
+        0.247
+      ],
+      "triangles": 384,
+      "output": "roblox/model/forest_nature/mushroom_wide_group_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_group_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_group_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_group_yellow",
+      "name": "mushroom_wide_group_yellow",
+      "display_name": "黄色宽蘑菇 一丛",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "宽蘑菇",
+        "一丛",
+        "蘑菇丛"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_group_yellow",
+      "dimensions": [
+        0.393,
+        0.295,
+        0.274
+      ],
+      "triangles": 384,
+      "output": "roblox/model/forest_nature/mushroom_wide_group_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_group_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_group_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_red",
+      "name": "mushroom_wide_red",
+      "display_name": "红色宽蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "红色",
+        "宽蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_red",
+      "dimensions": [
+        0.319,
+        0.319,
+        0.297
+      ],
+      "triangles": 128,
+      "output": "roblox/model/forest_nature/mushroom_wide_red.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_red_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_red.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_white",
+      "name": "mushroom_wide_white",
+      "display_name": "白色宽蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "白色",
+        "宽蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_white",
+      "dimensions": [
+        0.259,
+        0.259,
+        0.241
+      ],
+      "triangles": 128,
+      "output": "roblox/model/forest_nature/mushroom_wide_white.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_white_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_white.png"
+    },
+    {
+      "asset_id": "forest_nature/mushroom_wide_yellow",
+      "name": "mushroom_wide_yellow",
+      "display_name": "黄色宽蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌类",
+        "森林",
+        "黄色",
+        "宽蘑菇"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Mushroom_wide_yellow",
+      "dimensions": [
+        0.286,
+        0.286,
+        0.266
+      ],
+      "triangles": 128,
+      "output": "roblox/model/forest_nature/mushroom_wide_yellow.fbx",
+      "output_vc": "roblox/model/forest_nature/mushroom_wide_yellow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/mushroom_wide_yellow.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_average_01",
+      "name": "stone_average_01",
+      "display_name": "中型石头 01",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_average_01",
+      "dimensions": [
+        1.839,
+        2.261,
+        0.899
+      ],
+      "triangles": 96,
+      "output": "roblox/model/forest_nature/stone_average_01.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_average_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_average_01.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_average_01_mossy",
+      "name": "stone_average_01_mossy",
+      "display_name": "中型石头 01 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_average_01_mossy",
+      "dimensions": [
+        1.849,
+        2.288,
+        0.921
+      ],
+      "triangles": 174,
+      "output": "roblox/model/forest_nature/stone_average_01_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_average_01_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_average_01_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_average_02",
+      "name": "stone_average_02",
+      "display_name": "中型石头 02",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_average_02",
+      "dimensions": [
+        2.225,
+        2.085,
+        0.994
+      ],
+      "triangles": 96,
+      "output": "roblox/model/forest_nature/stone_average_02.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_average_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_average_02.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_average_02_mossy",
+      "name": "stone_average_02_mossy",
+      "display_name": "中型石头 02 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_average_02_mossy",
+      "dimensions": [
+        2.25,
+        2.111,
+        1.009
+      ],
+      "triangles": 160,
+      "output": "roblox/model/forest_nature/stone_average_02_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_average_02_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_average_02_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_average_03",
+      "name": "stone_average_03",
+      "display_name": "中型石头 03",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_average_03",
+      "dimensions": [
+        2.341,
+        2.396,
+        0.854
+      ],
+      "triangles": 96,
+      "output": "roblox/model/forest_nature/stone_average_03.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_average_03_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_average_03.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_average_03_mossy",
+      "name": "stone_average_03_mossy",
+      "display_name": "中型石头 03 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_average_03_mossy",
+      "dimensions": [
+        2.37,
+        2.437,
+        0.882
+      ],
+      "triangles": 172,
+      "output": "roblox/model/forest_nature/stone_average_03_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_average_03_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_average_03_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_big_01",
+      "name": "stone_big_01",
+      "display_name": "大石头 01",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_big_01",
+      "dimensions": [
+        5.631,
+        5.314,
+        2.425
+      ],
+      "triangles": 240,
+      "output": "roblox/model/forest_nature/stone_big_01.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_big_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_big_01.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_big_01_mossy",
+      "name": "stone_big_01_mossy",
+      "display_name": "大石头 01 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_big_01_mossy",
+      "dimensions": [
+        5.694,
+        5.384,
+        2.497
+      ],
+      "triangles": 374,
+      "output": "roblox/model/forest_nature/stone_big_01_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_big_01_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_big_01_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_big_02",
+      "name": "stone_big_02",
+      "display_name": "大石头 02",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_big_02",
+      "dimensions": [
+        5.117,
+        4.87,
+        3.453
+      ],
+      "triangles": 240,
+      "output": "roblox/model/forest_nature/stone_big_02.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_big_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_big_02.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_big_02_mossy",
+      "name": "stone_big_02_mossy",
+      "display_name": "大石头 02 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_big_02_mossy",
+      "dimensions": [
+        5.184,
+        4.944,
+        3.51
+      ],
+      "triangles": 384,
+      "output": "roblox/model/forest_nature/stone_big_02_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_big_02_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_big_02_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_big_03",
+      "name": "stone_big_03",
+      "display_name": "大石头 03",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_big_03",
+      "dimensions": [
+        6.493,
+        6.351,
+        2.596
+      ],
+      "triangles": 240,
+      "output": "roblox/model/forest_nature/stone_big_03.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_big_03_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_big_03.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_big_03_mossy",
+      "name": "stone_big_03_mossy",
+      "display_name": "大石头 03 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_big_03_mossy",
+      "dimensions": [
+        6.526,
+        6.428,
+        2.783
+      ],
+      "triangles": 366,
+      "output": "roblox/model/forest_nature/stone_big_03_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_big_03_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_big_03_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_group_average",
+      "name": "stone_group_average",
+      "display_name": "中型碎石堆",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "碎石",
+        "一堆"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_group_average",
+      "dimensions": [
+        2.939,
+        2.898,
+        1.111
+      ],
+      "triangles": 216,
+      "output": "roblox/model/forest_nature/stone_group_average.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_group_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_group_average.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_group_average_mossy",
+      "name": "stone_group_average_mossy",
+      "display_name": "中型碎石堆 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "碎石",
+        "一堆",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_group_average_mossy",
+      "dimensions": [
+        2.969,
+        2.933,
+        1.146
+      ],
+      "triangles": 382,
+      "output": "roblox/model/forest_nature/stone_group_average_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_group_average_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_group_average_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_group_big",
+      "name": "stone_group_big",
+      "display_name": "大碎石堆",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "碎石",
+        "一堆"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_group_big",
+      "dimensions": [
+        5.557,
+        5.077,
+        3.101
+      ],
+      "triangles": 384,
+      "output": "roblox/model/forest_nature/stone_group_big.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_group_big_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_group_big.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_group_big_mossy",
+      "name": "stone_group_big_mossy",
+      "display_name": "大碎石堆 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "碎石",
+        "一堆",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_group_big_mossy",
+      "dimensions": [
+        5.581,
+        5.125,
+        3.143
+      ],
+      "triangles": 656,
+      "output": "roblox/model/forest_nature/stone_group_big_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_group_big_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_group_big_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_group_small",
+      "name": "stone_group_small",
+      "display_name": "小碎石堆",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "碎石",
+        "一堆"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_group_small",
+      "dimensions": [
+        1.217,
+        1.051,
+        0.368
+      ],
+      "triangles": 60,
+      "output": "roblox/model/forest_nature/stone_group_small.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_group_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_group_small.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_group_small_mossy",
+      "name": "stone_group_small_mossy",
+      "display_name": "小碎石堆 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "碎石",
+        "一堆",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_group_small_mossy",
+      "dimensions": [
+        1.231,
+        1.068,
+        0.383
+      ],
+      "triangles": 124,
+      "output": "roblox/model/forest_nature/stone_group_small_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_group_small_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_group_small_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_small_01",
+      "name": "stone_small_01",
+      "display_name": "小石头 01",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_small_01",
+      "dimensions": [
+        0.985,
+        0.923,
+        0.448
+      ],
+      "triangles": 24,
+      "output": "roblox/model/forest_nature/stone_small_01.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_small_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_small_01.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_small_01_mossy",
+      "name": "stone_small_01_mossy",
+      "display_name": "小石头 01 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_small_01_mossy",
+      "dimensions": [
+        1.014,
+        0.947,
+        0.472
+      ],
+      "triangles": 46,
+      "output": "roblox/model/forest_nature/stone_small_01_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_small_01_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_small_01_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_small_02",
+      "name": "stone_small_02",
+      "display_name": "小石头 02",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_small_02",
+      "dimensions": [
+        0.815,
+        0.801,
+        0.332
+      ],
+      "triangles": 24,
+      "output": "roblox/model/forest_nature/stone_small_02.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_small_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_small_02.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_small_02_mossy",
+      "name": "stone_small_02_mossy",
+      "display_name": "小石头 02 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_small_02_mossy",
+      "dimensions": [
+        0.824,
+        0.809,
+        0.341
+      ],
+      "triangles": 38,
+      "output": "roblox/model/forest_nature/stone_small_02_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_small_02_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_small_02_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_small_03",
+      "name": "stone_small_03",
+      "display_name": "小石头 03",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_small_03",
+      "dimensions": [
+        0.752,
+        0.815,
+        0.39
+      ],
+      "triangles": 24,
+      "output": "roblox/model/forest_nature/stone_small_03.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_small_03_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_small_03.png"
+    },
+    {
+      "asset_id": "forest_nature/stone_small_03_mossy",
+      "name": "stone_small_03_mossy",
+      "display_name": "小石头 03 长苔",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "森林",
+        "青苔",
+        "苔藓"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stone_small_03_mossy",
+      "dimensions": [
+        0.758,
+        0.822,
+        0.396
+      ],
+      "triangles": 38,
+      "output": "roblox/model/forest_nature/stone_small_03_mossy.fbx",
+      "output_vc": "roblox/model/forest_nature/stone_small_03_mossy_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stone_small_03_mossy.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_average_flat",
+      "name": "stump_average_flat",
+      "display_name": "中型树桩 平",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_average_flat",
+      "dimensions": [
+        2.999,
+        2.829,
+        0.923
+      ],
+      "triangles": 130,
+      "output": "roblox/model/forest_nature/stump_average_flat.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_average_flat_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_average_flat.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_average_high",
+      "name": "stump_average_high",
+      "display_name": "中型树桩 高",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_average_high",
+      "dimensions": [
+        3.257,
+        2.873,
+        3.58
+      ],
+      "triangles": 148,
+      "output": "roblox/model/forest_nature/stump_average_high.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_average_high_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_average_high.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_average_hollow",
+      "name": "stump_average_hollow",
+      "display_name": "中型树桩 空心",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_average_hollow",
+      "dimensions": [
+        2.999,
+        2.829,
+        1.084
+      ],
+      "triangles": 218,
+      "output": "roblox/model/forest_nature/stump_average_hollow.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_average_hollow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_average_hollow.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_average_low",
+      "name": "stump_average_low",
+      "display_name": "中型树桩 矮",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_average_low",
+      "dimensions": [
+        2.88,
+        2.731,
+        1.074
+      ],
+      "triangles": 154,
+      "output": "roblox/model/forest_nature/stump_average_low.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_average_low_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_average_low.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_big_flat",
+      "name": "stump_big_flat",
+      "display_name": "大树桩 平",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_big_flat",
+      "dimensions": [
+        5.486,
+        5.486,
+        1.454
+      ],
+      "triangles": 160,
+      "output": "roblox/model/forest_nature/stump_big_flat.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_big_flat_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_big_flat.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_big_high",
+      "name": "stump_big_high",
+      "display_name": "大树桩 高",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_big_high",
+      "dimensions": [
+        5.23,
+        5.287,
+        5.085
+      ],
+      "triangles": 178,
+      "output": "roblox/model/forest_nature/stump_big_high.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_big_high_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_big_high.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_big_hollow",
+      "name": "stump_big_hollow",
+      "display_name": "大树桩 空心",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_big_hollow",
+      "dimensions": [
+        5.313,
+        5.551,
+        1.712
+      ],
+      "triangles": 248,
+      "output": "roblox/model/forest_nature/stump_big_hollow.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_big_hollow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_big_hollow.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_big_low",
+      "name": "stump_big_low",
+      "display_name": "大树桩 矮",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_big_low",
+      "dimensions": [
+        5.686,
+        5.445,
+        1.615
+      ],
+      "triangles": 176,
+      "output": "roblox/model/forest_nature/stump_big_low.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_big_low_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_big_low.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_small_flat",
+      "name": "stump_small_flat",
+      "display_name": "小树桩 平",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_small_flat",
+      "dimensions": [
+        1.023,
+        1.006,
+        0.787
+      ],
+      "triangles": 62,
+      "output": "roblox/model/forest_nature/stump_small_flat.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_small_flat_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_small_flat.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_small_high",
+      "name": "stump_small_high",
+      "display_name": "小树桩 高",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_small_high",
+      "dimensions": [
+        1.043,
+        0.997,
+        2.027
+      ],
+      "triangles": 78,
+      "output": "roblox/model/forest_nature/stump_small_high.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_small_high_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_small_high.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_small_hollow",
+      "name": "stump_small_hollow",
+      "display_name": "小树桩 空心",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_small_hollow",
+      "dimensions": [
+        1.024,
+        0.985,
+        0.847
+      ],
+      "triangles": 110,
+      "output": "roblox/model/forest_nature/stump_small_hollow.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_small_hollow_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_small_hollow.png"
+    },
+    {
+      "asset_id": "forest_nature/stump_small_low",
+      "name": "stump_small_low",
+      "display_name": "小树桩 矮",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "树根",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Stump_small_low",
+      "dimensions": [
+        1.041,
+        0.995,
+        0.925
+      ],
+      "triangles": 78,
+      "output": "roblox/model/forest_nature/stump_small_low.fbx",
+      "output_vc": "roblox/model/forest_nature/stump_small_low_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/stump_small_low.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_birch_bare",
+      "name": "tree_birch_bare",
+      "display_name": "白桦 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "白桦",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Birch_bare",
+      "dimensions": [
+        7.237,
+        5.951,
+        16.92
+      ],
+      "triangles": 611,
+      "output": "roblox/model/forest_nature/tree_birch_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_birch_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_birch_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_birch_regular",
+      "name": "tree_birch_regular",
+      "display_name": "白桦",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "白桦"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Birch_regular",
+      "dimensions": [
+        8.571,
+        8.602,
+        17.947
+      ],
+      "triangles": 800,
+      "output": "roblox/model/forest_nature/tree_birch_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_birch_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_birch_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_fir_average",
+      "name": "tree_fir_average",
+      "display_name": "中型冷杉",
+      "keywords": [
+        "树",
+        "针叶树",
+        "冷杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Fir_average",
+      "dimensions": [
+        20.063,
+        19.232,
+        26.642
+      ],
+      "triangles": 1516,
+      "output": "roblox/model/forest_nature/tree_fir_average.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_fir_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_fir_average.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_fir_low_less_foliage",
+      "name": "tree_fir_low_less_foliage",
+      "display_name": "矮冷杉 稀疏",
+      "keywords": [
+        "树",
+        "针叶树",
+        "冷杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Fir_low_less_foliage",
+      "dimensions": [
+        13.417,
+        14.451,
+        21.868
+      ],
+      "triangles": 942,
+      "output": "roblox/model/forest_nature/tree_fir_low_less_foliage.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_fir_low_less_foliage_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_fir_low_less_foliage.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_fir_small",
+      "name": "tree_fir_small",
+      "display_name": "小冷杉",
+      "keywords": [
+        "树",
+        "针叶树",
+        "冷杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Fir_small",
+      "dimensions": [
+        10.23,
+        11.019,
+        14.436
+      ],
+      "triangles": 942,
+      "output": "roblox/model/forest_nature/tree_fir_small.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_fir_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_fir_small.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_oak_bare",
+      "name": "tree_oak_bare",
+      "display_name": "橡树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "橡树",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Oak_bare",
+      "dimensions": [
+        23.911,
+        14.621,
+        19.847
+      ],
+      "triangles": 940,
+      "output": "roblox/model/forest_nature/tree_oak_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_oak_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_oak_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_oak_regular",
+      "name": "tree_oak_regular",
+      "display_name": "橡树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "橡树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Oak_regular",
+      "dimensions": [
+        31.438,
+        21.781,
+        27.404
+      ],
+      "triangles": 1272,
+      "output": "roblox/model/forest_nature/tree_oak_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_oak_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_oak_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_pine_average",
+      "name": "tree_pine_average",
+      "display_name": "中型松树",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "森林",
+        "松林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Pine_average",
+      "dimensions": [
+        23.777,
+        23.968,
+        45.642
+      ],
+      "triangles": 10361,
+      "output": "roblox/model/forest_nature/tree_pine_average.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_pine_average_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_pine_average.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_pine_small",
+      "name": "tree_pine_small",
+      "display_name": "小松树",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "森林",
+        "松林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Pine_small",
+      "dimensions": [
+        18.259,
+        17.483,
+        35.049
+      ],
+      "triangles": 7555,
+      "output": "roblox/model/forest_nature/tree_pine_small.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_pine_small_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_pine_small.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_spruce_average_01",
+      "name": "tree_spruce_average_01",
+      "display_name": "中型云杉 01",
+      "keywords": [
+        "树",
+        "针叶树",
+        "云杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Spruce_average_01",
+      "dimensions": [
+        14.325,
+        14.623,
+        22.991
+      ],
+      "triangles": 494,
+      "output": "roblox/model/forest_nature/tree_spruce_average_01.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_spruce_average_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_spruce_average_01.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_spruce_average_02",
+      "name": "tree_spruce_average_02",
+      "display_name": "中型云杉 02",
+      "keywords": [
+        "树",
+        "针叶树",
+        "云杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Spruce_average_02",
+      "dimensions": [
+        14.363,
+        14.241,
+        23.417
+      ],
+      "triangles": 494,
+      "output": "roblox/model/forest_nature/tree_spruce_average_02.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_spruce_average_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_spruce_average_02.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_spruce_small_01",
+      "name": "tree_spruce_small_01",
+      "display_name": "小云杉 01",
+      "keywords": [
+        "树",
+        "针叶树",
+        "云杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Spruce_small_01",
+      "dimensions": [
+        10.577,
+        10.261,
+        18.256
+      ],
+      "triangles": 366,
+      "output": "roblox/model/forest_nature/tree_spruce_small_01.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_spruce_small_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_spruce_small_01.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_spruce_small_02",
+      "name": "tree_spruce_small_02",
+      "display_name": "小云杉 02",
+      "keywords": [
+        "树",
+        "针叶树",
+        "云杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Spruce_small_02",
+      "dimensions": [
+        11.122,
+        11.24,
+        18.245
+      ],
+      "triangles": 366,
+      "output": "roblox/model/forest_nature/tree_spruce_small_02.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_spruce_small_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_spruce_small_02.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_spruce_tiny_01",
+      "name": "tree_spruce_tiny_01",
+      "display_name": "极小云杉 01",
+      "keywords": [
+        "树",
+        "针叶树",
+        "云杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Spruce_tiny_01",
+      "dimensions": [
+        5.43,
+        5.501,
+        11.005
+      ],
+      "triangles": 302,
+      "output": "roblox/model/forest_nature/tree_spruce_tiny_01.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_spruce_tiny_01_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_spruce_tiny_01.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_spruce_tiny_02",
+      "name": "tree_spruce_tiny_02",
+      "display_name": "极小云杉 02",
+      "keywords": [
+        "树",
+        "针叶树",
+        "云杉",
+        "森林",
+        "圣诞树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_Spruce_tiny_02",
+      "dimensions": [
+        7.665,
+        7.579,
+        10.981
+      ],
+      "triangles": 302,
+      "output": "roblox/model/forest_nature/tree_spruce_tiny_02.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_spruce_tiny_02_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_spruce_tiny_02.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_average_bare",
+      "name": "tree_average_bare",
+      "display_name": "中等阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_average_bare",
+      "dimensions": [
+        12.086,
+        6.119,
+        14.301
+      ],
+      "triangles": 232,
+      "output": "roblox/model/forest_nature/tree_average_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_average_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_average_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_average_lush",
+      "name": "tree_average_lush",
+      "display_name": "中等阔叶树 茂密",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_average_lush",
+      "dimensions": [
+        14.67,
+        13.241,
+        14.662
+      ],
+      "triangles": 808,
+      "output": "roblox/model/forest_nature/tree_average_lush.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_average_lush_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_average_lush.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_average_regular",
+      "name": "tree_average_regular",
+      "display_name": "中等阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_average_regular",
+      "dimensions": [
+        14.688,
+        12.037,
+        14.622
+      ],
+      "triangles": 808,
+      "output": "roblox/model/forest_nature/tree_average_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_average_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_average_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_double_bare",
+      "name": "tree_double_bare",
+      "display_name": "双干阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_double_bare",
+      "dimensions": [
+        18.954,
+        15.358,
+        20.371
+      ],
+      "triangles": 1208,
+      "output": "roblox/model/forest_nature/tree_double_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_double_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_double_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_double_lush",
+      "name": "tree_double_lush",
+      "display_name": "双干阔叶树 茂密",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_double_lush",
+      "dimensions": [
+        23.504,
+        17.095,
+        23.549
+      ],
+      "triangles": 890,
+      "output": "roblox/model/forest_nature/tree_double_lush.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_double_lush_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_double_lush.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_double_regular",
+      "name": "tree_double_regular",
+      "display_name": "双干阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_double_regular",
+      "dimensions": [
+        21.878,
+        15.719,
+        20.823
+      ],
+      "triangles": 1794,
+      "output": "roblox/model/forest_nature/tree_double_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_double_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_double_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_giant_bare",
+      "name": "tree_giant_bare",
+      "display_name": "巨型阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_giant_bare",
+      "dimensions": [
+        22.945,
+        25.04,
+        29.725
+      ],
+      "triangles": 2587,
+      "output": "roblox/model/forest_nature/tree_giant_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_giant_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_giant_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_giant_lush",
+      "name": "tree_giant_lush",
+      "display_name": "巨型阔叶树 茂密",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_giant_lush",
+      "dimensions": [
+        27.556,
+        28.236,
+        32.081
+      ],
+      "triangles": 8347,
+      "output": "roblox/model/forest_nature/tree_giant_lush.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_giant_lush_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_giant_lush.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_giant_regular",
+      "name": "tree_giant_regular",
+      "display_name": "巨型阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_giant_regular",
+      "dimensions": [
+        25.204,
+        26.831,
+        31.79
+      ],
+      "triangles": 8347,
+      "output": "roblox/model/forest_nature/tree_giant_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_giant_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_giant_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_high_bare",
+      "name": "tree_high_bare",
+      "display_name": "高阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_high_bare",
+      "dimensions": [
+        21.42,
+        14.553,
+        17.432
+      ],
+      "triangles": 420,
+      "output": "roblox/model/forest_nature/tree_high_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_high_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_high_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_high_lush",
+      "name": "tree_high_lush",
+      "display_name": "高阔叶树 茂密",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_high_lush",
+      "dimensions": [
+        25.655,
+        21.443,
+        22.888
+      ],
+      "triangles": 928,
+      "output": "roblox/model/forest_nature/tree_high_lush.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_high_lush_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_high_lush.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_high_regular",
+      "name": "tree_high_regular",
+      "display_name": "高阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_high_regular",
+      "dimensions": [
+        23.453,
+        22.452,
+        22.344
+      ],
+      "triangles": 1284,
+      "output": "roblox/model/forest_nature/tree_high_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_high_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_high_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_low_bare",
+      "name": "tree_low_bare",
+      "display_name": "矮阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_low_bare",
+      "dimensions": [
+        4.048,
+        2.525,
+        9.228
+      ],
+      "triangles": 178,
+      "output": "roblox/model/forest_nature/tree_low_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_low_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_low_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_low_lush",
+      "name": "tree_low_lush",
+      "display_name": "矮阔叶树 茂密",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_low_lush",
+      "dimensions": [
+        5.996,
+        4.838,
+        10.018
+      ],
+      "triangles": 408,
+      "output": "roblox/model/forest_nature/tree_low_lush.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_low_lush_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_low_lush.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_low_regular",
+      "name": "tree_low_regular",
+      "display_name": "矮阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_low_regular",
+      "dimensions": [
+        5.138,
+        4.376,
+        9.812
+      ],
+      "triangles": 408,
+      "output": "roblox/model/forest_nature/tree_low_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_low_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_low_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_small_bare",
+      "name": "tree_small_bare",
+      "display_name": "小阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_small_bare",
+      "dimensions": [
+        0.955,
+        0.603,
+        4.442
+      ],
+      "triangles": 58,
+      "output": "roblox/model/forest_nature/tree_small_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_small_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_small_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_small_regular",
+      "name": "tree_small_regular",
+      "display_name": "小阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_small_regular",
+      "dimensions": [
+        2.299,
+        2.349,
+        7.698
+      ],
+      "triangles": 196,
+      "output": "roblox/model/forest_nature/tree_small_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_small_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_small_regular.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_tiny_bare",
+      "name": "tree_tiny_bare",
+      "display_name": "极小阔叶树 光秃",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "光秃",
+        "枯树",
+        "冬天"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_tiny_bare",
+      "dimensions": [
+        1.621,
+        2.041,
+        3.636
+      ],
+      "triangles": 205,
+      "output": "roblox/model/forest_nature/tree_tiny_bare.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_tiny_bare_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_tiny_bare.png"
+    },
+    {
+      "asset_id": "forest_nature/tree_tiny_regular",
+      "name": "tree_tiny_regular",
+      "display_name": "极小阔叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/Low_Poly_Forest_Nature_Set/forest_nature_set_all_in.blend#Tree_tiny_regular",
+      "dimensions": [
+        2.577,
+        2.856,
+        4.332
+      ],
+      "triangles": 133,
+      "output": "roblox/model/forest_nature/tree_tiny_regular.fbx",
+      "output_vc": "roblox/model/forest_nature/tree_tiny_regular_vc.fbx",
+      "preview": "resource/model/forest_nature/previews/tree_tiny_regular.png"
+    }
+  ]
+}

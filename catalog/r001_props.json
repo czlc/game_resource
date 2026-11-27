@@ -1,0 +1,88 @@
+{
+  "pack": "r001_props",
+  "kind": "model",
+  "title": "R001 Game Props",
+  "source": "source/model/r001",
+  "tool": "tools/model/parsers/r001_props.py",
+  "usage": "FBX 按 roblox/model/r001_props/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/r001_props/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/r001_props/library.blend",
+  "processing": {
+    "scale": 100,
+    "units": "source FBX published unchanged (global_scale 0.01, -Z forward, Y up, checked in Studio); x100 in library.blend gives 1 unit = 1 stud",
+    "axis": "as exported by D:/blender_models scripts/roblox_export.py",
+    "pivot": "the source origin (on the ground, placed by the modeller)",
+    "material": "none: the colour is baked into vertex colours in the source; only the _vc.fbx exists; companion textures (laid over by the game) beside it"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/r001_props/wave_wall_caustics.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "r001_props/pet_follower_selector",
+      "name": "pet_follower_selector",
+      "display_name": "跟随宠物选择台",
+      "keywords": [
+        "宠物",
+        "跟随宠物",
+        "选择台",
+        "宠物选择",
+        "入口",
+        "告示牌",
+        "爪印",
+        "坡道",
+        "草地平台",
+        "鲨鱼",
+        "小猫",
+        "小龙"
+      ],
+      "category": "Prop/Interactive",
+      "source": "source/model/r001/PetFollowerSelector.fbx",
+      "dimensions": [
+        5.718,
+        3.527,
+        5.0
+      ],
+      "triangles": 5552,
+      "output": "roblox/model/r001_props/pet_follower_selector_vc.fbx",
+      "vc_note": "源文件只有顶点色，没有贴图，所以只有顶点色版",
+      "preview": "resource/model/r001_props/previews/pet_follower_selector.png"
+    },
+    {
+      "asset_id": "r001_props/wave_wall",
+      "name": "wave_wall",
+      "display_name": "巨浪墙",
+      "keywords": [
+        "巨浪",
+        "海浪",
+        "浪墙",
+        "大浪",
+        "水",
+        "跑酷",
+        "障碍",
+        "跑门",
+        "弧形墙"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/r001/Wave.fbx",
+      "dimensions": [
+        60.0,
+        7.932,
+        26.251
+      ],
+      "triangles": 164,
+      "output": "roblox/model/r001_props/wave_wall_vc.fbx",
+      "vc_note": "源文件只有顶点色，没有贴图，所以只有顶点色版",
+      "companions": [
+        "roblox/model/r001_props/wave_wall_caustics.png"
+      ],
+      "preview": "resource/model/r001_props/previews/wave_wall.png"
+    }
+  ]
+}

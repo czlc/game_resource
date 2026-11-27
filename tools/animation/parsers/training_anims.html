@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>训练动作（Training Animation Pack） 导出脚本</title><style>body{margin:0;background:#f4f6f2;color:#18312e;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:900px;margin:auto;padding:40px 30px}code{background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}a{color:#176b51}</style></head><body><main><p><a href="../../../conventions.html">资源整理规范</a></p><h1>训练动作（Training Animation Pack） 导出脚本</h1>
+<p>源：<code>source/animation/r15/Training Pack.rbxm</code>（RobloxAnimations.com）。根 Folder 下有 17 个 R15 KeyframeSequence（健身动作，部分带两次动作之间的“待机”姿势，两个是单帧姿势），另有 <code>_WeaponBindings</code>（手持物挂载说明）、<code>.README</code>（说明脚本，含授权条款）和 <code>RA_ProvenanceManifest</code>（来源清单），这三个不导出。</p>
+<h2>运行</h2><pre>python tools/animation/parsers/training_anims.py                     # 全部导出并发布
+python tools/animation/parsers/training_anims.py --pick a,b          # 试跑：只跑指定名字的几段，只生成 stage
+python tools/animation/parsers/training_anims.py --stage-only        # 全部生成到 stage，不发布
+python tools/animation/parsers/training_anims.py --reuse-previews    # 沿用已发布的预览，只重新导出 rbxm</pre>
+<h2>流程</h2><ol>
+<li>Lune 读源 rbxm，把整包放进 <code>ReplicatedStorage</code> 生成工作场景 <code>tools/work/training_anims/training_anims.rbxl</code>（源文件变了才重建，重建后要在 Studio 里重新打开）。</li>
+<li>每个 KeyframeSequence 单独写成 <code>roblox/animation/training_anims/&lt;名字&gt;.rbxm</code>，去掉它和所有 Pose 上的属性（作者的 <code>RA_*</code>、<code>Retargeted*</code>、<code>RetargetV2*</code> 重定向记录），写完读回确认属性为 0；再按下面的动画规范改名、处理手持物通道。身体关键帧、<code>KeyframeMarker</code> 和 Pose 下的 <code>Null</code> 占位保持原样。</li>
+<li>另开一个 Studio 窗口打开工作场景，把脚本生成的 <code>tools/work/training_anims/stager.luau</code> 粘到命令栏运行；视口要一直露在屏幕上。舞台用默认 R15 身体，用 <code>Animator:StepAnimations</code> 逐帧摆出每个时间点的姿势。</li>
+<li>同步：Studio 先闪一下品红色，脚本据此找到视口；之后每摆好一帧，视口左边的品红小块换一格位置（上、中、下轮流），脚本看到换到下一格才抓这一帧。Studio 不在前台时每秒只画约 15 次，跳格或长时间不换都会报错，不会悄悄少帧；webp 在全部抓完后再编码，不占抓帧的时间。</li>
+<li>预览 320×320、15 帧/秒，按动画原速；短于 1 秒的连放几遍凑够 1 秒，单帧姿势为一帧。每段一个装下全部帧的镜头，偏侧面视角，地板放在全部帧里身体最低点之下（卧推、引体向上时身体低于站立时的脚）。手持物不显示。</li>
+</ol>
+<h2>按动画规范处理（conventions.html §4.3）</h2><ul><li>KeyframeSequence 改名为素材名（如 <code>Barbell Squat_KeyframeSequence</code> → <code>barbell_squat</code>）。</li><li>手持物关节改成挂点：<code>Cylinder</code>（杠铃）、<code>Weight</code>（负重物）、<code>Right</code>（跳绳右手柄）→ <code>RightHeld</code>；<code>Left</code>（跳绳左手柄）→ <code>LeftHeld</code>。映射在脚本的 <code>HELD</code>，出现别的非身体关节就报错。</li><li>手持物通道按第一帧归零：作者留的固定偏移（杠铃深蹲 0, 0.85, 1.0，卧推 0, 0.82, 1.01 等）去掉，记在 catalog 的 <code>held[].zeroed_offset</code>；跳绳手柄和负重物保留相对第一帧的运动（<code>animated: true</code>）。</li><li>身体关键帧不改：写完读回，和源文件逐个核对时间、姿势、缓动、权重。</li><li><code>root_motion</code>：动作中 LowerTorso 移动超过 1 stud 的为根部位移（跳绳、引体向上、仰卧起坐）。</li><li>作者的 <code>_WeaponBindings</code> 是空的（<code>BindingCount = 0</code>），没有挂点参数；握法按 §4.3 由手持物自己的 <code>GripAttachment</code> 决定。</li></ul>
+<h2>授权</h2><p>见 catalog 的 <code>license</code>：只能在自己的 Roblox 游戏里使用，不得转售、分发或重新打包。</p>
+</main></body></html>

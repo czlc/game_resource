@@ -1,0 +1,354 @@
+{
+  "pack": "barbells",
+  "kind": "model",
+  "title": "Barbells Lv01-12",
+  "source": "source/model/杠铃",
+  "tool": "tools/model/parsers/barbells.py",
+  "usage": "FBX 按 roblox/model/barbells/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/barbells/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/barbells/library.blend",
+  "processing": {
+    "scale": 1.0,
+    "units": "whole pack x1: the source size, bars ~10 studs long",
+    "axis": "Blender source, Z-up, no rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "palette pixpal.png from the blend, embedded and beside the FBX; the _vc.fbx takes the palette colour per face corner"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/barbells/pixpal.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "barbells/barbell_lv01",
+      "name": "barbell_lv01",
+      "display_name": "面包杠铃（1 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "面包",
+        "食物",
+        "橙色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv01",
+      "dimensions": [
+        9.8,
+        2.5,
+        2.4
+      ],
+      "triangles": 628,
+      "output": "roblox/model/barbells/barbell_lv01.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv01_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv01.png",
+      "icon": "roblox/model/barbells/barbell_lv01_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv02",
+      "name": "barbell_lv02",
+      "display_name": "西瓜杠铃（2 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "西瓜",
+        "水果",
+        "绿色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv02",
+      "dimensions": [
+        9.4,
+        2.2,
+        2.47
+      ],
+      "triangles": 440,
+      "output": "roblox/model/barbells/barbell_lv02.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv02_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv02.png",
+      "icon": "roblox/model/barbells/barbell_lv02_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv03",
+      "name": "barbell_lv03",
+      "display_name": "纸杯蛋糕杠铃（3 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "纸杯蛋糕",
+        "甜品",
+        "紫色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv03",
+      "dimensions": [
+        9.86,
+        2.36,
+        2.83
+      ],
+      "triangles": 860,
+      "output": "roblox/model/barbells/barbell_lv03.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv03_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv03.png",
+      "icon": "roblox/model/barbells/barbell_lv03_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv04",
+      "name": "barbell_lv04",
+      "display_name": "汉堡杠铃（4 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "汉堡",
+        "食物",
+        "快餐"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv04",
+      "dimensions": [
+        10.0,
+        2.4,
+        2.63
+      ],
+      "triangles": 1036,
+      "output": "roblox/model/barbells/barbell_lv04.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv04_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv04.png",
+      "icon": "roblox/model/barbells/barbell_lv04_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv05",
+      "name": "barbell_lv05",
+      "display_name": "小黄鸭杠铃（5 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "小黄鸭",
+        "鸭子",
+        "黄色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv05",
+      "dimensions": [
+        10.26,
+        2.6,
+        2.5
+      ],
+      "triangles": 780,
+      "output": "roblox/model/barbells/barbell_lv05.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv05_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv05.png",
+      "icon": "roblox/model/barbells/barbell_lv05_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv06",
+      "name": "barbell_lv06",
+      "display_name": "蘑菇杠铃（6 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "蘑菇",
+        "红色",
+        "植物"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv06",
+      "dimensions": [
+        10.12,
+        2.62,
+        2.455
+      ],
+      "triangles": 652,
+      "output": "roblox/model/barbells/barbell_lv06.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv06_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv06.png",
+      "icon": "roblox/model/barbells/barbell_lv06_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv07",
+      "name": "barbell_lv07",
+      "display_name": "鲨鱼杠铃（7 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "鲨鱼",
+        "海洋",
+        "蓝色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv07",
+      "dimensions": [
+        10.3,
+        1.706,
+        2.35
+      ],
+      "triangles": 1336,
+      "output": "roblox/model/barbells/barbell_lv07.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv07_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv07.png",
+      "icon": "roblox/model/barbells/barbell_lv07_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv08",
+      "name": "barbell_lv08",
+      "display_name": "章鱼杠铃（8 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "章鱼",
+        "海洋",
+        "紫色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv08",
+      "dimensions": [
+        10.28,
+        2.5,
+        3.02
+      ],
+      "triangles": 912,
+      "output": "roblox/model/barbells/barbell_lv08.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv08_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv08.png",
+      "icon": "roblox/model/barbells/barbell_lv08_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv09",
+      "name": "barbell_lv09",
+      "display_name": "日月杠铃（9 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "太阳",
+        "月亮",
+        "星空"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv09",
+      "dimensions": [
+        10.2,
+        0.94,
+        2.927
+      ],
+      "triangles": 544,
+      "output": "roblox/model/barbells/barbell_lv09.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv09_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv09.png",
+      "icon": "roblox/model/barbells/barbell_lv09_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv10",
+      "name": "barbell_lv10",
+      "display_name": "行星杠铃（10 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "行星",
+        "土星",
+        "火箭",
+        "太空"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv10",
+      "dimensions": [
+        10.28,
+        2.84,
+        2.08
+      ],
+      "triangles": 482,
+      "output": "roblox/model/barbells/barbell_lv10.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv10_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv10.png",
+      "icon": "roblox/model/barbells/barbell_lv10_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv11",
+      "name": "barbell_lv11",
+      "display_name": "宝箱杠铃（11 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "宝箱",
+        "宝藏",
+        "金色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv11",
+      "dimensions": [
+        9.48,
+        2.628,
+        3.421
+      ],
+      "triangles": 1408,
+      "output": "roblox/model/barbells/barbell_lv11.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv11_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv11.png",
+      "icon": "roblox/model/barbells/barbell_lv11_icon.png"
+    },
+    {
+      "asset_id": "barbells/barbell_lv12",
+      "name": "barbell_lv12",
+      "display_name": "恐龙蛋杠铃（12 级）",
+      "keywords": [
+        "杠铃",
+        "举重",
+        "健身",
+        "力量训练",
+        "器械",
+        "恐龙",
+        "恐龙蛋",
+        "破壳",
+        "紫色"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/杠铃/barbells.blend#Barbell_Lv12",
+      "dimensions": [
+        10.48,
+        2.06,
+        3.76
+      ],
+      "triangles": 1500,
+      "output": "roblox/model/barbells/barbell_lv12.fbx",
+      "output_vc": "roblox/model/barbells/barbell_lv12_vc.fbx",
+      "preview": "resource/model/barbells/previews/barbell_lv12.png",
+      "icon": "roblox/model/barbells/barbell_lv12_icon.png"
+    }
+  ]
+}

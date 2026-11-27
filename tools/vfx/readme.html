@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roblox 特效包的导入流程</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:30px;line-height:1.3;margin:0 0 16px}h2{font-size:22px;margin:28px 0 10px}h3{font-size:18px;margin:22px 0 8px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{background:#f3f6f1}ul,ol{padding-left:24px}li{margin:6px 0}.back{display:inline-block;margin-bottom:14px;font-size:14px}@media(max-width:680px){main{padding:20px 16px}article{padding:20px}th,td{padding:8px;font-size:14px}}</style>
+</head>
+<body>
+<main>
+<a class="back" href="../../conventions.html">资源整理规范</a> · <a class="back" href="../../index.html">使用手册</a>
+<article>
+<h1>Roblox 特效包的导入流程</h1>
+<p>适用于 Roblox 原生特效包（<code>.rbxl</code>，特效由 ParticleEmitter、Beam、Trail 等组成）。目录与格式规则见根目录 <code>conventions.html</code>。</p>
+<h2>文件</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>作用</th>
+<th>包专用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>parsers/&lt;包名&gt;.lua</code></td>
+<td>解析器：列出包里的每个特效根对象，给出稳定引用（<code>文件夹/名称#n</code>）、作者摆放的地面高度和正面朝向</td>
+<td>是</td>
+</tr>
+<tr>
+<td><code>packs/&lt;包名&gt;.json</code></td>
+<td>包信息（来源、用法）、人工标记：<code>exclude</code> 不收录、<code>environment</code> 环境类、<code>light</code> 浅色背景录制，可用 <code>+</code> 组合；以及 <code>names</code>：每个条目的素材名，由 <code>build_catalog.py</code> 维护，永不改名、不复用</td>
+<td>是</td>
+</tr>
+<tr>
+<td><code>stager.lua</code></td>
+<td>Studio 里的标准舞台：隐藏/恢复全部特效、固定灯光、按发射方式摆放（点状配示范人物、区域配半透明框、光束两端配人物）、测量机制数据、按时间表依次播放</td>
+<td>否</td>
+</tr>
+<tr>
+<td><code>calibrate.py</code></td>
+<td>找出 Studio 视口在屏幕上的位置</td>
+<td>否</td>
+</tr>
+<tr>
+<td><code>record.py</code></td>
+<td>按与 <code>stager.lua</code> 相同的时间表截取视口，生成 320×320 动图和取色/暗色等旁注</td>
+<td>否</td>
+</tr>
+<tr>
+<td><code>build_catalog.py</code></td>
+<td>按发射方式分类（点状、区域、光束、环境），生成导出记录、复制预览、核对每件都能导出 rbxm、重建浏览页；<code>export_one</code> 供下载时现场导出一件</td>
+<td>否</td>
+</tr>
+<tr>
+<td><code>export_rbxm.luau</code></td>
+<td>用 Lune 直接读取 rbxl，把每个特效存成单独的 <code>.rbxm</code></td>
+<td>否</td>
+</tr>
+</tbody>
+</table>
+<h2>输出</h2>
+<ul>
+<li><code>resource/vfx/&lt;包名&gt;/previews/&lt;素材名&gt;.webp</code>：预览动图。</li>
+<li><code>&lt;素材名&gt;.rbxm</code>：不保存在库里。浏览页（<code>browse.bat</code>）点 RBXM 时由本地服务从源 rbxl 现场导出下载（<code>build_catalog.py</code> 的 <code>export_one</code>），约 1 秒。导出前核对源 rbxl 是否仍是构建时的版本（导出记录的 <code>source_sha256</code>）；源包更新后未重建时拒绝下载，页面提示先重新构建。</li>
+<li><code>catalog/&lt;包名&gt;.json</code>：导出记录。</li>
+<li>中间数据在 <code>tools/work/&lt;包名&gt;/</code>（不提交）：<code>metrics.json</code>（测量结果）、<code>rec/</code>（录制原件与旁注）。</li>
+</ul>
+<h2>步骤</h2>
+<ol>
+<li>在 Studio 打开源 rbxl。<strong>全程不要保存</strong>。</li>
+<li>在 <code>Workspace._PreviewStage</code> 下建两个 ModuleScript：<code>Stager</code>（<code>stager.lua</code>）和 <code>Parser</code>（<code>parsers/&lt;包名&gt;.lua</code>），执行 <code>S.load(require(Parser))</code>。</li>
+<li>对每个条目执行 <code>S.metrics(entry.inst)</code>，连同 <code>i</code>、<code>ref</code> 存为 <code>tools/work/&lt;包名&gt;/metrics.json</code>；结果较大时分批导出。</li>
+<li><code>python tools/vfx/calibrate.py</code> 找到视口坐标。</li>
+<li><code>python tools/vfx/build_catalog.py &lt;包名&gt; --items</code> 得到录制列表。在 Studio 执行 <code>S.hideAll(); S.applyLighting(); S.buildStage()</code>，再同时启动 <code>S.run(列表, t0)</code> 和 <code>python tools/vfx/record.py &lt;视口&gt; &lt;t0&gt; &lt;列表&gt; tools/work/&lt;包名&gt;/rec --pack &lt;包名&gt;</code>。录制期间视口不能被遮挡。每段录制的旁注记下它是哪个源条目（<code>ref</code>）、源文件的哪个版本（<code>source_sha256</code>）。</li>
+<li>旁注标为偏暗的条目会在下次 <code>--items</code> 中自动带上 <code>l</code>，补录即可。只补还没有录制的条目用 <code>--items --missing</code>；源文件更新后，旧录制全部作废，这条命令会列出全部条目。</li>
+<li>Studio 中执行 <code>S.restoreAll()</code>，然后关闭，不保存。</li>
+<li><code>python tools/vfx/build_catalog.py &lt;包名&gt;</code> 生成全部输出：先在 <code>tools/work/&lt;包名&gt;/stage/</code> 生成并检查（每件都有预览、rbxm 全部导出且发射器数量对得上），通过后才替换正式目录；失败时退出码为 1，正式目录不动。还没录完时加 <code>--partial</code>。</li>
+</ol>
+<h2>注意</h2>
+<ul>
+<li>条目序号只在一次 Studio 会话内有效；<code>restoreAll</code> 之后序号可能变化。录制前先按 <code>ref</code> 核对或重排 <code>S.list</code>，使其与 <code>metrics.json</code> 一致，因为 <code>record.py</code> 按 <code>metrics.json</code> 把序号翻译成 <code>ref</code>。构建只按 <code>ref</code> 和源文件版本取用录制，不按序号，所以重新解析、序号改变都不会把动图配错。</li>
+<li><code>stager.lua</code> 改动后要换新的 ModuleScript 实例再 <code>require</code>，否则 Studio 用的还是缓存的旧模块。</li>
+<li>删除特效走浏览页（<code>browse.bat</code>）：只是从浏览页隐藏，记在 <code>tools/browse_hidden.json</code>，文件和导出记录都保留。</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

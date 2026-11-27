@@ -1,0 +1,797 @@
+{
+  "pack": "medieval_village",
+  "kind": "model",
+  "title": "Medieval Village Pack",
+  "source": "source/model/Medieval_Pack",
+  "tool": "tools/model/parsers/medieval_village.py",
+  "usage": "FBX 按 roblox/model/medieval_village/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/medieval_village/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/medieval_village/library.blend",
+  "processing": {
+    "scale": 9.6,
+    "units": "whole pack x9.6 (studs.blend import): houses checked against the player",
+    "axis": "glTF Y-up -> Blender Z-up, no extra rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "source palettes, embedded and beside the FBX"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/medieval_village/colorpalette3.png",
+    "roblox/model/medieval_village/colorpalette2.png",
+    "roblox/model/medieval_village/colorpalette.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "medieval_village/barrel_001",
+      "name": "barrel_001",
+      "display_name": "木桶",
+      "keywords": [
+        "桶",
+        "木桶",
+        "酒桶",
+        "储物",
+        "容器"
+      ],
+      "category": "Prop/Barrel",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#barrel_1",
+      "dimensions": [
+        6.828,
+        6.828,
+        6.634
+      ],
+      "triangles": 298,
+      "output": "roblox/model/medieval_village/barrel_001.fbx",
+      "output_vc": "roblox/model/medieval_village/barrel_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/barrel_001.png"
+    },
+    {
+      "asset_id": "medieval_village/beer_barrel_001",
+      "name": "beer_barrel_001",
+      "display_name": "啤酒桶架",
+      "keywords": [
+        "桶",
+        "酒桶",
+        "啤酒",
+        "酒馆",
+        "木架"
+      ],
+      "category": "Prop/Barrel",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#beer_barrel",
+      "dimensions": [
+        10.747,
+        9.915,
+        14.184
+      ],
+      "triangles": 800,
+      "output": "roblox/model/medieval_village/beer_barrel_001.fbx",
+      "output_vc": "roblox/model/medieval_village/beer_barrel_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/beer_barrel_001.png"
+    },
+    {
+      "asset_id": "medieval_village/crate_001",
+      "name": "crate_001",
+      "display_name": "木箱 01",
+      "keywords": [
+        "箱子",
+        "木箱",
+        "货箱",
+        "储物",
+        "容器"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#box_1",
+      "dimensions": [
+        5.504,
+        5.504,
+        5.504
+      ],
+      "triangles": 238,
+      "output": "roblox/model/medieval_village/crate_001.fbx",
+      "output_vc": "roblox/model/medieval_village/crate_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/crate_001.png"
+    },
+    {
+      "asset_id": "medieval_village/crate_002",
+      "name": "crate_002",
+      "display_name": "木箱 02",
+      "keywords": [
+        "箱子",
+        "木箱",
+        "货箱",
+        "储物",
+        "容器"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#box_2",
+      "dimensions": [
+        5.983,
+        5.983,
+        5.983
+      ],
+      "triangles": 238,
+      "output": "roblox/model/medieval_village/crate_002.fbx",
+      "output_vc": "roblox/model/medieval_village/crate_002_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/crate_002.png"
+    },
+    {
+      "asset_id": "medieval_village/dynamite_box_closed",
+      "name": "dynamite_box_closed",
+      "display_name": "炸药箱（关）",
+      "keywords": [
+        "炸药",
+        "TNT",
+        "箱子",
+        "爆炸",
+        "矿山"
+      ],
+      "category": "Prop/Explosive",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#dynamite_closed",
+      "dimensions": [
+        5.561,
+        5.561,
+        5.504
+      ],
+      "triangles": 406,
+      "output": "roblox/model/medieval_village/dynamite_box_closed.fbx",
+      "output_vc": "roblox/model/medieval_village/dynamite_box_closed_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/dynamite_box_closed.png"
+    },
+    {
+      "asset_id": "medieval_village/dynamite_box_open",
+      "name": "dynamite_box_open",
+      "display_name": "炸药箱（开）",
+      "keywords": [
+        "炸药",
+        "TNT",
+        "雷管",
+        "爆炸",
+        "矿山"
+      ],
+      "category": "Prop/Explosive",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#dynamite_open",
+      "dimensions": [
+        5.504,
+        5.504,
+        8.138
+      ],
+      "triangles": 850,
+      "output": "roblox/model/medieval_village/dynamite_box_open.fbx",
+      "output_vc": "roblox/model/medieval_village/dynamite_box_open_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/dynamite_box_open.png"
+    },
+    {
+      "asset_id": "medieval_village/wood_fence_001",
+      "name": "wood_fence_001",
+      "display_name": "木栅栏 01",
+      "keywords": [
+        "栅栏",
+        "围栏",
+        "篱笆",
+        "木头",
+        "护栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#fence_1",
+      "dimensions": [
+        10.068,
+        0.767,
+        6.05
+      ],
+      "triangles": 314,
+      "output": "roblox/model/medieval_village/wood_fence_001.fbx",
+      "output_vc": "roblox/model/medieval_village/wood_fence_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/wood_fence_001.png"
+    },
+    {
+      "asset_id": "medieval_village/wood_fence_002",
+      "name": "wood_fence_002",
+      "display_name": "木栅栏 02",
+      "keywords": [
+        "栅栏",
+        "围栏",
+        "篱笆",
+        "木头",
+        "护栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#fence_2",
+      "dimensions": [
+        10.068,
+        0.767,
+        6.05
+      ],
+      "triangles": 290,
+      "output": "roblox/model/medieval_village/wood_fence_002.fbx",
+      "output_vc": "roblox/model/medieval_village/wood_fence_002_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/wood_fence_002.png"
+    },
+    {
+      "asset_id": "medieval_village/wood_fence_003",
+      "name": "wood_fence_003",
+      "display_name": "木栅栏 03",
+      "keywords": [
+        "栅栏",
+        "围栏",
+        "篱笆",
+        "木头",
+        "护栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#fence_3",
+      "dimensions": [
+        10.128,
+        0.767,
+        6.383
+      ],
+      "triangles": 296,
+      "output": "roblox/model/medieval_village/wood_fence_003.fbx",
+      "output_vc": "roblox/model/medieval_village/wood_fence_003_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/wood_fence_003.png"
+    },
+    {
+      "asset_id": "medieval_village/wood_wall_001",
+      "name": "wood_wall_001",
+      "display_name": "木板围墙",
+      "keywords": [
+        "围墙",
+        "木墙",
+        "木板",
+        "围栏",
+        "挡板"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#fence_4",
+      "dimensions": [
+        16.607,
+        0.977,
+        9.756
+      ],
+      "triangles": 766,
+      "output": "roblox/model/medieval_village/wood_wall_001.fbx",
+      "output_vc": "roblox/model/medieval_village/wood_wall_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/wood_wall_001.png"
+    },
+    {
+      "asset_id": "medieval_village/granary_001",
+      "name": "granary_001",
+      "display_name": "粮仓",
+      "keywords": [
+        "粮仓",
+        "谷仓",
+        "仓库",
+        "农场",
+        "建筑"
+      ],
+      "category": "Building/Farm",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#grain_storage",
+      "dimensions": [
+        16.404,
+        16.995,
+        25.299
+      ],
+      "triangles": 1045,
+      "output": "roblox/model/medieval_village/granary_001.fbx",
+      "output_vc": "roblox/model/medieval_village/granary_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/granary_001.png"
+    },
+    {
+      "asset_id": "medieval_village/hay_bale_001",
+      "name": "hay_bale_001",
+      "display_name": "干草堆 01",
+      "keywords": [
+        "干草",
+        "草垛",
+        "稻草",
+        "农场",
+        "牧场"
+      ],
+      "category": "Prop/Farm",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#hay_1",
+      "dimensions": [
+        12.418,
+        13.71,
+        12.456
+      ],
+      "triangles": 546,
+      "output": "roblox/model/medieval_village/hay_bale_001.fbx",
+      "output_vc": "roblox/model/medieval_village/hay_bale_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/hay_bale_001.png"
+    },
+    {
+      "asset_id": "medieval_village/hay_bale_002",
+      "name": "hay_bale_002",
+      "display_name": "干草堆 02",
+      "keywords": [
+        "干草",
+        "草垛",
+        "稻草",
+        "农场",
+        "牧场"
+      ],
+      "category": "Prop/Farm",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#hay_2",
+      "dimensions": [
+        12.133,
+        12.562,
+        12.274
+      ],
+      "triangles": 342,
+      "output": "roblox/model/medieval_village/hay_bale_002.fbx",
+      "output_vc": "roblox/model/medieval_village/hay_bale_002_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/hay_bale_002.png"
+    },
+    {
+      "asset_id": "medieval_village/house_001",
+      "name": "house_001",
+      "display_name": "民居 01",
+      "keywords": [
+        "房子",
+        "民居",
+        "住宅",
+        "村庄",
+        "建筑",
+        "中世纪"
+      ],
+      "category": "Building/House",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#house_1",
+      "dimensions": [
+        19.666,
+        26.572,
+        20.023
+      ],
+      "triangles": 3367,
+      "output": "roblox/model/medieval_village/house_001.fbx",
+      "output_vc": "roblox/model/medieval_village/house_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/house_001.png"
+    },
+    {
+      "asset_id": "medieval_village/house_002",
+      "name": "house_002",
+      "display_name": "民居 02",
+      "keywords": [
+        "房子",
+        "民居",
+        "住宅",
+        "村庄",
+        "建筑",
+        "中世纪"
+      ],
+      "category": "Building/House",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#house_2",
+      "dimensions": [
+        26.572,
+        26.594,
+        18.717
+      ],
+      "triangles": 3443,
+      "output": "roblox/model/medieval_village/house_002.fbx",
+      "output_vc": "roblox/model/medieval_village/house_002_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/house_002.png"
+    },
+    {
+      "asset_id": "medieval_village/magic_tower_001",
+      "name": "magic_tower_001",
+      "display_name": "魔法塔",
+      "keywords": [
+        "塔",
+        "法师塔",
+        "魔法",
+        "高塔",
+        "建筑",
+        "奇幻"
+      ],
+      "category": "Building/Tower",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#magic_tower",
+      "dimensions": [
+        22.349,
+        24.594,
+        40.984
+      ],
+      "triangles": 3232,
+      "output": "roblox/model/medieval_village/magic_tower_001.fbx",
+      "output_vc": "roblox/model/medieval_village/magic_tower_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/magic_tower_001.png"
+    },
+    {
+      "asset_id": "medieval_village/mine_entrance_001",
+      "name": "mine_entrance_001",
+      "display_name": "矿洞入口",
+      "keywords": [
+        "矿洞",
+        "矿井",
+        "矿山",
+        "洞口",
+        "采矿",
+        "建筑"
+      ],
+      "category": "Building/Mine",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#mine",
+      "dimensions": [
+        47.156,
+        40.495,
+        17.951
+      ],
+      "triangles": 4357,
+      "output": "roblox/model/medieval_village/mine_entrance_001.fbx",
+      "output_vc": "roblox/model/medieval_village/mine_entrance_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/mine_entrance_001.png"
+    },
+    {
+      "asset_id": "medieval_village/minecart_empty",
+      "name": "minecart_empty",
+      "display_name": "空矿车",
+      "keywords": [
+        "矿车",
+        "推车",
+        "矿山",
+        "采矿",
+        "轨道"
+      ],
+      "category": "Prop/Mine",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#minecart_empty",
+      "dimensions": [
+        7.818,
+        5.65,
+        5.604
+      ],
+      "triangles": 1396,
+      "output": "roblox/model/medieval_village/minecart_empty.fbx",
+      "output_vc": "roblox/model/medieval_village/minecart_empty_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/minecart_empty.png"
+    },
+    {
+      "asset_id": "medieval_village/minecart_full",
+      "name": "minecart_full",
+      "display_name": "满载矿车",
+      "keywords": [
+        "矿车",
+        "推车",
+        "矿石",
+        "宝石",
+        "采矿"
+      ],
+      "category": "Prop/Mine",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#minecart_full",
+      "dimensions": [
+        7.818,
+        5.65,
+        7.014
+      ],
+      "triangles": 1636,
+      "output": "roblox/model/medieval_village/minecart_full.fbx",
+      "output_vc": "roblox/model/medieval_village/minecart_full_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/minecart_full.png"
+    },
+    {
+      "asset_id": "medieval_village/ore_barrel_001",
+      "name": "ore_barrel_001",
+      "display_name": "矿石桶",
+      "keywords": [
+        "桶",
+        "矿石",
+        "宝石",
+        "水晶",
+        "采矿"
+      ],
+      "category": "Prop/Mine",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#mineral_barrel",
+      "dimensions": [
+        7.029,
+        7.029,
+        8.025
+      ],
+      "triangles": 528,
+      "output": "roblox/model/medieval_village/ore_barrel_001.fbx",
+      "output_vc": "roblox/model/medieval_village/ore_barrel_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/ore_barrel_001.png"
+    },
+    {
+      "asset_id": "medieval_village/rail_short",
+      "name": "rail_short",
+      "display_name": "铁轨 短",
+      "keywords": [
+        "铁轨",
+        "轨道",
+        "矿轨",
+        "矿车",
+        "采矿"
+      ],
+      "category": "Prop/Rail",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_1",
+      "dimensions": [
+        6.838,
+        5.818,
+        1.022
+      ],
+      "triangles": 204,
+      "output": "roblox/model/medieval_village/rail_short.fbx",
+      "output_vc": "roblox/model/medieval_village/rail_short_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/rail_short.png"
+    },
+    {
+      "asset_id": "medieval_village/rail_medium",
+      "name": "rail_medium",
+      "display_name": "铁轨 中",
+      "keywords": [
+        "铁轨",
+        "轨道",
+        "矿轨",
+        "矿车",
+        "采矿"
+      ],
+      "category": "Prop/Rail",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_2",
+      "dimensions": [
+        13.402,
+        5.818,
+        1.022
+      ],
+      "triangles": 408,
+      "output": "roblox/model/medieval_village/rail_medium.fbx",
+      "output_vc": "roblox/model/medieval_village/rail_medium_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/rail_medium.png"
+    },
+    {
+      "asset_id": "medieval_village/rail_long",
+      "name": "rail_long",
+      "display_name": "铁轨 长",
+      "keywords": [
+        "铁轨",
+        "轨道",
+        "矿轨",
+        "矿车",
+        "采矿"
+      ],
+      "category": "Prop/Rail",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_3",
+      "dimensions": [
+        19.967,
+        5.818,
+        1.022
+      ],
+      "triangles": 612,
+      "output": "roblox/model/medieval_village/rail_long.fbx",
+      "output_vc": "roblox/model/medieval_village/rail_long_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/rail_long.png"
+    },
+    {
+      "asset_id": "medieval_village/rail_curve",
+      "name": "rail_curve",
+      "display_name": "铁轨 弯道",
+      "keywords": [
+        "铁轨",
+        "轨道",
+        "弯道",
+        "转弯",
+        "矿车"
+      ],
+      "category": "Prop/Rail",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#railway_4",
+      "dimensions": [
+        16.72,
+        12.841,
+        1.022
+      ],
+      "triangles": 648,
+      "output": "roblox/model/medieval_village/rail_curve.fbx",
+      "output_vc": "roblox/model/medieval_village/rail_curve_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/rail_curve.png"
+    },
+    {
+      "asset_id": "medieval_village/rock_001",
+      "name": "rock_001",
+      "display_name": "岩石 01",
+      "keywords": [
+        "石头",
+        "岩石",
+        "大石",
+        "石块",
+        "地形"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#rock_1",
+      "dimensions": [
+        17.765,
+        13.438,
+        15.296
+      ],
+      "triangles": 121,
+      "output": "roblox/model/medieval_village/rock_001.fbx",
+      "output_vc": "roblox/model/medieval_village/rock_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/rock_001.png"
+    },
+    {
+      "asset_id": "medieval_village/rock_002",
+      "name": "rock_002",
+      "display_name": "岩石 02",
+      "keywords": [
+        "石头",
+        "岩石",
+        "石块",
+        "地形",
+        "矿山"
+      ],
+      "category": "Nature/Rock",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#rock_2",
+      "dimensions": [
+        8.758,
+        10.259,
+        7.037
+      ],
+      "triangles": 63,
+      "output": "roblox/model/medieval_village/rock_002.fbx",
+      "output_vc": "roblox/model/medieval_village/rock_002_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/rock_002.png"
+    },
+    {
+      "asset_id": "medieval_village/sawmill_001",
+      "name": "sawmill_001",
+      "display_name": "锯木厂",
+      "keywords": [
+        "锯木厂",
+        "木工",
+        "伐木",
+        "工坊",
+        "建筑"
+      ],
+      "category": "Building/Workshop",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#sawmill",
+      "dimensions": [
+        32.928,
+        26.064,
+        13.392
+      ],
+      "triangles": 2858,
+      "output": "roblox/model/medieval_village/sawmill_001.fbx",
+      "output_vc": "roblox/model/medieval_village/sawmill_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/sawmill_001.png"
+    },
+    {
+      "asset_id": "medieval_village/smithy_001",
+      "name": "smithy_001",
+      "display_name": "铁匠铺",
+      "keywords": [
+        "铁匠铺",
+        "铁匠",
+        "锻造",
+        "打铁",
+        "工坊",
+        "建筑"
+      ],
+      "category": "Building/Workshop",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#smithy",
+      "dimensions": [
+        26.572,
+        32.349,
+        20.901
+      ],
+      "triangles": 4575,
+      "output": "roblox/model/medieval_village/smithy_001.fbx",
+      "output_vc": "roblox/model/medieval_village/smithy_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/smithy_001.png"
+    },
+    {
+      "asset_id": "medieval_village/archery_target_001",
+      "name": "archery_target_001",
+      "display_name": "箭靶",
+      "keywords": [
+        "靶子",
+        "箭靶",
+        "射箭",
+        "训练",
+        "标靶"
+      ],
+      "category": "Prop/Training",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#target",
+      "dimensions": [
+        7.535,
+        6.309,
+        8.463
+      ],
+      "triangles": 180,
+      "output": "roblox/model/medieval_village/archery_target_001.fbx",
+      "output_vc": "roblox/model/medieval_village/archery_target_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/archery_target_001.png"
+    },
+    {
+      "asset_id": "medieval_village/market_stall_red",
+      "name": "market_stall_red",
+      "display_name": "集市摊位 红",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "遮阳棚",
+        "商贩",
+        "红白条纹"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#tent_1",
+      "dimensions": [
+        13.802,
+        11.216,
+        11.661
+      ],
+      "triangles": 328,
+      "output": "roblox/model/medieval_village/market_stall_red.fbx",
+      "output_vc": "roblox/model/medieval_village/market_stall_red_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/market_stall_red.png"
+    },
+    {
+      "asset_id": "medieval_village/market_stall_green",
+      "name": "market_stall_green",
+      "display_name": "集市摊位 绿",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "遮阳棚",
+        "商贩",
+        "绿白条纹"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#tent_2",
+      "dimensions": [
+        13.802,
+        11.216,
+        11.661
+      ],
+      "triangles": 328,
+      "output": "roblox/model/medieval_village/market_stall_green.fbx",
+      "output_vc": "roblox/model/medieval_village/market_stall_green_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/market_stall_green.png"
+    },
+    {
+      "asset_id": "medieval_village/weapon_shop_001",
+      "name": "weapon_shop_001",
+      "display_name": "武器店",
+      "keywords": [
+        "武器店",
+        "商店",
+        "铁匠",
+        "刀剑",
+        "摊位",
+        "建筑"
+      ],
+      "category": "Building/Shop",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#weapons_shop",
+      "dimensions": [
+        46.656,
+        26.572,
+        26.883
+      ],
+      "triangles": 6261,
+      "output": "roblox/model/medieval_village/weapon_shop_001.fbx",
+      "output_vc": "roblox/model/medieval_village/weapon_shop_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/weapon_shop_001.png"
+    },
+    {
+      "asset_id": "medieval_village/windmill_001",
+      "name": "windmill_001",
+      "display_name": "风车",
+      "keywords": [
+        "风车",
+        "磨坊",
+        "农场",
+        "风车房",
+        "建筑"
+      ],
+      "category": "Building/Farm",
+      "source": "source/model/Medieval_Pack/medieval_village_pack.glb#windmill",
+      "dimensions": [
+        26.821,
+        17.976,
+        38.679
+      ],
+      "triangles": 2928,
+      "output": "roblox/model/medieval_village/windmill_001.fbx",
+      "output_vc": "roblox/model/medieval_village/windmill_001_vc.fbx",
+      "preview": "resource/model/medieval_village/previews/windmill_001.png"
+    }
+  ]
+}

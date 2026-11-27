@@ -1,0 +1,3322 @@
+{
+  "pack": "platformer_chocolate",
+  "kind": "model",
+  "title": "Platformer 3 Chocolate - Low Poly 3D Models Pack",
+  "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage",
+  "tool": "tools/model/parsers/platformer_chocolate.py",
+  "usage": "FBX 按 roblox/model/platformer_chocolate/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/platformer_chocolate/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/platformer_chocolate/library.blend",
+  "processing": {
+    "scale": 1.0,
+    "units": "whole pack x1: already at stud scale, cupcake ~6.8 studs, balloon ~15 studs",
+    "axis": "FBX import to Z-up",
+    "pivot": "bottom 1% support-band center",
+    "material": "Textures3.png palette (Closest) shared by colour/metal/emission/glass materials; water surfaces plain milk and chocolate colours"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/platformer_chocolate/chocolate_palette.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "platformer_chocolate/chocolate_water_001",
+      "name": "chocolate_water_001",
+      "display_name": "巧克力水面",
+      "keywords": [
+        "水面",
+        "巧克力",
+        "液体",
+        "河流",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/chocolate_water_001.fbx",
+      "dimensions": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "triangles": 2,
+      "output": "roblox/model/platformer_chocolate/chocolate_water_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_water_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_water_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_001",
+      "name": "ground_001",
+      "display_name": "甜品地面平台 01",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_001.fbx",
+      "dimensions": [
+        24.149,
+        24.149,
+        2.801
+      ],
+      "triangles": 128,
+      "output": "roblox/model/platformer_chocolate/ground_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_002",
+      "name": "ground_002",
+      "display_name": "甜品地面平台 02",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_002.fbx",
+      "dimensions": [
+        21.603,
+        25.614,
+        2.277
+      ],
+      "triangles": 500,
+      "output": "roblox/model/platformer_chocolate/ground_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_003",
+      "name": "ground_003",
+      "display_name": "甜品地面平台 03",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_003.fbx",
+      "dimensions": [
+        20.086,
+        20.086,
+        20.086
+      ],
+      "triangles": 912,
+      "output": "roblox/model/platformer_chocolate/ground_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_004",
+      "name": "ground_004",
+      "display_name": "甜品地面平台 04",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_004.fbx",
+      "dimensions": [
+        20.086,
+        20.086,
+        20.086
+      ],
+      "triangles": 912,
+      "output": "roblox/model/platformer_chocolate/ground_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_005",
+      "name": "ground_005",
+      "display_name": "甜品地面平台 05",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_005.fbx",
+      "dimensions": [
+        20.086,
+        20.086,
+        20.086
+      ],
+      "triangles": 912,
+      "output": "roblox/model/platformer_chocolate/ground_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_006",
+      "name": "ground_006",
+      "display_name": "甜品地面平台 06",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_006.fbx",
+      "dimensions": [
+        20.086,
+        20.086,
+        20.086
+      ],
+      "triangles": 912,
+      "output": "roblox/model/platformer_chocolate/ground_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_007",
+      "name": "ground_007",
+      "display_name": "甜品地面平台 07",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_007.fbx",
+      "dimensions": [
+        20.086,
+        20.086,
+        20.086
+      ],
+      "triangles": 912,
+      "output": "roblox/model/platformer_chocolate/ground_007.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_007_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_007.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_008",
+      "name": "ground_008",
+      "display_name": "甜品地面平台 08",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_008.fbx",
+      "dimensions": [
+        20.086,
+        20.086,
+        20.086
+      ],
+      "triangles": 912,
+      "output": "roblox/model/platformer_chocolate/ground_008.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_008_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_008.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_009",
+      "name": "ground_009",
+      "display_name": "甜品地面平台 09",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_009.fbx",
+      "dimensions": [
+        21.603,
+        25.614,
+        2.277
+      ],
+      "triangles": 500,
+      "output": "roblox/model/platformer_chocolate/ground_009.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_009_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_009.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_010",
+      "name": "ground_010",
+      "display_name": "甜品地面平台 10",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_010.fbx",
+      "dimensions": [
+        24.149,
+        24.149,
+        2.801
+      ],
+      "triangles": 128,
+      "output": "roblox/model/platformer_chocolate/ground_010.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_010_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_010.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_011",
+      "name": "ground_011",
+      "display_name": "甜品地面平台 11",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_011.fbx",
+      "dimensions": [
+        21.603,
+        25.614,
+        2.277
+      ],
+      "triangles": 500,
+      "output": "roblox/model/platformer_chocolate/ground_011.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_011_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_011.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ground_012",
+      "name": "ground_012",
+      "display_name": "甜品地面平台 12",
+      "keywords": [
+        "地面",
+        "平台",
+        "地块",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/ground_012.fbx",
+      "dimensions": [
+        24.149,
+        24.149,
+        2.801
+      ],
+      "triangles": 128,
+      "output": "roblox/model/platformer_chocolate/ground_012.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ground_012_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ground_012.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/sweet_water_001",
+      "name": "sweet_water_001",
+      "display_name": "牛奶水面",
+      "keywords": [
+        "水面",
+        "牛奶",
+        "液体",
+        "河流",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Terrain",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Environment/sweet_water_001.fbx",
+      "dimensions": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "triangles": 2,
+      "output": "roblox/model/platformer_chocolate/sweet_water_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/sweet_water_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/sweet_water_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_10_001",
+      "name": "obstacle_10_001",
+      "display_name": "跑酷障碍 10",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_10_001.fbx",
+      "dimensions": [
+        13.717,
+        13.717,
+        2.919
+      ],
+      "triangles": 2232,
+      "output": "roblox/model/platformer_chocolate/obstacle_10_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_10_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_10_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_11_001",
+      "name": "obstacle_11_001",
+      "display_name": "跑酷障碍 11-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_11_001.fbx",
+      "dimensions": [
+        6.129,
+        0.733,
+        0.19
+      ],
+      "triangles": 70,
+      "output": "roblox/model/platformer_chocolate/obstacle_11_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_11_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_11_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_11_002",
+      "name": "obstacle_11_002",
+      "display_name": "跑酷障碍 11-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_11_002.fbx",
+      "dimensions": [
+        3.473,
+        0.252,
+        1.618
+      ],
+      "triangles": 344,
+      "output": "roblox/model/platformer_chocolate/obstacle_11_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_11_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_11_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_12_001",
+      "name": "obstacle_12_001",
+      "display_name": "跑酷障碍 12",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_12_001.fbx",
+      "dimensions": [
+        5.352,
+        0.705,
+        1.588
+      ],
+      "triangles": 746,
+      "output": "roblox/model/platformer_chocolate/obstacle_12_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_12_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_12_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_13_001",
+      "name": "obstacle_13_001",
+      "display_name": "跑酷障碍 13-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_13_001.fbx",
+      "dimensions": [
+        6.0,
+        12.0,
+        0.721
+      ],
+      "triangles": 998,
+      "output": "roblox/model/platformer_chocolate/obstacle_13_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_13_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_13_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_13_002",
+      "name": "obstacle_13_002",
+      "display_name": "跑酷障碍 13-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_13_002.fbx",
+      "dimensions": [
+        1.947,
+        2.339,
+        0.176
+      ],
+      "triangles": 78,
+      "output": "roblox/model/platformer_chocolate/obstacle_13_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_13_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_13_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_14_001",
+      "name": "obstacle_14_001",
+      "display_name": "跑酷障碍 14-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_14_001.fbx",
+      "dimensions": [
+        6.0,
+        12.0,
+        0.721
+      ],
+      "triangles": 614,
+      "output": "roblox/model/platformer_chocolate/obstacle_14_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_14_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_14_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_14_002",
+      "name": "obstacle_14_002",
+      "display_name": "跑酷障碍 14-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_14_002.fbx",
+      "dimensions": [
+        1.947,
+        2.339,
+        0.176
+      ],
+      "triangles": 30,
+      "output": "roblox/model/platformer_chocolate/obstacle_14_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_14_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_14_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_15_001",
+      "name": "obstacle_15_001",
+      "display_name": "跑酷障碍 15-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_15_001.fbx",
+      "dimensions": [
+        2.07,
+        2.07,
+        0.784
+      ],
+      "triangles": 192,
+      "output": "roblox/model/platformer_chocolate/obstacle_15_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_15_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_15_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_15_002",
+      "name": "obstacle_15_002",
+      "display_name": "跑酷障碍 15-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_15_002.fbx",
+      "dimensions": [
+        1.612,
+        1.612,
+        1.319
+      ],
+      "triangles": 862,
+      "output": "roblox/model/platformer_chocolate/obstacle_15_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_15_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_15_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_16_001",
+      "name": "obstacle_16_001",
+      "display_name": "跑酷障碍 16-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_16_001.fbx",
+      "dimensions": [
+        2.07,
+        2.07,
+        0.784
+      ],
+      "triangles": 192,
+      "output": "roblox/model/platformer_chocolate/obstacle_16_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_16_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_16_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_16_002",
+      "name": "obstacle_16_002",
+      "display_name": "跑酷障碍 16-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_16_002.fbx",
+      "dimensions": [
+        1.612,
+        1.612,
+        1.319
+      ],
+      "triangles": 862,
+      "output": "roblox/model/platformer_chocolate/obstacle_16_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_16_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_16_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_17_001",
+      "name": "obstacle_17_001",
+      "display_name": "跑酷障碍 17-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_17_001.fbx",
+      "dimensions": [
+        2.07,
+        2.07,
+        0.784
+      ],
+      "triangles": 192,
+      "output": "roblox/model/platformer_chocolate/obstacle_17_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_17_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_17_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_17_002",
+      "name": "obstacle_17_002",
+      "display_name": "跑酷障碍 17-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_17_002.fbx",
+      "dimensions": [
+        1.612,
+        1.612,
+        1.319
+      ],
+      "triangles": 862,
+      "output": "roblox/model/platformer_chocolate/obstacle_17_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_17_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_17_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_18_001",
+      "name": "obstacle_18_001",
+      "display_name": "跑酷障碍 18",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_18_001.fbx",
+      "dimensions": [
+        2.364,
+        12.898,
+        1.943
+      ],
+      "triangles": 896,
+      "output": "roblox/model/platformer_chocolate/obstacle_18_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_18_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_18_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_19_001",
+      "name": "obstacle_19_001",
+      "display_name": "跑酷障碍 19-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_19_001.fbx",
+      "dimensions": [
+        8.595,
+        8.595,
+        1.187
+      ],
+      "triangles": 206,
+      "output": "roblox/model/platformer_chocolate/obstacle_19_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_19_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_19_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_19_002",
+      "name": "obstacle_19_002",
+      "display_name": "跑酷障碍 19-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_19_002.fbx",
+      "dimensions": [
+        8.595,
+        8.595,
+        1.187
+      ],
+      "triangles": 206,
+      "output": "roblox/model/platformer_chocolate/obstacle_19_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_19_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_19_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_1_001",
+      "name": "obstacle_1_001",
+      "display_name": "跑酷障碍 01-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_1_001.fbx",
+      "dimensions": [
+        5.942,
+        5.942,
+        15.657
+      ],
+      "triangles": 1776,
+      "output": "roblox/model/platformer_chocolate/obstacle_1_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_1_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_1_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_1_002",
+      "name": "obstacle_1_002",
+      "display_name": "跑酷障碍 01-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_1_002.fbx",
+      "dimensions": [
+        17.259,
+        17.261,
+        3.409
+      ],
+      "triangles": 3040,
+      "output": "roblox/model/platformer_chocolate/obstacle_1_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_1_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_1_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_20_001",
+      "name": "obstacle_20_001",
+      "display_name": "跑酷障碍 20",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_20_001.fbx",
+      "dimensions": [
+        4.764,
+        4.764,
+        11.047
+      ],
+      "triangles": 550,
+      "output": "roblox/model/platformer_chocolate/obstacle_20_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_20_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_20_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_2_001",
+      "name": "obstacle_2_001",
+      "display_name": "跑酷障碍 02-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_2_001.fbx",
+      "dimensions": [
+        2.278,
+        2.278,
+        1.175
+      ],
+      "triangles": 174,
+      "output": "roblox/model/platformer_chocolate/obstacle_2_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_2_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_2_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_2_002",
+      "name": "obstacle_2_002",
+      "display_name": "跑酷障碍 02-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_2_002.fbx",
+      "dimensions": [
+        1.945,
+        1.945,
+        0.203
+      ],
+      "triangles": 78,
+      "output": "roblox/model/platformer_chocolate/obstacle_2_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_2_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_2_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_3_001",
+      "name": "obstacle_3_001",
+      "display_name": "跑酷障碍 03-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_3_001.fbx",
+      "dimensions": [
+        10.115,
+        10.151,
+        1.683
+      ],
+      "triangles": 868,
+      "output": "roblox/model/platformer_chocolate/obstacle_3_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_3_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_3_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_3_002",
+      "name": "obstacle_3_002",
+      "display_name": "跑酷障碍 03-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_3_002.fbx",
+      "dimensions": [
+        9.007,
+        7.728,
+        5.494
+      ],
+      "triangles": 1724,
+      "output": "roblox/model/platformer_chocolate/obstacle_3_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_3_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_3_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_4_001",
+      "name": "obstacle_4_001",
+      "display_name": "跑酷障碍 04",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_4_001.fbx",
+      "dimensions": [
+        11.288,
+        11.288,
+        0.721
+      ],
+      "triangles": 1324,
+      "output": "roblox/model/platformer_chocolate/obstacle_4_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_4_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_4_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_5_001",
+      "name": "obstacle_5_001",
+      "display_name": "跑酷障碍 05",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_5_001.fbx",
+      "dimensions": [
+        9.267,
+        9.267,
+        1.249
+      ],
+      "triangles": 3168,
+      "output": "roblox/model/platformer_chocolate/obstacle_5_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_5_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_5_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_6_002",
+      "name": "obstacle_6_002",
+      "display_name": "跑酷障碍 06-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_6_002.fbx",
+      "dimensions": [
+        9.266,
+        9.266,
+        1.249
+      ],
+      "triangles": 3168,
+      "output": "roblox/model/platformer_chocolate/obstacle_6_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_6_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_6_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_7_001",
+      "name": "obstacle_7_001",
+      "display_name": "跑酷障碍 07-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_7_001.fbx",
+      "dimensions": [
+        1.143,
+        5.871,
+        1.143
+      ],
+      "triangles": 592,
+      "output": "roblox/model/platformer_chocolate/obstacle_7_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_7_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_7_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_7_002",
+      "name": "obstacle_7_002",
+      "display_name": "跑酷障碍 07-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_7_002.fbx",
+      "dimensions": [
+        12.511,
+        5.032,
+        0.5
+      ],
+      "triangles": 1764,
+      "output": "roblox/model/platformer_chocolate/obstacle_7_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_7_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_7_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_8_001",
+      "name": "obstacle_8_001",
+      "display_name": "跑酷障碍 08-1",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_8_001.fbx",
+      "dimensions": [
+        4.432,
+        0.863,
+        0.863
+      ],
+      "triangles": 592,
+      "output": "roblox/model/platformer_chocolate/obstacle_8_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_8_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_8_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_8_002",
+      "name": "obstacle_8_002",
+      "display_name": "跑酷障碍 08-2",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_8_002.fbx",
+      "dimensions": [
+        3.705,
+        4.427,
+        0.37
+      ],
+      "triangles": 882,
+      "output": "roblox/model/platformer_chocolate/obstacle_8_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_8_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_8_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/obstacle_9_001",
+      "name": "obstacle_9_001",
+      "display_name": "跑酷障碍 09",
+      "keywords": [
+        "障碍",
+        "机关",
+        "跑酷",
+        "闯关",
+        "甜品"
+      ],
+      "category": "Platformer/Obstacle",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Obstacles/obstacle_9_001.fbx",
+      "dimensions": [
+        4.0,
+        8.0,
+        0.554
+      ],
+      "triangles": 704,
+      "output": "roblox/model/platformer_chocolate/obstacle_9_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/obstacle_9_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/obstacle_9_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/air_balloon_001",
+      "name": "air_balloon_001",
+      "display_name": "热气球 01",
+      "keywords": [
+        "热气球",
+        "气球",
+        "飞行",
+        "天空",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/air_balloon_001.fbx",
+      "dimensions": [
+        8.96,
+        8.96,
+        14.96
+      ],
+      "triangles": 3060,
+      "output": "roblox/model/platformer_chocolate/air_balloon_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/air_balloon_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/air_balloon_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/air_balloon_002",
+      "name": "air_balloon_002",
+      "display_name": "热气球 02",
+      "keywords": [
+        "热气球",
+        "气球",
+        "飞行",
+        "天空",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/air_balloon_002.fbx",
+      "dimensions": [
+        8.96,
+        8.96,
+        14.96
+      ],
+      "triangles": 3060,
+      "output": "roblox/model/platformer_chocolate/air_balloon_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/air_balloon_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/air_balloon_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_001",
+      "name": "birthday_candle_001",
+      "display_name": "生日蜡烛 01",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_001.fbx",
+      "dimensions": [
+        0.922,
+        0.922,
+        10.03
+      ],
+      "triangles": 228,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_002",
+      "name": "birthday_candle_002",
+      "display_name": "生日蜡烛 02",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_002.fbx",
+      "dimensions": [
+        0.922,
+        0.922,
+        10.03
+      ],
+      "triangles": 228,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_003",
+      "name": "birthday_candle_003",
+      "display_name": "生日蜡烛 03",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_003.fbx",
+      "dimensions": [
+        0.922,
+        0.922,
+        10.03
+      ],
+      "triangles": 228,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_004",
+      "name": "birthday_candle_004",
+      "display_name": "生日蜡烛 04",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_004.fbx",
+      "dimensions": [
+        0.922,
+        0.922,
+        10.03
+      ],
+      "triangles": 228,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_005",
+      "name": "birthday_candle_005",
+      "display_name": "生日蜡烛 05",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_005.fbx",
+      "dimensions": [
+        0.922,
+        0.922,
+        10.03
+      ],
+      "triangles": 228,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_006",
+      "name": "birthday_candle_006",
+      "display_name": "生日蜡烛 06",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_006.fbx",
+      "dimensions": [
+        0.907,
+        0.906,
+        10.017
+      ],
+      "triangles": 496,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_007",
+      "name": "birthday_candle_007",
+      "display_name": "生日蜡烛 07",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_007.fbx",
+      "dimensions": [
+        0.907,
+        0.906,
+        10.017
+      ],
+      "triangles": 496,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_007.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_007_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_007.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_008",
+      "name": "birthday_candle_008",
+      "display_name": "生日蜡烛 08",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_008.fbx",
+      "dimensions": [
+        0.907,
+        0.906,
+        10.017
+      ],
+      "triangles": 496,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_008.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_008_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_008.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_009",
+      "name": "birthday_candle_009",
+      "display_name": "生日蜡烛 09",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_009.fbx",
+      "dimensions": [
+        0.907,
+        0.906,
+        10.017
+      ],
+      "triangles": 496,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_009.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_009_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_009.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/birthday_candle_010",
+      "name": "birthday_candle_010",
+      "display_name": "生日蜡烛 10",
+      "keywords": [
+        "蜡烛",
+        "生日",
+        "派对",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/birthday_candle_010.fbx",
+      "dimensions": [
+        0.907,
+        0.906,
+        10.017
+      ],
+      "triangles": 496,
+      "output": "roblox/model/platformer_chocolate/birthday_candle_010.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/birthday_candle_010_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/birthday_candle_010.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cannon_001",
+      "name": "cannon_001",
+      "display_name": "大炮 01",
+      "keywords": [
+        "大炮",
+        "炮台",
+        "发射",
+        "机关",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cannon_001.fbx",
+      "dimensions": [
+        3.755,
+        1.143,
+        1.143
+      ],
+      "triangles": 328,
+      "output": "roblox/model/platformer_chocolate/cannon_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cannon_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cannon_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cannon_002",
+      "name": "cannon_002",
+      "display_name": "大炮 02",
+      "keywords": [
+        "大炮",
+        "炮台",
+        "发射",
+        "机关",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cannon_002.fbx",
+      "dimensions": [
+        2.403,
+        4.271,
+        2.403
+      ],
+      "triangles": 546,
+      "output": "roblox/model/platformer_chocolate/cannon_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cannon_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cannon_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cup_001",
+      "name": "cup_001",
+      "display_name": "杯子 01",
+      "keywords": [
+        "杯子",
+        "茶杯",
+        "餐具",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cup_001.fbx",
+      "dimensions": [
+        13.42,
+        11.534,
+        12.437
+      ],
+      "triangles": 1416,
+      "output": "roblox/model/platformer_chocolate/cup_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cup_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cup_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cup_002",
+      "name": "cup_002",
+      "display_name": "杯子 02",
+      "keywords": [
+        "杯子",
+        "茶杯",
+        "餐具",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cup_002.fbx",
+      "dimensions": [
+        5.257,
+        6.815,
+        3.363
+      ],
+      "triangles": 524,
+      "output": "roblox/model/platformer_chocolate/cup_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cup_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cup_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cup_003",
+      "name": "cup_003",
+      "display_name": "杯子 03",
+      "keywords": [
+        "杯子",
+        "茶杯",
+        "餐具",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cup_003.fbx",
+      "dimensions": [
+        5.257,
+        6.815,
+        3.363
+      ],
+      "triangles": 612,
+      "output": "roblox/model/platformer_chocolate/cup_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cup_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cup_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cup_004",
+      "name": "cup_004",
+      "display_name": "杯子 04",
+      "keywords": [
+        "杯子",
+        "茶杯",
+        "餐具",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cup_004.fbx",
+      "dimensions": [
+        5.257,
+        6.815,
+        3.363
+      ],
+      "triangles": 702,
+      "output": "roblox/model/platformer_chocolate/cup_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cup_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cup_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cup_platform_001",
+      "name": "cup_platform_001",
+      "display_name": "杯子平台",
+      "keywords": [
+        "杯子",
+        "平台",
+        "跑酷",
+        "跳台",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/cup_platform_001.fbx",
+      "dimensions": [
+        6.945,
+        7.15,
+        2.889
+      ],
+      "triangles": 150,
+      "output": "roblox/model/platformer_chocolate/cup_platform_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cup_platform_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cup_platform_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/drone_001",
+      "name": "drone_001",
+      "display_name": "无人机",
+      "keywords": [
+        "无人机",
+        "飞行器",
+        "科技",
+        "机关",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/drone_001.fbx",
+      "dimensions": [
+        1.481,
+        1.836,
+        1.587
+      ],
+      "triangles": 1484,
+      "output": "roblox/model/platformer_chocolate/drone_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/drone_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/drone_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/drone_propeller_001",
+      "name": "drone_propeller_001",
+      "display_name": "无人机螺旋桨",
+      "keywords": [
+        "无人机",
+        "螺旋桨",
+        "零件",
+        "旋转",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/drone_propeller_001.fbx",
+      "dimensions": [
+        2.493,
+        2.201,
+        0.461
+      ],
+      "triangles": 424,
+      "output": "roblox/model/platformer_chocolate/drone_propeller_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/drone_propeller_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/drone_propeller_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/drone_sign_001",
+      "name": "drone_sign_001",
+      "display_name": "无人机标牌 01",
+      "keywords": [
+        "无人机",
+        "标牌",
+        "指示牌",
+        "路牌",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/drone_sign_001.fbx",
+      "dimensions": [
+        1.408,
+        0.182,
+        2.662
+      ],
+      "triangles": 212,
+      "output": "roblox/model/platformer_chocolate/drone_sign_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/drone_sign_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/drone_sign_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/drone_sign_002",
+      "name": "drone_sign_002",
+      "display_name": "无人机标牌 02",
+      "keywords": [
+        "无人机",
+        "标牌",
+        "指示牌",
+        "路牌",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/drone_sign_002.fbx",
+      "dimensions": [
+        1.408,
+        0.182,
+        2.662
+      ],
+      "triangles": 212,
+      "output": "roblox/model/platformer_chocolate/drone_sign_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/drone_sign_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/drone_sign_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/drone_sign_003",
+      "name": "drone_sign_003",
+      "display_name": "无人机标牌 03",
+      "keywords": [
+        "无人机",
+        "标牌",
+        "指示牌",
+        "路牌",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/drone_sign_003.fbx",
+      "dimensions": [
+        1.408,
+        0.182,
+        2.662
+      ],
+      "triangles": 300,
+      "output": "roblox/model/platformer_chocolate/drone_sign_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/drone_sign_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/drone_sign_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/drone_sign_004",
+      "name": "drone_sign_004",
+      "display_name": "无人机标牌 04",
+      "keywords": [
+        "无人机",
+        "标牌",
+        "指示牌",
+        "路牌",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/drone_sign_004.fbx",
+      "dimensions": [
+        1.408,
+        0.182,
+        2.662
+      ],
+      "triangles": 212,
+      "output": "roblox/model/platformer_chocolate/drone_sign_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/drone_sign_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/drone_sign_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/fork_001",
+      "name": "fork_001",
+      "display_name": "叉子",
+      "keywords": [
+        "叉子",
+        "餐具",
+        "巨大",
+        "装饰",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Prop",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Other/fork_001.fbx",
+      "dimensions": [
+        3.527,
+        18.371,
+        1.854
+      ],
+      "triangles": 404,
+      "output": "roblox/model/platformer_chocolate/fork_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/fork_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/fork_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/apple_001",
+      "name": "apple_001",
+      "display_name": "苹果",
+      "keywords": [
+        "苹果",
+        "水果",
+        "收集物",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/apple_001.fbx",
+      "dimensions": [
+        0.783,
+        0.766,
+        0.841
+      ],
+      "triangles": 360,
+      "output": "roblox/model/platformer_chocolate/apple_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/apple_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/apple_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/berries_001",
+      "name": "berries_001",
+      "display_name": "浆果",
+      "keywords": [
+        "浆果",
+        "水果",
+        "收集物",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/berries_001.fbx",
+      "dimensions": [
+        0.914,
+        0.517,
+        1.026
+      ],
+      "triangles": 652,
+      "output": "roblox/model/platformer_chocolate/berries_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/berries_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/berries_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/bomb_001",
+      "name": "bomb_001",
+      "display_name": "炸弹",
+      "keywords": [
+        "炸弹",
+        "爆炸",
+        "危险",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/bomb_001.fbx",
+      "dimensions": [
+        0.812,
+        0.812,
+        1.122
+      ],
+      "triangles": 240,
+      "output": "roblox/model/platformer_chocolate/bomb_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/bomb_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/bomb_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/checkpoint_002",
+      "name": "checkpoint_002",
+      "display_name": "检查点 02",
+      "keywords": [
+        "检查点",
+        "存档点",
+        "跑酷",
+        "关卡",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/checkpoint_002.fbx",
+      "dimensions": [
+        9.501,
+        1.571,
+        6.167
+      ],
+      "triangles": 692,
+      "output": "roblox/model/platformer_chocolate/checkpoint_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/checkpoint_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/checkpoint_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/checkpoint_003",
+      "name": "checkpoint_003",
+      "display_name": "检查点 03",
+      "keywords": [
+        "检查点",
+        "存档点",
+        "跑酷",
+        "关卡",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/checkpoint_003.fbx",
+      "dimensions": [
+        9.501,
+        1.571,
+        6.167
+      ],
+      "triangles": 692,
+      "output": "roblox/model/platformer_chocolate/checkpoint_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/checkpoint_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/checkpoint_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_bomb_001",
+      "name": "chocolate_bomb_001",
+      "display_name": "巧克力炸弹",
+      "keywords": [
+        "炸弹",
+        "巧克力",
+        "爆炸",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/chocolate_bomb_001.fbx",
+      "dimensions": [
+        4.489,
+        4.274,
+        6.091
+      ],
+      "triangles": 1630,
+      "output": "roblox/model/platformer_chocolate/chocolate_bomb_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_bomb_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_bomb_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/coin_001",
+      "name": "coin_001",
+      "display_name": "金币",
+      "keywords": [
+        "金币",
+        "硬币",
+        "收集物",
+        "奖励",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/coin_001.fbx",
+      "dimensions": [
+        0.935,
+        0.257,
+        0.935
+      ],
+      "triangles": 252,
+      "output": "roblox/model/platformer_chocolate/coin_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/coin_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/coin_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/dynamite_001",
+      "name": "dynamite_001",
+      "display_name": "炸药 01",
+      "keywords": [
+        "炸药",
+        "雷管",
+        "爆炸",
+        "危险",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/dynamite_001.fbx",
+      "dimensions": [
+        0.241,
+        0.241,
+        1.041
+      ],
+      "triangles": 174,
+      "output": "roblox/model/platformer_chocolate/dynamite_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/dynamite_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/dynamite_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/dynamite_002",
+      "name": "dynamite_002",
+      "display_name": "炸药 02",
+      "keywords": [
+        "炸药",
+        "雷管",
+        "爆炸",
+        "危险",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/dynamite_002.fbx",
+      "dimensions": [
+        1.183,
+        0.479,
+        0.443
+      ],
+      "triangles": 666,
+      "output": "roblox/model/platformer_chocolate/dynamite_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/dynamite_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/dynamite_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/finish_001",
+      "name": "finish_001",
+      "display_name": "终点",
+      "keywords": [
+        "终点",
+        "终点线",
+        "关卡",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/finish_001.fbx",
+      "dimensions": [
+        3.774,
+        0.879,
+        0.242
+      ],
+      "triangles": 288,
+      "output": "roblox/model/platformer_chocolate/finish_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/finish_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/finish_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/flag_001",
+      "name": "flag_001",
+      "display_name": "旗子",
+      "keywords": [
+        "旗子",
+        "旗帜",
+        "标记",
+        "关卡",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/flag_001.fbx",
+      "dimensions": [
+        1.089,
+        0.561,
+        4.745
+      ],
+      "triangles": 252,
+      "output": "roblox/model/platformer_chocolate/flag_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/flag_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/flag_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/key_001",
+      "name": "key_001",
+      "display_name": "钥匙 01",
+      "keywords": [
+        "钥匙",
+        "收集物",
+        "开锁",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/key_001.fbx",
+      "dimensions": [
+        1.289,
+        0.165,
+        0.644
+      ],
+      "triangles": 416,
+      "output": "roblox/model/platformer_chocolate/key_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/key_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/key_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/key_002",
+      "name": "key_002",
+      "display_name": "钥匙 02",
+      "keywords": [
+        "钥匙",
+        "收集物",
+        "开锁",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/key_002.fbx",
+      "dimensions": [
+        1.694,
+        0.161,
+        0.851
+      ],
+      "triangles": 896,
+      "output": "roblox/model/platformer_chocolate/key_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/key_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/key_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/leaderboard_001",
+      "name": "leaderboard_001",
+      "display_name": "排行榜",
+      "keywords": [
+        "排行榜",
+        "计分板",
+        "榜单",
+        "展示牌",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/leaderboard_001.fbx",
+      "dimensions": [
+        2.958,
+        1.029,
+        2.768
+      ],
+      "triangles": 1823,
+      "output": "roblox/model/platformer_chocolate/leaderboard_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/leaderboard_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/leaderboard_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ring_001",
+      "name": "ring_001",
+      "display_name": "圆环",
+      "keywords": [
+        "圆环",
+        "穿越",
+        "收集物",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/ring_001.fbx",
+      "dimensions": [
+        0.969,
+        0.159,
+        0.969
+      ],
+      "triangles": 288,
+      "output": "roblox/model/platformer_chocolate/ring_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ring_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ring_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/star_002",
+      "name": "star_002",
+      "display_name": "星星",
+      "keywords": [
+        "星星",
+        "收集物",
+        "奖励",
+        "道具",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Pickup",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Props/star_002.fbx",
+      "dimensions": [
+        1.188,
+        0.271,
+        1.135
+      ],
+      "triangles": 240,
+      "output": "roblox/model/platformer_chocolate/star_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/star_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/star_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cake_001",
+      "name": "cake_001",
+      "display_name": "蛋糕",
+      "keywords": [
+        "蛋糕",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cake_001.fbx",
+      "dimensions": [
+        5.891,
+        5.886,
+        3.271
+      ],
+      "triangles": 1602,
+      "output": "roblox/model/platformer_chocolate/cake_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cake_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cake_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_001",
+      "name": "candy_001",
+      "display_name": "糖果 01",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_001.fbx",
+      "dimensions": [
+        1.216,
+        1.216,
+        1.216
+      ],
+      "triangles": 320,
+      "output": "roblox/model/platformer_chocolate/candy_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_002",
+      "name": "candy_002",
+      "display_name": "糖果 02",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_002.fbx",
+      "dimensions": [
+        1.216,
+        1.216,
+        1.216
+      ],
+      "triangles": 320,
+      "output": "roblox/model/platformer_chocolate/candy_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_003",
+      "name": "candy_003",
+      "display_name": "糖果 03",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_003.fbx",
+      "dimensions": [
+        1.216,
+        1.216,
+        1.216
+      ],
+      "triangles": 320,
+      "output": "roblox/model/platformer_chocolate/candy_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_004",
+      "name": "candy_004",
+      "display_name": "糖果 04",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_004.fbx",
+      "dimensions": [
+        1.216,
+        1.216,
+        1.216
+      ],
+      "triangles": 320,
+      "output": "roblox/model/platformer_chocolate/candy_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_005",
+      "name": "candy_005",
+      "display_name": "糖果 05",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_005.fbx",
+      "dimensions": [
+        1.216,
+        1.216,
+        1.216
+      ],
+      "triangles": 320,
+      "output": "roblox/model/platformer_chocolate/candy_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_006",
+      "name": "candy_006",
+      "display_name": "糖果 06",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_006.fbx",
+      "dimensions": [
+        1.612,
+        1.612,
+        1.319
+      ],
+      "triangles": 862,
+      "output": "roblox/model/platformer_chocolate/candy_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_007",
+      "name": "candy_007",
+      "display_name": "糖果 07",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_007.fbx",
+      "dimensions": [
+        1.612,
+        1.612,
+        1.319
+      ],
+      "triangles": 862,
+      "output": "roblox/model/platformer_chocolate/candy_007.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_007_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_007.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/candy_008",
+      "name": "candy_008",
+      "display_name": "糖果 08",
+      "keywords": [
+        "糖果",
+        "糖",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/candy_008.fbx",
+      "dimensions": [
+        1.612,
+        1.612,
+        1.319
+      ],
+      "triangles": 862,
+      "output": "roblox/model/platformer_chocolate/candy_008.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/candy_008_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/candy_008.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_001",
+      "name": "chocolate_001",
+      "display_name": "巧克力 01",
+      "keywords": [
+        "巧克力",
+        "甜点",
+        "糖果"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_001.fbx",
+      "dimensions": [
+        6.0,
+        12.0,
+        0.721
+      ],
+      "triangles": 1502,
+      "output": "roblox/model/platformer_chocolate/chocolate_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_002",
+      "name": "chocolate_002",
+      "display_name": "巧克力 02",
+      "keywords": [
+        "巧克力",
+        "甜点",
+        "糖果"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_002.fbx",
+      "dimensions": [
+        6.0,
+        12.0,
+        0.721
+      ],
+      "triangles": 782,
+      "output": "roblox/model/platformer_chocolate/chocolate_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_003",
+      "name": "chocolate_003",
+      "display_name": "巧克力 03",
+      "keywords": [
+        "巧克力",
+        "甜点",
+        "糖果"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_003.fbx",
+      "dimensions": [
+        6.0,
+        12.0,
+        0.721
+      ],
+      "triangles": 782,
+      "output": "roblox/model/platformer_chocolate/chocolate_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_004",
+      "name": "chocolate_004",
+      "display_name": "巧克力 04",
+      "keywords": [
+        "巧克力",
+        "甜点",
+        "糖果"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_004.fbx",
+      "dimensions": [
+        6.0,
+        12.0,
+        0.721
+      ],
+      "triangles": 1502,
+      "output": "roblox/model/platformer_chocolate/chocolate_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_bridge_001",
+      "name": "chocolate_bridge_001",
+      "display_name": "巧克力桥 01",
+      "keywords": [
+        "巧克力",
+        "桥",
+        "平台",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_bridge_001.fbx",
+      "dimensions": [
+        6.0,
+        11.575,
+        2.92
+      ],
+      "triangles": 1684,
+      "output": "roblox/model/platformer_chocolate/chocolate_bridge_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_bridge_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_bridge_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_bridge_002",
+      "name": "chocolate_bridge_002",
+      "display_name": "巧克力桥 02",
+      "keywords": [
+        "巧克力",
+        "桥",
+        "平台",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_bridge_002.fbx",
+      "dimensions": [
+        6.0,
+        11.575,
+        2.917
+      ],
+      "triangles": 2604,
+      "output": "roblox/model/platformer_chocolate/chocolate_bridge_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_bridge_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_bridge_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_bridge_003",
+      "name": "chocolate_bridge_003",
+      "display_name": "巧克力桥 03",
+      "keywords": [
+        "巧克力",
+        "桥",
+        "平台",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_bridge_003.fbx",
+      "dimensions": [
+        6.0,
+        11.575,
+        2.92
+      ],
+      "triangles": 1684,
+      "output": "roblox/model/platformer_chocolate/chocolate_bridge_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_bridge_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_bridge_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_bridge_004",
+      "name": "chocolate_bridge_004",
+      "display_name": "巧克力桥 04",
+      "keywords": [
+        "巧克力",
+        "桥",
+        "平台",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_bridge_004.fbx",
+      "dimensions": [
+        6.0,
+        11.575,
+        2.917
+      ],
+      "triangles": 2604,
+      "output": "roblox/model/platformer_chocolate/chocolate_bridge_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_bridge_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_bridge_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/chocolate_plate_001",
+      "name": "chocolate_plate_001",
+      "display_name": "巧克力板",
+      "keywords": [
+        "巧克力",
+        "平台",
+        "板子",
+        "跑酷",
+        "甜品",
+        "巧克力主题"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/chocolate_plate_001.fbx",
+      "dimensions": [
+        2.231,
+        2.608,
+        0.495
+      ],
+      "triangles": 90,
+      "output": "roblox/model/platformer_chocolate/chocolate_plate_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/chocolate_plate_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/chocolate_plate_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_001",
+      "name": "cookie_001",
+      "display_name": "饼干 01",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_001.fbx",
+      "dimensions": [
+        3.556,
+        3.552,
+        0.747
+      ],
+      "triangles": 464,
+      "output": "roblox/model/platformer_chocolate/cookie_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_002",
+      "name": "cookie_002",
+      "display_name": "饼干 02",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_002.fbx",
+      "dimensions": [
+        3.519,
+        3.585,
+        0.747
+      ],
+      "triangles": 608,
+      "output": "roblox/model/platformer_chocolate/cookie_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_003",
+      "name": "cookie_003",
+      "display_name": "饼干 03",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_003.fbx",
+      "dimensions": [
+        3.539,
+        3.578,
+        0.706
+      ],
+      "triangles": 368,
+      "output": "roblox/model/platformer_chocolate/cookie_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_004",
+      "name": "cookie_004",
+      "display_name": "饼干 04",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_004.fbx",
+      "dimensions": [
+        3.599,
+        3.649,
+        0.747
+      ],
+      "triangles": 560,
+      "output": "roblox/model/platformer_chocolate/cookie_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_005",
+      "name": "cookie_005",
+      "display_name": "饼干 05",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_005.fbx",
+      "dimensions": [
+        3.543,
+        3.548,
+        0.704
+      ],
+      "triangles": 544,
+      "output": "roblox/model/platformer_chocolate/cookie_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_007",
+      "name": "cookie_007",
+      "display_name": "饼干 07",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_007.fbx",
+      "dimensions": [
+        2.443,
+        2.443,
+        1.112
+      ],
+      "triangles": 376,
+      "output": "roblox/model/platformer_chocolate/cookie_007.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_007_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_007.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_008",
+      "name": "cookie_008",
+      "display_name": "饼干 08",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_008.fbx",
+      "dimensions": [
+        2.443,
+        2.443,
+        1.112
+      ],
+      "triangles": 376,
+      "output": "roblox/model/platformer_chocolate/cookie_008.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_008_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_008.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cookie_star_001",
+      "name": "cookie_star_001",
+      "display_name": "星形饼干",
+      "keywords": [
+        "饼干",
+        "曲奇",
+        "星星",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cookie_star_001.fbx",
+      "dimensions": [
+        5.769,
+        1.193,
+        5.461
+      ],
+      "triangles": 600,
+      "output": "roblox/model/platformer_chocolate/cookie_star_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cookie_star_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cookie_star_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cupcake_001",
+      "name": "cupcake_001",
+      "display_name": "纸杯蛋糕 01",
+      "keywords": [
+        "纸杯蛋糕",
+        "蛋糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cupcake_001.fbx",
+      "dimensions": [
+        4.585,
+        4.585,
+        6.834
+      ],
+      "triangles": 2461,
+      "output": "roblox/model/platformer_chocolate/cupcake_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cupcake_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cupcake_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cupcake_002",
+      "name": "cupcake_002",
+      "display_name": "纸杯蛋糕 02",
+      "keywords": [
+        "纸杯蛋糕",
+        "蛋糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cupcake_002.fbx",
+      "dimensions": [
+        4.59,
+        4.59,
+        4.8
+      ],
+      "triangles": 1774,
+      "output": "roblox/model/platformer_chocolate/cupcake_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cupcake_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cupcake_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cupcake_003",
+      "name": "cupcake_003",
+      "display_name": "纸杯蛋糕 03",
+      "keywords": [
+        "纸杯蛋糕",
+        "蛋糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cupcake_003.fbx",
+      "dimensions": [
+        4.585,
+        4.585,
+        5.463
+      ],
+      "triangles": 2420,
+      "output": "roblox/model/platformer_chocolate/cupcake_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cupcake_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cupcake_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cupcake_004",
+      "name": "cupcake_004",
+      "display_name": "纸杯蛋糕 04",
+      "keywords": [
+        "纸杯蛋糕",
+        "蛋糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cupcake_004.fbx",
+      "dimensions": [
+        4.59,
+        4.59,
+        4.546
+      ],
+      "triangles": 1390,
+      "output": "roblox/model/platformer_chocolate/cupcake_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cupcake_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cupcake_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cupcake_005",
+      "name": "cupcake_005",
+      "display_name": "纸杯蛋糕 05",
+      "keywords": [
+        "纸杯蛋糕",
+        "蛋糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cupcake_005.fbx",
+      "dimensions": [
+        4.59,
+        4.59,
+        4.546
+      ],
+      "triangles": 1390,
+      "output": "roblox/model/platformer_chocolate/cupcake_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cupcake_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cupcake_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/cupcake_006",
+      "name": "cupcake_006",
+      "display_name": "纸杯蛋糕 06",
+      "keywords": [
+        "纸杯蛋糕",
+        "蛋糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/cupcake_006.fbx",
+      "dimensions": [
+        4.585,
+        4.585,
+        5.669
+      ],
+      "triangles": 2588,
+      "output": "roblox/model/platformer_chocolate/cupcake_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/cupcake_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/cupcake_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_001",
+      "name": "donut_001",
+      "display_name": "甜甜圈 01",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_001.fbx",
+      "dimensions": [
+        10.72,
+        10.676,
+        3.433
+      ],
+      "triangles": 2232,
+      "output": "roblox/model/platformer_chocolate/donut_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_002",
+      "name": "donut_002",
+      "display_name": "甜甜圈 02",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_002.fbx",
+      "dimensions": [
+        10.274,
+        10.325,
+        3.599
+      ],
+      "triangles": 2148,
+      "output": "roblox/model/platformer_chocolate/donut_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_003",
+      "name": "donut_003",
+      "display_name": "甜甜圈 03",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_003.fbx",
+      "dimensions": [
+        10.77,
+        10.824,
+        3.951
+      ],
+      "triangles": 1632,
+      "output": "roblox/model/platformer_chocolate/donut_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_004",
+      "name": "donut_004",
+      "display_name": "甜甜圈 04",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_004.fbx",
+      "dimensions": [
+        10.728,
+        10.687,
+        4.224
+      ],
+      "triangles": 2292,
+      "output": "roblox/model/platformer_chocolate/donut_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_005",
+      "name": "donut_005",
+      "display_name": "甜甜圈 05",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_005.fbx",
+      "dimensions": [
+        10.728,
+        10.687,
+        4.224
+      ],
+      "triangles": 2292,
+      "output": "roblox/model/platformer_chocolate/donut_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_006",
+      "name": "donut_006",
+      "display_name": "甜甜圈 06",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_006.fbx",
+      "dimensions": [
+        10.687,
+        10.836,
+        4.082
+      ],
+      "triangles": 1816,
+      "output": "roblox/model/platformer_chocolate/donut_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_007",
+      "name": "donut_007",
+      "display_name": "甜甜圈 07",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_007.fbx",
+      "dimensions": [
+        10.917,
+        2.987,
+        11.248
+      ],
+      "triangles": 3096,
+      "output": "roblox/model/platformer_chocolate/donut_007.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_007_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_007.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_008",
+      "name": "donut_008",
+      "display_name": "甜甜圈 08",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_008.fbx",
+      "dimensions": [
+        10.917,
+        2.987,
+        11.248
+      ],
+      "triangles": 3096,
+      "output": "roblox/model/platformer_chocolate/donut_008.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_008_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_008.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/donut_009",
+      "name": "donut_009",
+      "display_name": "甜甜圈 09",
+      "keywords": [
+        "甜甜圈",
+        "面包圈",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/donut_009.fbx",
+      "dimensions": [
+        10.917,
+        2.987,
+        11.248
+      ],
+      "triangles": 3096,
+      "output": "roblox/model/platformer_chocolate/donut_009.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/donut_009_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/donut_009.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ice_cream_001",
+      "name": "ice_cream_001",
+      "display_name": "冰淇淋",
+      "keywords": [
+        "冰淇淋",
+        "雪糕",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/ice_cream_001.fbx",
+      "dimensions": [
+        8.143,
+        8.756,
+        9.652
+      ],
+      "triangles": 3440,
+      "output": "roblox/model/platformer_chocolate/ice_cream_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ice_cream_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ice_cream_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/ice_cream_cone_001",
+      "name": "ice_cream_cone_001",
+      "display_name": "甜筒",
+      "keywords": [
+        "甜筒",
+        "冰淇淋",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/ice_cream_cone_001.fbx",
+      "dimensions": [
+        4.27,
+        4.27,
+        6.821
+      ],
+      "triangles": 2792,
+      "output": "roblox/model/platformer_chocolate/ice_cream_cone_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/ice_cream_cone_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/ice_cream_cone_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/macaron_001",
+      "name": "macaron_001",
+      "display_name": "马卡龙 01",
+      "keywords": [
+        "马卡龙",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/macaron_001.fbx",
+      "dimensions": [
+        2.053,
+        2.053,
+        1.438
+      ],
+      "triangles": 448,
+      "output": "roblox/model/platformer_chocolate/macaron_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/macaron_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/macaron_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/macaron_002",
+      "name": "macaron_002",
+      "display_name": "马卡龙 02",
+      "keywords": [
+        "马卡龙",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/macaron_002.fbx",
+      "dimensions": [
+        2.053,
+        2.053,
+        1.438
+      ],
+      "triangles": 448,
+      "output": "roblox/model/platformer_chocolate/macaron_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/macaron_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/macaron_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/macaron_003",
+      "name": "macaron_003",
+      "display_name": "马卡龙 03",
+      "keywords": [
+        "马卡龙",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/macaron_003.fbx",
+      "dimensions": [
+        2.053,
+        2.053,
+        1.438
+      ],
+      "triangles": 448,
+      "output": "roblox/model/platformer_chocolate/macaron_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/macaron_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/macaron_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/macaron_004",
+      "name": "macaron_004",
+      "display_name": "马卡龙 04",
+      "keywords": [
+        "马卡龙",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/macaron_004.fbx",
+      "dimensions": [
+        2.053,
+        2.053,
+        1.438
+      ],
+      "triangles": 448,
+      "output": "roblox/model/platformer_chocolate/macaron_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/macaron_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/macaron_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/macaron_005",
+      "name": "macaron_005",
+      "display_name": "马卡龙 05",
+      "keywords": [
+        "马卡龙",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/macaron_005.fbx",
+      "dimensions": [
+        2.053,
+        2.053,
+        1.438
+      ],
+      "triangles": 448,
+      "output": "roblox/model/platformer_chocolate/macaron_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/macaron_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/macaron_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/macaron_006",
+      "name": "macaron_006",
+      "display_name": "马卡龙 06",
+      "keywords": [
+        "马卡龙",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/macaron_006.fbx",
+      "dimensions": [
+        2.053,
+        2.053,
+        1.438
+      ],
+      "triangles": 448,
+      "output": "roblox/model/platformer_chocolate/macaron_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/macaron_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/macaron_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/marshmallow_001",
+      "name": "marshmallow_001",
+      "display_name": "棉花糖 01",
+      "keywords": [
+        "棉花糖",
+        "糖果",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/marshmallow_001.fbx",
+      "dimensions": [
+        1.097,
+        1.081,
+        1.219
+      ],
+      "triangles": 188,
+      "output": "roblox/model/platformer_chocolate/marshmallow_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/marshmallow_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/marshmallow_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/marshmallow_002",
+      "name": "marshmallow_002",
+      "display_name": "棉花糖 02",
+      "keywords": [
+        "棉花糖",
+        "糖果",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/marshmallow_002.fbx",
+      "dimensions": [
+        1.097,
+        1.081,
+        1.219
+      ],
+      "triangles": 188,
+      "output": "roblox/model/platformer_chocolate/marshmallow_002.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/marshmallow_002_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/marshmallow_002.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/marshmallow_003",
+      "name": "marshmallow_003",
+      "display_name": "棉花糖 03",
+      "keywords": [
+        "棉花糖",
+        "糖果",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/marshmallow_003.fbx",
+      "dimensions": [
+        1.097,
+        1.081,
+        1.219
+      ],
+      "triangles": 188,
+      "output": "roblox/model/platformer_chocolate/marshmallow_003.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/marshmallow_003_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/marshmallow_003.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/marshmallow_004",
+      "name": "marshmallow_004",
+      "display_name": "棉花糖 04",
+      "keywords": [
+        "棉花糖",
+        "糖果",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/marshmallow_004.fbx",
+      "dimensions": [
+        1.097,
+        1.081,
+        1.219
+      ],
+      "triangles": 188,
+      "output": "roblox/model/platformer_chocolate/marshmallow_004.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/marshmallow_004_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/marshmallow_004.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/marshmallow_005",
+      "name": "marshmallow_005",
+      "display_name": "棉花糖 05",
+      "keywords": [
+        "棉花糖",
+        "糖果",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/marshmallow_005.fbx",
+      "dimensions": [
+        1.097,
+        1.081,
+        1.219
+      ],
+      "triangles": 188,
+      "output": "roblox/model/platformer_chocolate/marshmallow_005.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/marshmallow_005_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/marshmallow_005.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/marshmallow_006",
+      "name": "marshmallow_006",
+      "display_name": "棉花糖 06",
+      "keywords": [
+        "棉花糖",
+        "糖果",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/marshmallow_006.fbx",
+      "dimensions": [
+        5.498,
+        5.498,
+        3.672
+      ],
+      "triangles": 736,
+      "output": "roblox/model/platformer_chocolate/marshmallow_006.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/marshmallow_006_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/marshmallow_006.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/pie_001",
+      "name": "pie_001",
+      "display_name": "派",
+      "keywords": [
+        "派",
+        "馅饼",
+        "甜点",
+        "糕点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/pie_001.fbx",
+      "dimensions": [
+        17.259,
+        17.261,
+        3.409
+      ],
+      "triangles": 2654,
+      "output": "roblox/model/platformer_chocolate/pie_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/pie_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/pie_001.png"
+    },
+    {
+      "asset_id": "platformer_chocolate/waffle_001",
+      "name": "waffle_001",
+      "display_name": "华夫饼",
+      "keywords": [
+        "华夫饼",
+        "松饼",
+        "甜点"
+      ],
+      "category": "Platformer/Sweet",
+      "source": "source/model/Platformer_3_Chocolate/Platformer 3 Chocolate - Low Poly 3D Models Pack unity2021.unitypackage#Assets/ithappy/Platformer_3_Chocolate/Meshes/Sweets/waffle_001.fbx",
+      "dimensions": [
+        8.595,
+        8.595,
+        1.187
+      ],
+      "triangles": 206,
+      "output": "roblox/model/platformer_chocolate/waffle_001.fbx",
+      "output_vc": "roblox/model/platformer_chocolate/waffle_001_vc.fbx",
+      "preview": "resource/model/platformer_chocolate/previews/waffle_001.png"
+    }
+  ]
+}

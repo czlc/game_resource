@@ -1,0 +1,21 @@
+# 运行日志与临时文件
+tools/*.log
+tools/work/
+*.blend1
+__pycache__/
+*.rbxl.lock
+
+
+# unfinished downloads (Baidu Netdisk and browsers)
+*.baiduyun.p.downloading
+*.baiduyun.downloading
+*.crdownload
+*.part
+
+# symlink to an outside audio library, too large for the repository
+roblox/audio
+
+# generated outputs rebuilt locally from source/ + tools/ (keep GitHub Free quota lean)
+browse.html
+resource/model/*/library.blend
+roblox/model/**/*.fbx

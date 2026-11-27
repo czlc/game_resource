@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>资源整理规范</title>
+<style>
+:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}header,main{max-width:1100px;margin:auto;padding:36px 30px}header{padding-top:56px}small,.muted{color:var(--muted)}h1{font-size:36px;line-height:1.3;margin:12px 0}h2{font-size:24px;margin:0 0 16px}h3{font-size:18px;margin:22px 0 8px}p{margin:10px 0}nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}nav a{padding:6px 14px;background:white;border:1px solid var(--line);border-radius:20px;color:var(--green);text-decoration:none}section{background:white;border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:20px;scroll-margin-top:20px}.callout{border-left:4px solid var(--green);background:#eef6f0;padding:16px 20px;margin:18px 0}.pending{background:#fff6df;border-left-color:#b48723}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:16px 20px;overflow-x:auto;font:14px/1.6 Consolas,monospace}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}th{background:#f3f6f1}ul,ol{padding-left:24px}li{margin:7px 0}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.flow div{padding:18px;background:#f0f4ef;border-radius:10px}.flow strong{display:block;color:var(--green)}@media(max-width:680px){header,main{padding:24px 16px}h1{font-size:28px}section{padding:20px}.flow{grid-template-columns:1fr 1fr}th,td{padding:8px;font-size:14px}}@media print{body{background:white;font-size:11pt}header,main{padding:12px;max-width:none}nav{display:none}section{break-inside:avoid;border-radius:0}h1{font-size:24pt}}
+</style>
+</head>
+<body>
+<header><small>GAME RESOURCE / 整理规范</small><h1>资源整理规范</h1><p class="muted">本库所有素材都按这份规范整理。新增素材包、修改工具或调整目录前先读本页；与本页冲突的旧说明以本页为准。</p><nav aria-label="章节导航"><a href="index.html">使用手册</a><a href="browse.html">浏览全部资源</a><a href="#dirs">四个目录</a><a href="#layout">目录结构</a><a href="#parsers">解析器</a><a href="#formats">格式定义</a><a href="#catalog">导出记录</a><a href="#git">Git</a><a href="#new">新增素材包</a></nav></header>
+<main>
+
+<section id="dirs"><h2>1. 四个目录</h2>
+<div class="flow"><div><strong>source/</strong>原始资源库</div><div><strong>resource/</strong>中间资源</div><div><strong>roblox/</strong>最终素材</div><div><strong>catalog/</strong>导出记录</div></div>
+<table><thead><tr><th>目录</th><th>内容</th><th>谁来写</th><th>能否手改</th></tr></thead><tbody>
+<tr><td><code>source/</code></td><td><strong>原始资源库</strong>：买来或下载的素材包原样存放</td><td>人</td><td>只增删整包，不改内容</td></tr>
+<tr><td><code>resource/</code></td><td><strong>中间资源</strong>：由 <code>source/</code> 转换成的游戏通用格式，用于查看和搜索</td><td>解析器脚本</td><td>否，改脚本后整包重建</td></tr>
+<tr><td><code>roblox/</code></td><td><strong>最终素材</strong>：Roblox 可以直接使用的生产格式</td><td>解析器脚本</td><td>否，改脚本后整包重建</td></tr>
+<tr><td><code>catalog/</code></td><td><strong>导出记录</strong>：每个包一份，记录每件素材从哪来、生成了什么，可溯源</td><td>解析器脚本</td><td>否，少数人工字段除外（见 §5）</td></tr>
+</tbody></table>
+<p>另有 <code>tools/</code>（解析器与共用工具）和根目录的 <code>browse.html</code>（跨包浏览页，由 <code>catalog/</code> 生成）。</p>
+<p>数据只沿一个方向流动：</p>
+<pre>source/  ──解析器──▶  resource/  ──解析器──▶  roblox/
+                         │                      │
+                         └──────▶ catalog/ ◀────┘</pre>
+<div class="callout"><code>resource/</code> 和 <code>roblox/</code> 永远可以从 <code>source/</code> 加解析器重新生成；不要在里面手工修补，问题一律回到解析器里改。</div>
+<div class="callout pending">本库<strong>不考虑授权</strong>：不查找、不记录、不检查素材包的授权文件，导出记录也没有授权字段；是否提交、是否公开不以授权为依据。</div>
+</section>
+
+<section id="layout"><h2>2. 目录结构</h2>
+<p>四个目录用同一套层级：<code>&lt;目录&gt;/&lt;类型&gt;/&lt;包名&gt;/</code>。</p>
+<pre>source/&lt;类型&gt;/&lt;原始包目录名&gt;/…        保持下载时的名字，不改
+resource/&lt;类型&gt;/&lt;包名&gt;/…               包名见下
+roblox/&lt;类型&gt;/&lt;包名&gt;/…
+catalog/&lt;包名&gt;.json
+tools/&lt;类型&gt;/parsers/&lt;包名&gt;.&lt;py|lua&gt;   该包的解析器
+tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工标记（需要时）</pre>
+<ul>
+<li><strong>类型</strong>：<code>model</code>（模型）、<code>icon</code>（图标与界面图）、<code>vfx</code>（特效）、<code>texture</code>（贴图与材质）、<code>audio</code>（音频）、<code>animation</code>（动画）。新类型先在本页登记再建目录。</li>
+<li><strong>包名</strong>：小写英文 <code>snake_case</code>，短、稳定、表达内容，例如 <code>nature_lite</code>、<code>soulshroud</code>。包名与原始目录名的对应只记在 <code>catalog/&lt;包名&gt;.json</code> 的 <code>source</code> 字段里。</li>
+<li><strong>素材名</strong>：<code>&lt;分类前缀&gt;_&lt;三位编号&gt;</code> 或语义名，小写 <code>snake_case</code>，例如 <code>tree_003</code>、<code>point_022</code>。素材 ID 为 <code>&lt;包名&gt;/&lt;素材名&gt;</code>，全库唯一。</li>
+</ul>
+</section>
+
+<section id="parsers"><h2>3. 解析器</h2>
+<div class="callout"><strong>每个素材包有自己完整的导出脚本</strong>（解析器），从读源文件到写出全部结果都在这一个脚本里。不写一个脚本或一个通用导出库去导出所有包；包和包之间格式、比例、材质、拆分方式都不同，写成各自的脚本最清楚，也互不影响。</div>
+<ul>
+<li>解析器：<code>tools/&lt;类型&gt;/parsers/&lt;包名&gt;.*</code>，只处理这一个包，读 <code>source/</code> 中这个包，写它在 <code>resource/</code>、<code>roblox/</code>、<code>catalog/</code> 下的输出。</li>
+<li>导出脚本之间可以有相同的代码（照已有脚本改写即可），不为“去重”把导出流程抽成共用库。允许共用的只有不参与导出本身的工具：<code>tools/publish.py</code>（发布）、<code>tools/build_browse.py</code> 和 <code>tools/serve_browse.py</code>（浏览页）、<code>tools/model/reference.blend</code>（参考人物）。</li>
+<li>例外：特效。为了让不同包的预览动图看起来一致（同一舞台、灯光、取景和分类规则），特效每个包写自己的解析器（如 <code>tools/vfx/parsers/soulshroud.lua</code>）和配置（<code>tools/vfx/packs/&lt;包名&gt;.json</code>），录制舞台和生成流程共用（<code>tools/vfx/stager.lua</code>、<code>record.py</code>、<code>build_catalog.py</code>），共用部分不得包含任何包专用的判断。</li>
+<li>每个解析器旁边配一份说明（<code>&lt;包名&gt;.html</code>，或写在共用说明里）：运行环境与版本、运行命令、输入、输出、已知限制。</li>
+<li><strong>文档一律用 HTML</strong>（说明、readme、规范等），样式与本页一致；只有工具必须读取固定格式时才用其它格式（如 AI 助手读取的 <code>AGENTS.md</code>，以及引用它的 <code>CLAUDE.md</code>）。</li>
+<li>输出路径固定，每次整包覆盖；源变化、规则变化时整包重新生成，不逐件比较。生成后用 <code>git diff</code> 检查变化。</li>
+<li><strong>素材名一经分配永不改变、永不复用。</strong>解析器持久保存“源条目 → 素材名”的映射（解析器内的固定映射表，或 <code>packs/&lt;包名&gt;.json</code> 的 <code>names</code>）；新条目接着该前缀的最大编号追加；排除、删除、重新分类都不改名，旧编号保留不再分配。</li>
+<li><strong>先生成、后替换。</strong>所有输出先写到 <code>tools/work/&lt;包名&gt;/stage/</code>，检查齐全、对得上之后，用 <code>tools/publish.py</code> 一次性替换正式目录和导出记录；任何一步失败，上一版保持不动。</li>
+<li><strong>失败必须失败。</strong>缺工具、缺文件、对象对不上时，以非零退出码结束且不发布，不能打印警告后照常结束。Blender 后台运行时加 <code>--python-exit-code 1</code>，否则脚本出错也返回 0。</li>
+<li><strong>中间数据按源条目和源版本对应，不按序号。</strong>需要人工录制、测量等慢步骤产生的中间数据（如特效录制），要记下它属于哪个源条目、源文件的哪个版本（如 SHA-256）；构建时两者都对得上才使用，否则视为缺失。</li>
+<li><strong>用 Roblox Studio 处理素材时，另开一个 Studio 窗口</strong>，打开这个素材包自己的 place，不在打开着游戏工程的窗口里操作：有 <code>.rbxl</code> 的包先复制到 <code>tools/work/&lt;包名&gt;/</code> 再打开副本（源文件不会被误存）；需要空场景时用默认模板新建一个 place。窗口可以由处理的人（或 Claude）自己用 <code>RobloxStudioBeta.exe -task EditFile -localPlaceFile &lt;路径&gt;</code> 打开。</li>
+<li>只依赖本仓库内的文件。共用的参考资源放在仓库里（如参考人物与 stud 方块 <code>tools/model/reference.blend</code>，由 <code>tools/model/make_reference.py</code> 生成），不写库外路径。</li>
+</ul>
+<h3>现有解析器</h3>
+<table><thead><tr><th>包</th><th>类型</th><th>解析器</th><th>说明</th></tr></thead><tbody>
+<tr><td><code>nature_lite</code></td><td>model</td><td><code>tools/model/parsers/nature_lite.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/nature_lite.html">tools/model/parsers/nature_lite.html</a></td></tr>
+<tr><td><code>gui_bundle</code></td><td>icon</td><td><code>tools/icon/parsers/gui_bundle.py</code>（Python + Pillow + PyYAML）</td><td><a href="tools/icon/parsers/gui_bundle.html">十种风格界面整理</a></td></tr>
+<tr><td><code>vector_icons</code></td><td>icon</td><td><code>tools/icon/parsers/vector_icons.py</code>（Python + Pillow）</td><td><a href="tools/icon/parsers/vector_icons.html">图标整理说明</a></td></tr>
+<tr><td><code>fishing_village</code></td><td>model</td><td><code>tools/model/parsers/fishing_village.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/fishing_village.html">tools/model/parsers/fishing_village.html</a></td></tr>
+<tr><td><code>medieval_village</code></td><td>model</td><td><code>tools/model/parsers/medieval_village.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/medieval_village.html">tools/model/parsers/medieval_village.html</a></td></tr>
+<tr><td><code>lowpoly_trees</code></td><td>model</td><td><code>tools/model/parsers/lowpoly_trees.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/lowpoly_trees.html">tools/model/parsers/lowpoly_trees.html</a></td></tr>
+<tr><td><code>natural_plants</code></td><td>model</td><td><code>tools/model/parsers/natural_plants.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/natural_plants.html">tools/model/parsers/natural_plants.html</a></td></tr>
+<tr><td><code>cute_marketplace</code></td><td>model</td><td><code>tools/model/parsers/cute_marketplace.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/cute_marketplace.html">tools/model/parsers/cute_marketplace.html</a></td></tr>
+<tr><td><code>forest_nature</code></td><td>model</td><td><code>tools/model/parsers/forest_nature.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/forest_nature.html">tools/model/parsers/forest_nature.html</a></td></tr>
+<tr><td><code>wooden_fence</code></td><td>model</td><td><code>tools/model/parsers/wooden_fence.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/wooden_fence.html">tools/model/parsers/wooden_fence.html</a></td></tr>
+<tr><td><code>barbells</code></td><td>model</td><td><code>tools/model/parsers/barbells.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/barbells.html">tools/model/parsers/barbells.html</a></td></tr>
+<tr><td><code>r001_props</code></td><td>model</td><td><code>tools/model/parsers/r001_props.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/r001_props.html">tools/model/parsers/r001_props.html</a></td></tr>
+<tr><td><code>studs</code></td><td>model</td><td><code>tools/model/parsers/studs.py</code>（Lune + Studio 拍预览）</td><td><a href="tools/model/parsers/studs.html">tools/model/parsers/studs.html</a></td></tr>
+<tr><td><code>vegetation_2</code></td><td>model</td><td><code>tools/model/parsers/vegetation_2.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/vegetation_2.html">tools/model/parsers/vegetation_2.html</a></td></tr>
+<tr><td><code>ultimate_crystal</code></td><td>model</td><td><code>tools/model/parsers/ultimate_crystal.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/ultimate_crystal.html">tools/model/parsers/ultimate_crystal.html</a></td></tr>
+<tr><td><code>platformer_chocolate</code></td><td>model</td><td><code>tools/model/parsers/platformer_chocolate.py</code>（Blender 后台）</td><td><a href="tools/model/parsers/platformer_chocolate.html">tools/model/parsers/platformer_chocolate.html</a></td></tr>
+<tr><td><code>axe_pack</code></td><td>model</td><td><code>tools/model/parsers/axe_pack.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/model/parsers/axe_pack.html">tools/model/parsers/axe_pack.html</a></td></tr>
+<tr><td><code>pickaxe_pack</code></td><td>model</td><td><code>tools/model/parsers/pickaxe_pack.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/model/parsers/pickaxe_pack.html">tools/model/parsers/pickaxe_pack.html</a></td></tr>
+<tr><td><code>training_anims</code></td><td>animation</td><td><code>tools/animation/parsers/training_anims.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/animation/parsers/training_anims.html">tools/animation/parsers/training_anims.html</a></td></tr>
+<tr><td><code>soulshroud</code></td><td>vfx</td><td><code>tools/vfx/parsers/soulshroud.lua</code>（Roblox Studio）+ <code>tools/vfx/packs/soulshroud.json</code></td><td><a href="tools/vfx/readme.html">tools/vfx/readme.html</a></td></tr>
+</tbody></table>
+</section>
+
+<section id="formats"><h2>4. 格式定义</h2>
+<h3>4.1 中间格式 <code>resource/</code></h3>
+<p>目的：<strong>看得到、搜得到、能编辑</strong>。不依赖原始素材的引擎（Unity、Roblox 工程文件等），用通用工具就能打开。每件素材至少有一张预览，并在 <code>catalog/</code> 里有名称、分类和尺寸等可搜索信息。</p>
+<table><thead><tr><th>类型</th><th>格式</th><th>要求</th></tr></thead><tbody>
+<tr><td>model</td><td><code>library.blend</code>（Blender 4.5 LTS）+ <code>previews/&lt;素材名&gt;.png</code> + <code>index.html</code></td><td>一包一个 blend，每件素材一个对象并标为资产；1 单位 = 1 stud，Z 轴向上；<strong>一个包只用一个统一缩放</strong>，按包里有门或可进入的建筑来定：门要比参考人物（5.719 stud）略高；没有建筑的包按常见物体和人物的相对大小定；原点在底部支撑带（最低 1% 高度内的顶点）的中心并落在地面，树木即树干底部；贴图打包进 blend；预览 360×360，左侧放同比例参考人物</td></tr>
+<tr><td>vfx</td><td><code>previews/&lt;素材名&gt;.webp</code></td><td>320×320 循环动图，2 秒、12 帧/秒，标准舞台与固定灯光，画面正对、不旋转；点状特效配示范人物，区域特效配半透明框；暗色特效用浅色背景</td></tr>
+<tr><td>icon</td><td><code>&lt;素材名&gt;.png</code></td><td>RGBA、sRGB，长边不超过 1024；独立方形图标保留正方形，按钮、旗帜、面板和背景等界面图保留原宽高比与透明通道，不强制补方或抠除背景；同一造型、颜色和状态只留一个尺寸与描边版本；颜色、方向和功能状态可作为独立资产，需要染色的另存 <code>&lt;名&gt;_mask.png</code>（白色+透明）</td></tr>
+<tr><td>texture</td><td><code>&lt;素材名&gt;_&lt;贴图类型&gt;.png</code></td><td>贴图类型：<code>color</code>、<code>normal</code>、<code>roughness</code>、<code>metalness</code>；边长为 2 的幂，不超过 2048</td></tr>
+<tr><td>audio</td><td><code>&lt;素材名&gt;.ogg</code></td><td>48 kHz，单声道或双声道按原样；时长与响度记入 catalog</td></tr>
+<tr><td>animation</td><td><code>previews/&lt;素材名&gt;.webp</code> + <code>index.html</code>；非 Roblox 来源的动作另存 <code>&lt;素材名&gt;.blend</code>（绑定到参考骨架，帧率 30）</td><td>320×320 循环动图，15 帧/秒，按动画原速播放，短于 1 秒的连放几遍凑够 1 秒；单帧姿势为一帧静图。在 Studio 里用默认 R15 身体逐帧摆姿势（<code>Animator:StepAnimations</code>）后抓图，偏侧面视角，每段一个能装下全部帧的镜头，地板放在全部帧里身体最低点之下；手持物不显示，需要手持物的在 catalog 的 <code>held</code> 和 <code>notes</code> 里注明</td></tr>
+</tbody></table>
+<div class="callout pending"><code>texture</code>、<code>audio</code> 还没有素材包，格式是初版约定，接入第一个包时确认并更新本节。</div>
+
+<h3>4.2 生产格式 <code>roblox/</code></h3>
+<p>目的：<strong>拿来就能放进 Roblox</strong>。这里只放素材，不放脚本；播放、挂载特效之类的代码属于游戏工程。符合 Roblox 的导入限制，导入设置固定，结果与 <code>resource/</code> 中的预览一致。</p>
+<table><thead><tr><th>类型</th><th>格式</th><th>要求</th></tr></thead><tbody>
+<tr><td>model</td><td><code>&lt;素材名&gt;.fbx</code>（UV + 调色板贴图）+ <code>&lt;素材名&gt;_vc.fbx</code>（颜色烘焙进顶点色）+ 共享贴图 <code>.png</code> + <code>readme.html</code>；Roblox 原生模型包（网格在 Roblox 上）为 <code>&lt;素材名&gt;.rbxm</code>；需要物品图标的模型另附 <code>&lt;素材名&gt;_icon.png</code></td><td>每件素材两个 FBX，颜色相同：贴图版保留 UV 和调色板贴图；顶点色版按贴图种类取色，以 sRGB 顶点色导出，不带材质和贴图：<strong>调色板贴图</strong>（色块、色带内的渐变）每个面角取 UV 下最近的像素，面内由顶点色平滑过渡；<strong>细节贴图</strong>（木纹、石纹、布料、砖缝等，一个面上就有很多变化）每个面取它在贴图上覆盖区域的平均色，整个面一个颜色，不按面角取单个像素（那样会取到纹路的亮暗条，颜色深浅乱跳成斑点），并在该件的 catalog 里写 <code>vc_note: "顶点色版没有纹理细节"</code>；纯色材质取材质颜色。拿不准是哪种贴图时两种都导出几件，和贴图版的预览并排比较后再定；要保留纹理的用贴图版 FBX。导出脚本的 <code>--reuse-previews</code> 沿用已发布的预览，只重新导出文件；Studio 导入设置：Scale Unit = Stud，World Forward = Front，World Up = Top；单个网格不超过 20,000 三角形</td></tr>
+<tr><td>vfx</td><td><code>&lt;素材名&gt;.rbxm</code>（<strong>按需生成</strong>：浏览页点 RBXM 时从源文件现场导出下载，不保存在库里）</td><td>每个 rbxm 只含一个特效根对象，只用 Roblox 原生实例（ParticleEmitter、Beam、Trail、Attachment、Part 等），贴图用 <code>rbxassetid://</code>；爆发型发射器 <code>Enabled = false</code>，数量写在 <code>EmitCount</code> 属性；导出记录的 <code>blend</code> 记下混合方式（<code>additive</code> 全部 LightEmission = 1、<code>alpha</code>、<code>mixed</code>），由解析器从特效本身读出：加色特效的贴图多为黑底，复用贴图时必须设 LightEmission = 1，否则显示成黑方块</td></tr>
+<tr><td>icon</td><td><code>&lt;素材名&gt;.png</code></td><td>长边不超过 1024；界面组件保留宽高比，有切片边距时记录转换后的 SliceCenter、ScaleType、SliceScale 及修正过程；需要染色的用白色遮罩版；上传到游戏后由游戏工程的资源表管理 ID</td></tr>
+<tr><td>texture</td><td><code>&lt;素材名&gt;_&lt;贴图类型&gt;.png</code></td><td>边长不超过 1024，用于 SurfaceAppearance</td></tr>
+<tr><td>audio</td><td><code>&lt;素材名&gt;.ogg</code> 或 <code>.mp3</code></td><td>不超过 7 分钟、20 MB（Roblox 上传限制）</td></tr>
+<tr><td>animation</td><td><code>&lt;素材名&gt;.rbxm</code>（一个 KeyframeSequence）+ <code>readme.html</code></td><td>R15，符合 §4.3 的动画规范；授权条款记进 catalog 的 <code>license</code></td></tr>
+</tbody></table>
+
+<h3 id="model-icons">4.2.1 模型物品图标</h3>
+<p>模型预览用于查看比例、结构和与人物的关系；物品图标用于背包、商店、奖励和掉落等游戏界面。环境、建筑和只用于搭景的模型通常不生成物品图标。是否生成由人按游戏用途决定，不根据分类或模型外形自动判断。</p>
+<h4>选择与重建</h4>
+<ul>
+<li>由该包的 <code>tools/model/packs/&lt;包名&gt;.json</code> 中 <code>generated_icons</code> 白名单控制，值是稳定的素材名，例如 <code>{"generated_icons":["barbell_lv01","barbell_lv07"]}</code>。配置文件或字段不存在、列表为空，表示该包不生成模型图标。</li>
+<li>解析器必须检查白名单中的名称都存在且不重复；遇到未知名称立即失败，不忽略。源包本来就带有并与模型配对的图标时，仍按源包规则导出，不受 <code>generated_icons</code> 控制。</li>
+<li>整包重建时只为白名单中的模型生成 <code>roblox/model/&lt;包名&gt;/&lt;素材名&gt;_icon.png</code>，并在该件 catalog 记录 <code>icon</code> 路径。移出白名单后，下次整包重建会随 stage 替换一起移除旧图标。源模型、材质、取景或图标规则变化时随整包重新生成。</li>
+<li>第一次为一个包制作图标时，先选几种差异明显的外形和颜色，在 <code>tools/work/&lt;包名&gt;/</code> 生成样例，确认取景和材质后再补全白名单。原始 1024 像素渲染和其它中间文件只放 <code>tools/work/</code>。</li>
+</ul>
+<h4>画面标准</h4>
+<ul>
+<li>最终文件为 512×512、RGBA、sRGB PNG，透明背景；正交三分之四视角，不带参考人物、地面和投影，保留规范化模型的材质与颜色。先渲染 1024×1024，再以预乘 Alpha 缩小到 512×512；缩小前可将饱和度提高约 10%、对比度提高约 5%，以保持小尺寸辨识度。</li>
+<li>主体最长边在描边前约 418 像素并居中。描边颜色 <code>#1A1A1A</code>；512 像素成品的描边宽度为 <code>clamp(round(主体投影短边 × 5%), 8, 20)</code>，所以细长物体比紧凑物体更细。</li>
+<li>描边由主体 Alpha 生成：Alpha 阈值 32，先用 3×3 椭圆核闭合细小缺口，再用椭圆核向外扩张，最后做约 0.65 像素的抗锯齿模糊。扩张前必须在四周补至少“描边宽度 + 2 像素”的透明边，不能让临时裁切画布截掉轮廓。</li>
+<li>验收时在深色和浅色底上都看一遍；主体、描边不得接触 512×512 画布边缘，四条外边的 Alpha 必须为 0。</li>
+</ul>
+<p>浏览页沿用模型卡片：主图仍是带参考人物的模型预览；catalog 有 <code>icon</code> 时，卡片会额外显示小图并出现“图标”下载链接，直接下载同名 PNG。无需为物品图标另建一条 icon 类型素材。</p>
+
+<h3 id="animation-rules">4.3 动画与手持物规范</h3>
+<p>适用于所有导入的 R15 动画，不论来源（KeyframeSequence 的 rbxm、FBX 动作经 Studio 动画导入转成的 KeyframeSequence、自己或群组发布过的动画取回的 KeyframeSequence；只有别人的动画 ID、取不到 KeyframeSequence 的不入库）。作者原来怎么命名都可以，<strong>由每个包的导出脚本在导入时改成规范的样子</strong>，所以库里任何一段动画都能直接用已经绑好的手持物。</p>
+<p>名称：手持物（拿在手里、跟着动画动的物件：杠铃、斧头、跳绳手柄等）英文统一叫 <strong>Held</strong>，不用 Prop（游戏工程里 Prop 是 Npc 和 Player 的基类）。</p>
+<p>依据：Roblox 播动画时按部件名对 Motor6D，不看 Motor6D 自己叫什么：姿势名对 <code>Part1</code> 的名字，上一级姿势名对 <code>Part0</code> 的名字。</p>
+<h4>动画</h4>
+<ul>
+<li><strong>名字</strong>：KeyframeSequence 的 <code>Name</code> 改成素材名（与文件名相同，小写英文加下划线）。成组的动作用统一后缀：<code>&lt;动作&gt;</code> 与 <code>&lt;动作&gt;_idle</code>（两次动作之间停住的姿势），需要分段的用 <code>_start</code> / <code>_loop</code> / <code>_end</code>。</li>
+<li><strong>属性</strong>：KeyframeSequence 和所有 Pose 上的属性全部去掉（作者的重定向、来源记录等）；包里的说明脚本、来源清单、挂接说明等非动画对象不导出。</li>
+<li><strong>身体关键帧不改</strong>：身体关节的姿势、时间、缓动和权重与源文件逐个相同，导出脚本写完后读回核对。动作作者留下的 <code>KeyframeMarker</code>（如 <code>RA_WATERMARK</code>）保留；自己加的事件标记用统一的名字：<code>Hit</code>、<code>Footstep</code>、<code>Release</code>，需要新的先在这里登记。</li>
+<li><strong>只允许两类关节</strong>：R15 身体关节，和下表的手持物挂点。出现别的关节导出脚本就停下报错，由人决定扩充挂点表还是另作处理。</li>
+</ul>
+<h4>手持物挂点</h4>
+<table><thead><tr><th>挂点</th><th>挂在</th><th>用途</th></tr></thead><tbody>
+<tr><td><code>RightHeld</code></td><td><code>RightHand</code></td><td>右手手持物；双手握的手持物（杠铃等）也挂在这里</td></tr>
+<tr><td><code>LeftHeld</code></td><td><code>LeftHand</code></td><td>左手手持物；两只手各拿一件时左手那件</td></tr>
+</tbody></table>
+<ul>
+<li><strong>改名</strong>：动画里驱动手持物的关节，导入时改成挂点名（如 <code>Cylinder</code> → <code>RightHeld</code>），原名记在 catalog 的 <code>held[].source_joint</code>。一段动画里一个挂点只能有一件手持物。</li>
+<li><strong>归零</strong>：手持物通道用它第一帧的偏移抵消（每一帧 <code>T' = T₀⁻¹ · T</code>），第一帧成为单位矩阵，之后的帧保留相对第一帧的运动。作者在手持物通道里留的任意偏移（每段动画都不同）因此去掉，握法只由手持物自己决定：同一件手持物在所有用这个挂点的动画里都握得一样。抵消掉的偏移记在 <code>held[].zeroed_offset</code>。</li>
+<li>暂未覆盖、遇到时扩充本表：挂在手以外的手持物（如 <code>BackHeld</code>）、同一只手同时两件（如 <code>RightHeld2</code>）。场景物件（卧推凳、单杠）不是关节，动画带不动，写在 catalog 的 <code>notes</code>。R6 动画另定一张挂点表（部件名不同，做法相同）。</li>
+</ul>
+<h4>手持物</h4>
+<ul>
+<li>手持物 Model 的 PrimaryPart 下放一个 <code>GripAttachment</code>（握点）：挂上后它对准手心；它的属性 <code>HeldSlot</code>（<code>"RightHeld"</code> / <code>"LeftHeld"</code>）记挂在哪个挂点。握点和挂点在同一个对象上，同类手持物复制这一个附着点就全部带过去；双手手持物再放 <code>LeftGripAttachment</code>，标出左手该握的位置，只用于检查左手是否握住，不参与挂接。</li>
+<li><strong>双手的两种情况</strong>：
+<ul>
+<li><strong>一件刚性手持物、两只手握</strong>（杠铃、双手剑、步枪）：只挂在主手的挂点上（通常 <code>RightHeld</code>），另一只手不连手持物，只按动画运动。手持物是刚性的，两只手的相对位置理应不变；动画里两手有漂移时，左手会沿手持物滑动或离开，这是动画的问题，用插件的双手检查量出最大偏差（超过 0.3 stud 标 FAR）。漂移明显时改动画，或在游戏运行时用 <code>IKControl</code> 把左手固定到手持物的 <code>LeftGripAttachment</code>（这时它在运行时也用到，不只用于检查）。</li>
+<li><strong>两只手各拿一件手持物</strong>（跳绳两个手柄、双持匕首、两只哑铃）：每件挂自己的挂点（<code>RightHeld</code> / <code>LeftHeld</code>），各自跟着各自的手，两手相对位置随意变，不做双手检查。手持物之间软的部分（跳绳的绳子）动画带不动，在游戏里用 Beam 或 RopeConstraint 连在两件手持物之间。</li>
+</ul></li>
+<li>握点用 Studio 插件 WeaponGripEditor（<code>D:\roblox_plugins\WeaponGripEditor</code>，用法见其中的 <code>README.html</code>）调：选挂点和手持物，再选一段或几段库里的动画，在第 0 帧把手持物握好，插件写入 <code>GripAttachment</code>（握点，连同它的属性 <code>HeldSlot</code>）；双手手持物（有 <code>LeftGripAttachment</code>）用 “Check Two-Hand Grip” 把选中的动画都播一遍，检查左手离 <code>LeftGripAttachment</code> 的偏差（超过 0.3 stud 标 FAR）。</li>
+<li>挂接只有一种做法（游戏工程里一个通用函数，示例见插件的 <code>Examples/AttachHeld.luau</code>）：挂点取 <code>GripAttachment</code> 的属性 <code>HeldSlot</code>，手持物根部件改名为挂点名，建一个 Motor6D，<code>Part0</code> = 挂点对应的手，<code>C0</code> = 单位矩阵，<code>Part1</code> = 根部件，<code>C1</code> = <code>GripAttachment.CFrame</code>。</li>
+</ul>
+<h4>catalog 字段</h4>
+<p><code>rig</code>、<code>length</code>、<code>keyframes</code>、<code>loop</code>、<code>priority</code>、<code>markers</code>；<code>held</code>：每件手持物一条 <code>{slot, limb, source_joint, item, animated, zeroed_offset}</code>（<code>animated</code>：手持物在动画里是否相对手运动）；<code>root_motion</code>：动作过程中 LowerTorso 相对根部的移动范围（<code>root_travel</code>）超过 1 stud（引体向上、跳绳等会整体起落；躺着、倒立这类保持不动的姿势不算）；<code>notes</code> 写单帧姿势、根部位移、需要的手持物和场景物件。</p>
+<p>能从 <code>source/</code> 在几秒内重新生成的逐件导出文件（如特效 rbxm）可以不落盘，由浏览页本地服务按需生成下载；解析器重建时仍要把它们全部生成一遍并核对，确保每件都能导出，核对完即丢弃。导出记录要保存构建时的源文件版本（<code>source_sha256</code>）；按需生成前先核对，源文件已经变了就拒绝并提示重新构建，保证下载的内容和页面上的预览是同一版本。</p>
+<div class="callout">资源库只负责整理和查找，不上传。上传和 ID 管理由游戏工程负责。游戏从资源库挑出要用的素材，复制到游戏工程的 <code>core/res/assets/</code>，用 Asphalt 上传，ID 记在游戏工程里（<code>asphalt.lock.toml</code>、<code>assets.luau</code>）。</div>
+</section>
+
+<section id="catalog"><h2>5. 导出记录 <code>catalog/&lt;包名&gt;.json</code></h2>
+<p>每个包一份，由解析器整包生成。至少包含：</p>
+<ul>
+<li>包信息：<code>pack</code>（包名）、<code>kind</code>（类型）、<code>title</code>、<code>source</code>（原始包路径）、<code>tool</code>（解析器或其说明的路径）、<code>usage</code>（使用方法）。</li>
+<li><code>assets</code>：每件素材一条，至少有 <code>asset_id</code>、<code>name</code>、<code>display_name</code>（中文名）、<code>keywords</code>（搜索关键词，见下）、<code>category</code>、<code>source</code>（在原始包中的路径或引用）、<code>preview</code>（<code>resource/</code> 中的预览）、<code>roblox/</code> 下的输出路径（如 <code>output</code>、<code>rbxm</code>），以及该类型的可搜索属性（尺寸、面数、组件等）。</li>
+</ul>
+<h3 id="keywords">关键词 <code>keywords</code></h3>
+<p><strong>导入时每件素材都必须有关键词</strong>，让同事用平常的说法就能搜到，而不必知道包名、编号或英文原名。</p>
+<ul>
+<li><strong>内容</strong>：中文为主，写这件素材“是什么、像什么”——物体或现象（树、帐篷、火焰、闪电、冲击波、光环）、元素与材质（火、冰、雷、毒、木、石）、颜色、形态与动态（环形、柱状、爆发、持续、上升），以及常见用途或场景（治疗、升级、受击、传送、营地）。同义词和常见叫法都写上（如“闪电、雷电、电”）。</li>
+<li><strong>不写</strong>：分类名、包名、编号这类浏览页已有的信息；“特效”“模型”“素材”等没有区分度的词。</li>
+<li><strong>来源</strong>：解析器先自动生成——把源文件里的名称、贴图名等英文词翻译成中文（如 <code>Flame</code> → 火焰，<code>Lightning</code> → 闪电），加上颜色等可测量的属性；自动结果不够的，由人按预览补充，写在 <code>tools/&lt;类型&gt;/packs/&lt;包名&gt;.json</code> 的 <code>keywords</code>（按源条目），解析器合并进导出记录，重新生成时保留。</li>
+<li><strong>检查</strong>：每件至少 3 个有区分度的关键词；导入后在浏览页用常见词（如“火焰”“治疗”“石头”）抽查能否搜到。</li>
+</ul>
+<p>浏览页的搜索会匹配中文名、关键词、素材名、分类、包名和源路径。</p>
+<p>人工内容只有：<code>tools/&lt;类型&gt;/packs/&lt;包名&gt;.json</code> 中的标记（排除、环境类、浅色背景等）和补充关键词，以及浏览页隐藏清单 <code>tools/browse_hidden.json</code>。导出记录本身不手改。</p>
+<p>素材的版本历史靠 git：要找回旧版本，查对应提交即可。</p>
+</section>
+
+<section id="git"><h2>6. Git</h2>
+<p>Git 暂存与提交由人手动执行，不属于资源整理或导出流程；助手和脚本不自动暂存、提交，也不将提交作为运行前提。</p>
+<ul>
+<li><code>source/</code> 下所有文件都走 Git LFS（<code>.gitattributes</code>：<code>source/**</code>）。<code>resource/</code> 中的 <code>.webp</code> 与非模型 <code>.blend</code>、<code>tools/model/reference.blend</code> 等也走 LFS。</li>
+<li><strong>重型可重建派生文件不提交</strong>（已在 <code>.gitignore</code> 中忽略，以控制 GitHub 免费配额和仓库体积）：<code>browse.html</code>（双击 <code>browse.bat</code> 或运行 <code>python tools/build_browse.py</code> 自动生成）、<code>resource/model/*/library.blend</code>、<code>roblox/model/**/*.fbx</code>。换机或需要时运行对应包的解析器即可从 <code>source/</code> 无损重建。</li>
+<li><code>roblox/audio</code> 是指向库外音频库（<code>D:\game_resource_sound</code>）的软链接，体积太大不入库，已在 <code>.gitignore</code> 中忽略；新电脑上需要自己建立这个链接。</li>
+<li>不提交：<code>tools/work/</code>（录制、测量等中间数据）、<code>tools/*.log</code>、<code>*.blend1</code>、未下载完的文件（<code>*.baiduyun.p.downloading</code>、<code>*.crdownload</code>、<code>*.part</code>）。</li>
+<li><code>catalog/</code>、预览图（<code>resource/**/previews/</code>）、物品图标（<code>*_icon.png</code>）、图标 PNG、共享贴图以及轻量的 <code>.rbxm</code>（Roblox 原生模型与动画）属于版本管理范围，拉取后即可直接浏览、检索和选材。</li>
+</ul>
+</section>
+
+<section id="browse"><h2>7. 浏览</h2>
+<ul>
+<li><code>browse.html</code> 由 <code>tools/build_browse.py</code> 从全部 <code>catalog/*.json</code> 生成，各解析器运行结束时自动重建。</li>
+<li>双击 <code>browse.bat</code> 打开完整版本（本地服务，见 <code>tools/serve_browse.py</code>）：可以删除（隐藏）素材、真正删除整个素材包，并下载按需生成的文件（如特效 rbxm）；直接打开 <code>browse.html</code> 为只读，没有这两项。</li>
+<li><strong>每种素材都能删除。</strong>浏览页上的“删除”只是隐藏：把素材 ID 记进 <code>tools/browse_hidden.json</code> 并重建 <code>browse.html</code>。中间文件、生产文件、导出记录和模型库都不动；因为素材 ID 永不改变，这份清单在任何重建之后都有效。恢复时从清单里去掉该 ID，运行 <code>python tools/build_browse.py</code>。</li>
+<li><strong>删除整包是真删除。</strong>在浏览页选中一个素材包后点“删除整包”：先列出这个包的全部文件（<code>source/</code> 里的原始包、<code>resource/</code> 和 <code>roblox/</code> 下的输出、导出记录、导出脚本和说明、<code>tools/work/</code> 临时目录），输入包名确认后移到 Windows 回收站，同时去掉 §3 解析器表里的那一行并重建浏览页；其他包不受影响（每个包的文件都在自己名下，若某个原始包被别的包共用则拒绝删除）。误删可以从回收站还原；删除后要提交。</li>
+</ul>
+</section>
+
+<section id="new"><h2>8. 新增一个素材包</h2>
+<p>拿到一个新包，按下面的顺序做。每一步做完再往下，有疑问先问，不要猜。</p>
+
+<h3>8.1 放进 source/</h3>
+<ol>
+<li>整包放进 <code>source/&lt;类型&gt;/</code>（类型：<code>model</code>、<code>vfx</code>、<code>icon</code>、<code>texture</code>、<code>audio</code>、<code>animation</code>），保持原名、不改内部文件。确认已下载完整（没有 <code>.baiduyun.p.downloading</code> 之类的残留），缺的贴图要找回来再开始。</li>
+<li>先看清包里有什么：格式、对象数量、贴图、单位和尺寸；Unity 包（<code>.unitypackage</code>）按里面的 <code>pathname</code> 列出全部文件；Roblox place（<code>.rbxl</code>）用 Lune 列出 Workspace 结构。看它是不是和库里已有的包重复（例如 Pandazole 和 C1832 是同一套模型，只留一个）。</li>
+<li>定包名：小写英文 <code>snake_case</code>，见 §2。</li>
+</ol>
+
+<h3>8.2 写这个包自己的导出脚本</h3>
+<p>每个包一个完整的脚本 <code>tools/&lt;类型&gt;/parsers/&lt;包名&gt;.py</code>，不写给所有包共用的导出库（特效例外，见 §3）。从最接近的现有脚本复制一份再改：</p>
+<table>
+<tr><th>原始包的样子</th><th>例子</th><th>照这个脚本改</th></tr>
+<tr><td>一个 glb/fbx 场景，每个对象一件</td><td>Fishing_Village_Pack、Medieval_Pack</td><td><code>model/parsers/fishing_village.py</code></td></tr>
+<tr><td>一个文件夹，每个 FBX 一件</td><td>LowPolyNaturePackLite</td><td><code>model/parsers/nature_lite.py</code></td></tr>
+<tr><td>.blend，每个对象一件</td><td>C1871、Low_Poly_Forest_Nature_Set（按集合分类）</td><td><code>model/parsers/lowpoly_trees.py</code>、<code>forest_nature.py</code></td></tr>
+<tr><td>.blend，每个对象一件，贴图是木纹等细节贴图</td><td>source/model/栅栏</td><td><code>model/parsers/wooden_fence.py</code>（顶点色按每面平均色；有试跑参数）</td></tr>
+<tr><td>.blend，零散对象要先分组（树干+树冠）</td><td>Natural_Plants（C1832）</td><td><code>model/parsers/natural_plants.py</code></td></tr>
+<tr><td>Unity 包，每个 FBX 一件</td><td>Vegetation 2、Platformer 3</td><td><code>model/parsers/vegetation_2.py</code>、<code>platformer_chocolate.py</code>（多材质）</td></tr>
+<tr><td>Unity 包，预制体把多个 FBX 摆成一件</td><td>Marketplace Cute Series</td><td><code>model/parsers/cute_marketplace.py</code></td></tr>
+<tr><td>Unity 包，同一造型多种颜色的预制体</td><td>Ultimate Crystal Pack</td><td><code>model/parsers/ultimate_crystal.py</code></td></tr>
+<tr><td>Roblox place，模型的网格在 Roblox 上</td><td>Axe Pack BBB、Pickaxe Pack BBB</td><td><code>model/parsers/axe_pack.py</code>（带物品图标）</td></tr>
+<tr><td>Roblox 特效 place</td><td>SoulShroud</td><td><code>tools/vfx/</code> 共用流程 + <code>vfx/parsers/soulshroud.lua</code></td></tr>
+<tr><td>图标图集</td><td>vector-icon-pack、GUI Bundle</td><td><code>icon/parsers/vector_icons.py</code>、<code>gui_bundle.py</code></td></tr>
+</table>
+<p>D:\blender_models\tools 下有这些包当初导入 <code>studs.blend</code> 的脚本，<code>studs_spec.md</code> 记了每个包的比例和特殊处理；新包和它们相关时先看一遍，照它的规则做，有不同要说明原因。</p>
+
+<h3>8.3 处理规则（模型）</h3>
+<ul>
+<li><strong>缩放</strong>：整包一个缩放系数，不给单件单独缩放。按米制作的包先按 1.8 米 = 5.719 stud（约 3.2 stud/米）试；有门、摊位、可进入建筑的，以门比参考人物略高为准；只有植物、石头、道具的，按常见物体和人物的相对大小定。系数和理由写在脚本的 <code>SCALE</code> 注释里。</li>
+<li><strong>一件是什么</strong>：源文件里明确的一个对象、一个 FBX 或一个预制体就是一件。零散对象只在能确定属于同一件时合并（如树干和树冠），不能只凭包围盒相碰就合并；拿不准的单独成件。只是零件、本身不完整的（组合用的空篮子、单个水果之类）按需要排除，排除要写进脚本说明。</li>
+<li><strong>朝向</strong>：一个包里同类素材朝向一致；个别反了的在脚本里列出来统一转正（如 <code>axe_pack.py</code> 的 <code>FLIP</code>），不在 Roblox 里手动转。</li>
+<li><strong>原点</strong>：底部支撑带中心，落在地面。</li>
+<li><strong>颜色</strong>：保留源 UV 和调色板贴图，采样 Closest；合并多个网格前把颜色 UV 统一命名（否则缺的 UV 会补成 (0,0)，显示成白色）。每件导出两个 FBX：贴图版 <code>&lt;名字&gt;.fbx</code> 和顶点色版 <code>&lt;名字&gt;_vc.fbx</code>（见 §4.2）；顶点色版按贴图种类取色——调色板按面角取色，木纹这类细节贴图按每面平均色，见 §4.2。</li>
+<li><strong>Roblox 原生模型</strong>（网格在 Roblox 上）：不转 FBX，每件一个 <code>.rbxm</code>，预览在 Studio 里拍；有物品图标的一起下载成 <code>&lt;名字&gt;_icon.png</code>，按名字和模型配对。</li>
+</ul>
+<p>动画包按 §4.3 处理（改名、去属性、手持物挂点改名与归零、核对身体关键帧不变），从 <code>tools/animation/parsers/training_anims.py</code> 复制再改：要改的主要是映射表 <code>names</code> 和手持物表 <code>HELD</code>（源关节 → 挂点、手、手持物中文名）。</p>
+
+<h3>8.4 名字、中文名、分类、关键词</h3>
+<ul>
+<li>写在脚本的映射表里：源条目 → (英文名, 中文名, 分类, 关键词)。英文名小写 <code>snake_case</code>，一经发布不再改。中文名要能看出是什么（“红色大蘑菇”“集市摊位 米红条纹 陈列 04”），同类多件加编号。</li>
+<li>名字以预览为准：先导出一遍看预览再定名，不凭文件名猜（例如 “tent” 实际是集市摊位）。</li>
+<li>分类用 <code>大类/小类</code> 英文，尽量用已有的：<code>Nature/</code>（Tree、Bush、Flower、Grass、Mushroom、Plant、Rock、Crystal、Wood、Terrain、Sea、Bone）、<code>Prop/</code>（Tool、Weapon、Food、Container、Crate、Market、Furniture、Cart、Farm、Mine、Fence…）、<code>Building/</code>（House、Shop、Tower…）、<code>Platformer/</code>。新词要在 <code>tools/build_browse.py</code> 的 <code>CATEGORY_ZH</code> 里补中文，否则浏览页显示英文。</li>
+<li>关键词按 §5：每件至少 3 个有区分度的中文词。</li>
+</ul>
+
+<h3>8.5 先试几件，再全部导出</h3>
+<ol>
+<li>新写的脚本要能只导出一部分（如 <code>--sample 8</code> 均匀抽 8 件、<code>--pick 名字,名字</code>），并支持 <code>--stage-only</code>（只生成到 <code>tools/work/&lt;包名&gt;/stage/</code>，不发布）。现有脚本中 <code>axe_pack</code>、<code>pickaxe_pack</code> 三项都有，<code>cute_marketplace</code> 和三个 Unity 包脚本有 <code>--stage-only</code>，较早的几个只能整包跑，修改它们时补上。<strong>每个包先试几件</strong>，看预览：大小和参考人物对比是否合理、颜色和贴图对不对、是否完整（不缺零件）、朝向是否一致、名字对不对。</li>
+<li>没问题再全部导出。脚本先把结果建在 stage 里检查，最后一次性替换已发布的内容（<code>tools/publish.py</code>），并重建浏览页。</li>
+<li>只改了导出格式、模型没变时用 <code>--reuse-previews</code>，沿用已发布的预览，不用重新渲染。</li>
+<li>需要 Studio 的步骤（Roblox 原生模型的预览）：另开一个 Studio 窗口，打开脚本复制到 <code>tools/work/&lt;包名&gt;/</code> 的副本，不在打开游戏的窗口里操作，也不保存源文件；拍预览时 Studio 视口要露在屏幕最前面。</li>
+</ol>
+
+<h3 id="add-model-icons">8.6 给模型包增加物品图标</h3>
+<p>适用于模型已经入库、后来决定为背包或商店等界面补图标的情况。画面参数见 §4.2.1；完整参考实现是 <code>tools/model/parsers/barbells.py</code> 和 <code>tools/model/packs/barbells.json</code>。每个包仍在自己的解析器里实现，不把渲染或后处理抽成所有包共用的导出库。</p>
+<ol>
+<li><strong>先决定哪些模型需要图标。</strong>按游戏用途人工选择，在 <code>tools/model/packs/&lt;包名&gt;.json</code> 写 <code>generated_icons</code> 白名单；使用 catalog 中稳定的 <code>name</code>，不写中文名、源对象名或 Roblox ID。第一次先列几件外形、颜色和长宽比例不同的代表资产。</li>
+<li><strong>解析器读取并严格检查配置。</strong>读完“源条目 → 稳定名字”的映射后再检查白名单：必须是字符串数组、不得重复、每个名字都必须属于该包。试跑只生成“本次选中的资产 ∩ 白名单”，但白名单本身始终对整包名字检查，防止拼错后被静默忽略。</li>
+<li><strong>从规范化后的模型渲染。</strong>模型完成统一缩放、朝向、原点、材质处理后再拍图，确保 Icon 对应实际发布的资产；不要另改 <code>source/</code>，也不要从旧预览截图抠图。保存 <code>library.blend</code> 后再临时创建 Icon 相机和灯光，或在保存前删除它们，不能把 Icon 专用相机、灯光写进模型库。</li>
+<li><strong>原始渲染只进 stage。</strong>把 1024×1024 透明 PNG 写到 <code>tools/work/&lt;包名&gt;/stage/_icon_raw/</code>，最终 512×512 PNG 写到 <code>stage/roblox/</code>。渲染和描边参数严格按 §4.2.1；成功后解析器删除 <code>_icon_raw/</code>，失败则保留现场并以非零状态退出。</li>
+<li><strong>后处理仍属于这个包的解析器。</strong>Blender 自带的 Python 通常没有 Pillow、NumPy 和 OpenCV；可像 <code>barbells.py</code> 一样，在同一个解析器里提供 <code>--icon-postprocess &lt;原图目录&gt; &lt;输出目录&gt;</code> 分支，由解析器调用 PATH 中的系统 Python。这个分支必须在 <code>import bpy</code> 之前退出。缺 Python 或依赖时直接失败，不换成另一种未经确认的描边算法。</li>
+<li><strong>把产物接入 catalog 和页面。</strong>每个成功生成的资产写 <code>icon: "roblox/model/&lt;包名&gt;/&lt;名字&gt;_icon.png"</code>；包自己的 <code>index.html</code> 可以显示小图并提供下载。根浏览页已经识别模型的 <code>icon</code> 字段，不需要再改 <code>tools/build_browse.py</code>，也不为同一张图另建 icon 类型的 catalog 条目。</li>
+<li><strong>先试样，再跑完整 stage。</strong>先用 <code>--pick</code> 或 <code>--sample</code> 看代表资产的深、浅底对比；确认后运行 <code>--stage-only --reuse-previews</code>。完整检查：白名单数量 = <code>*_icon.png</code> 数量 = 带 <code>icon</code> 的 catalog 条目数；每张都是 512×512 RGBA；四条画布外边 Alpha 全为 0；没有轮廓裁切、材质缺失、相机方向错误或主体过小。</li>
+<li><strong>检查通过才发布。</strong>由解析器调用 <code>tools/publish.py</code> 一次替换该包的正式目录和 catalog，然后运行 <code>tools/build_browse.py</code>。不要从 stage 手工挑图复制，避免正式文件、catalog 和浏览页不一致。</li>
+<li><strong>核对模型未被意外改动。</strong>给现有包补 Icon 时，若源模型与模型处理规则未变，需核对 <code>catalog/&lt;包名&gt;.json</code> 中尺寸、面数和材质未发生意外变化；<code>.fbx</code> 与 <code>library.blend</code> 已不纳入 Git 版本管理，<code>git diff</code> 中应只出现预期的配置、解析器、<code>*_icon.png</code> 和 catalog 变更。最后用 <code>git status</code>、<code>git diff --check</code> 和 <code>python tools/check_repo.py</code> 检查。</li>
+<li><strong>清理中间文件。</strong>正式输出、catalog 和浏览页验证完成后，删除该包在 <code>tools/work/</code> 下的原始渲染、对比图、联系表和测试输出；不删除解析器、包配置或正式 <code>_icon.png</code>。暂存与提交仍由人执行。</li>
+</ol>
+
+<h3>8.7 收尾</h3>
+<ol>
+<li>写脚本说明 <code>tools/&lt;类型&gt;/parsers/&lt;包名&gt;.html</code>：源、运行方法、输出、处理规则（缩放、排除了什么、特殊处理）。</li>
+<li>在本页 §3 的解析器表里登记。</li>
+<li>在浏览页用常见词抽查能否搜到，抽几件导入 Roblox 看效果。</li>
+<li>提交：源文件走 Git LFS（见 §6）。</li>
+</ol>
+</section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,2618 @@
+{
+  "pack": "pickaxe_pack",
+  "kind": "model",
+  "title": "Pickaxe Pack BBB",
+  "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl",
+  "tool": "tools/model/parsers/pickaxe_pack.py",
+  "source_sha256": "b3a45478d59621cfd3adf05a092e324d84ced0e0ea542d080bec1622463e3a0b",
+  "usage": "把 roblox/model/pickaxe_pack/ 中的 .rbxm 拖进 Studio（或 插入 → 从文件插入），得到原样的 Model；网格和颜色已在 Roblox 上。",
+  "reference": "block figure of the 5.719-stud reference player, in the Studio previews",
+  "processing": {
+    "scale": 1.0,
+    "units": "Roblox studs, as in the source place",
+    "format": "one .rbxm per model, written from the place file by Lune; models unchanged",
+    "left_out": "IconDisplay in each model (2D icon board)"
+  },
+  "assets": [
+    {
+      "asset_id": "pickaxe_pack/common_bronze_ridge_pick",
+      "name": "common_bronze_ridge_pick",
+      "display_name": "青铜岭镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Bronze Ridge Pick Pickaxe",
+      "dimensions": [
+        4.084,
+        0.741,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_bronze_ridge_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_bronze_ridge_pick.png",
+      "icon": "roblox/model/pickaxe_pack/common_bronze_ridge_pick_icon.png",
+      "icon_source": "rbxassetid://132796684788291"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_claybank_stonepick",
+      "name": "common_claybank_stonepick",
+      "display_name": "黏土岸石镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Claybank Stonepick Pickaxe",
+      "dimensions": [
+        4.363,
+        0.811,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_claybank_stonepick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_claybank_stonepick.png",
+      "icon": "roblox/model/pickaxe_pack/common_claybank_stonepick_icon.png",
+      "icon_source": "rbxassetid://81306937436092"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_coalfield_breaker",
+      "name": "common_coalfield_breaker",
+      "display_name": "煤田破碎镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Coalfield Breaker Pickaxe",
+      "dimensions": [
+        4.831,
+        0.793,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_coalfield_breaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_coalfield_breaker.png",
+      "icon": "roblox/model/pickaxe_pack/common_coalfield_breaker_icon.png",
+      "icon_source": "rbxassetid://74684330892459"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_coppervein_prospector",
+      "name": "common_coppervein_prospector",
+      "display_name": "铜脉勘探镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Coppervein Prospector Pickaxe",
+      "dimensions": [
+        4.38,
+        1.239,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_coppervein_prospector.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_coppervein_prospector.png",
+      "icon": "roblox/model/pickaxe_pack/common_coppervein_prospector_icon.png",
+      "icon_source": "rbxassetid://95465744342503"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_deepmine_crosspick",
+      "name": "common_deepmine_crosspick",
+      "display_name": "深矿十字镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Deepmine Crosspick Pickaxe",
+      "dimensions": [
+        4.433,
+        0.814,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_deepmine_crosspick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_deepmine_crosspick.png",
+      "icon": "roblox/model/pickaxe_pack/common_deepmine_crosspick_icon.png",
+      "icon_source": "rbxassetid://114285663337794"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_flint_tooth_pick",
+      "name": "common_flint_tooth_pick",
+      "display_name": "燧齿镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Flint Tooth Pick Pickaxe",
+      "dimensions": [
+        3.723,
+        0.707,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_flint_tooth_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_flint_tooth_pick.png",
+      "icon": "roblox/model/pickaxe_pack/common_flint_tooth_pick_icon.png",
+      "icon_source": "rbxassetid://108806362793093"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_frontier_hookpick",
+      "name": "common_frontier_hookpick",
+      "display_name": "边境钩镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Frontier Hookpick Pickaxe",
+      "dimensions": [
+        4.569,
+        0.798,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_frontier_hookpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_frontier_hookpick.png",
+      "icon": "roblox/model/pickaxe_pack/common_frontier_hookpick_icon.png",
+      "icon_source": "rbxassetid://76301414291796"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_iron_truss_pick",
+      "name": "common_iron_truss_pick",
+      "display_name": "铁桁镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Iron Truss Pick Pickaxe",
+      "dimensions": [
+        4.368,
+        0.711,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_iron_truss_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_iron_truss_pick.png",
+      "icon": "roblox/model/pickaxe_pack/common_iron_truss_pick_icon.png",
+      "icon_source": "rbxassetid://74525690424279"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_narrowshaft_delver",
+      "name": "common_narrowshaft_delver",
+      "display_name": "窄井探掘镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Narrowshaft Delver Pickaxe",
+      "dimensions": [
+        4.396,
+        0.817,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_narrowshaft_delver.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_narrowshaft_delver.png",
+      "icon": "roblox/model/pickaxe_pack/common_narrowshaft_delver_icon.png",
+      "icon_source": "rbxassetid://83196061121412"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_old_oak_tunnelpick",
+      "name": "common_old_oak_tunnelpick",
+      "display_name": "老橡木隧道镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Old Oak Tunnelpick Pickaxe",
+      "dimensions": [
+        4.542,
+        0.83,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_old_oak_tunnelpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_old_oak_tunnelpick.png",
+      "icon": "roblox/model/pickaxe_pack/common_old_oak_tunnelpick_icon.png",
+      "icon_source": "rbxassetid://75565766190013"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_orehand_stubpick",
+      "name": "common_orehand_stubpick",
+      "display_name": "矿手短镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Orehand Stubpick Pickaxe",
+      "dimensions": [
+        3.799,
+        0.781,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_orehand_stubpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_orehand_stubpick.png",
+      "icon": "roblox/model/pickaxe_pack/common_orehand_stubpick_icon.png",
+      "icon_source": "rbxassetid://139140220722695"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_quarry_steel_wedge",
+      "name": "common_quarry_steel_wedge",
+      "display_name": "采石钢楔镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Quarry Steel Wedge Pickaxe",
+      "dimensions": [
+        4.542,
+        0.808,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_quarry_steel_wedge.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_quarry_steel_wedge.png",
+      "icon": "roblox/model/pickaxe_pack/common_quarry_steel_wedge_icon.png",
+      "icon_source": "rbxassetid://98929735439485"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_ridgewalker_steel_pick",
+      "name": "common_ridgewalker_steel_pick",
+      "display_name": "行岭钢镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Ridgewalker Steel Pick Pickaxe",
+      "dimensions": [
+        4.944,
+        0.794,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_ridgewalker_steel_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_ridgewalker_steel_pick.png",
+      "icon": "roblox/model/pickaxe_pack/common_ridgewalker_steel_pick_icon.png",
+      "icon_source": "rbxassetid://103101279217243"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_riveted_iron_delver",
+      "name": "common_riveted_iron_delver",
+      "display_name": "铆铁探掘镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Riveted Iron Delver Pickaxe",
+      "dimensions": [
+        4.847,
+        0.801,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_riveted_iron_delver.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_riveted_iron_delver.png",
+      "icon": "roblox/model/pickaxe_pack/common_riveted_iron_delver_icon.png",
+      "icon_source": "rbxassetid://109517058663059"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_roughhewn_granite_pick",
+      "name": "common_roughhewn_granite_pick",
+      "display_name": "粗凿花岗镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Roughhewn Granite Pick Pickaxe",
+      "dimensions": [
+        4.329,
+        0.767,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_roughhewn_granite_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_roughhewn_granite_pick.png",
+      "icon": "roblox/model/pickaxe_pack/common_roughhewn_granite_pick_icon.png",
+      "icon_source": "rbxassetid://134233289955898"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_saltpan_longpick",
+      "name": "common_saltpan_longpick",
+      "display_name": "盐田长镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Saltpan Longpick Pickaxe",
+      "dimensions": [
+        5.205,
+        0.788,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_saltpan_longpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_saltpan_longpick.png",
+      "icon": "roblox/model/pickaxe_pack/common_saltpan_longpick_icon.png",
+      "icon_source": "rbxassetid://75837931676067"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_slate_seam_pick",
+      "name": "common_slate_seam_pick",
+      "display_name": "板岩缝镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Slate Seam Pick Pickaxe",
+      "dimensions": [
+        4.603,
+        0.851,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_slate_seam_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_slate_seam_pick.png",
+      "icon": "roblox/model/pickaxe_pack/common_slate_seam_pick_icon.png",
+      "icon_source": "rbxassetid://139740476904578"
+    },
+    {
+      "asset_id": "pickaxe_pack/common_splitstone_handpick",
+      "name": "common_splitstone_handpick",
+      "display_name": "裂石手镐（普通）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "普通",
+        "普通工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Common Splitstone Handpick Pickaxe",
+      "dimensions": [
+        3.714,
+        0.733,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/common_splitstone_handpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/common_splitstone_handpick.png",
+      "icon": "roblox/model/pickaxe_pack/common_splitstone_handpick_icon.png",
+      "icon_source": "rbxassetid://82048205248816"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_astral_wingspire",
+      "name": "epic_astral_wingspire",
+      "display_name": "星界翼尖镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Astral Wingspire Pickaxe",
+      "dimensions": [
+        4.879,
+        1.197,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_astral_wingspire.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_astral_wingspire.png",
+      "icon": "roblox/model/pickaxe_pack/epic_astral_wingspire_icon.png",
+      "icon_source": "rbxassetid://127030207309884"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_aurora_crystal_crown",
+      "name": "epic_aurora_crystal_crown",
+      "display_name": "极光水晶冠镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Aurora Crystal Crown Pickaxe",
+      "dimensions": [
+        4.171,
+        0.741,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_aurora_crystal_crown.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_aurora_crystal_crown.png",
+      "icon": "roblox/model/pickaxe_pack/epic_aurora_crystal_crown_icon.png",
+      "icon_source": "rbxassetid://73632926609227"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_dreadwyrm_jawbreaker",
+      "name": "epic_dreadwyrm_jawbreaker",
+      "display_name": "恐龙碎颚镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Dreadwyrm Jawbreaker Pickaxe",
+      "dimensions": [
+        4.283,
+        0.73,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_dreadwyrm_jawbreaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_dreadwyrm_jawbreaker.png",
+      "icon": "roblox/model/pickaxe_pack/epic_dreadwyrm_jawbreaker_icon.png",
+      "icon_source": "rbxassetid://97123750735940"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_eclipse_orbitbreaker",
+      "name": "epic_eclipse_orbitbreaker",
+      "display_name": "日蚀破轨镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Eclipse Orbitbreaker Pickaxe",
+      "dimensions": [
+        4.682,
+        1.083,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_eclipse_orbitbreaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_eclipse_orbitbreaker.png",
+      "icon": "roblox/model/pickaxe_pack/epic_eclipse_orbitbreaker_icon.png",
+      "icon_source": "rbxassetid://108526605984752"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_gravekeeper_bonepick",
+      "name": "epic_gravekeeper_bonepick",
+      "display_name": "守墓人骨镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Gravekeeper Bonepick Pickaxe",
+      "dimensions": [
+        4.485,
+        0.767,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_gravekeeper_bonepick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_gravekeeper_bonepick.png",
+      "icon": "roblox/model/pickaxe_pack/epic_gravekeeper_bonepick_icon.png",
+      "icon_source": "rbxassetid://87948687039897"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_hydra_venomfang",
+      "name": "epic_hydra_venomfang",
+      "display_name": "九头蛇毒牙镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Hydra Venomfang Pickaxe",
+      "dimensions": [
+        4.312,
+        0.673,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_hydra_venomfang.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_hydra_venomfang.png",
+      "icon": "roblox/model/pickaxe_pack/epic_hydra_venomfang_icon.png",
+      "icon_source": "rbxassetid://103719053609168"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_infernal_triplefang",
+      "name": "epic_infernal_triplefang",
+      "display_name": "炼狱三牙镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Infernal Triplefang Pickaxe",
+      "dimensions": [
+        4.372,
+        1.044,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_infernal_triplefang.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_infernal_triplefang.png",
+      "icon": "roblox/model/pickaxe_pack/epic_infernal_triplefang_icon.png",
+      "icon_source": "rbxassetid://107014493068139"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_kraken_shellreaver",
+      "name": "epic_kraken_shellreaver",
+      "display_name": "海妖碎壳镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Kraken Shellreaver Pickaxe",
+      "dimensions": [
+        4.523,
+        0.959,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_kraken_shellreaver.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_kraken_shellreaver.png",
+      "icon": "roblox/model/pickaxe_pack/epic_kraken_shellreaver_icon.png",
+      "icon_source": "rbxassetid://120171277867755"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_magma_breaker",
+      "name": "epic_magma_breaker",
+      "display_name": "熔岩破碎镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Magma Breaker Pickaxe",
+      "dimensions": [
+        5.009,
+        1.147,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_magma_breaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_magma_breaker.png",
+      "icon": "roblox/model/pickaxe_pack/epic_magma_breaker_icon.png",
+      "icon_source": "rbxassetid://121259859314159"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_nightshade_crescent",
+      "name": "epic_nightshade_crescent",
+      "display_name": "夜影月牙镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Nightshade Crescent Pickaxe",
+      "dimensions": [
+        4.304,
+        0.719,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_nightshade_crescent.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_nightshade_crescent.png",
+      "icon": "roblox/model/pickaxe_pack/epic_nightshade_crescent_icon.png",
+      "icon_source": "rbxassetid://124252984755208"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_phoenix_emberwing",
+      "name": "epic_phoenix_emberwing",
+      "display_name": "凤凰烬翼镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Phoenix Emberwing Pickaxe",
+      "dimensions": [
+        4.463,
+        0.678,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_phoenix_emberwing.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_phoenix_emberwing.png",
+      "icon": "roblox/model/pickaxe_pack/epic_phoenix_emberwing_icon.png",
+      "icon_source": "rbxassetid://100595065753429"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_prismatic_hexweaver",
+      "name": "epic_prismatic_hexweaver",
+      "display_name": "棱彩咒织镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Prismatic Hexweaver Pickaxe",
+      "dimensions": [
+        4.568,
+        1.176,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_prismatic_hexweaver.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_prismatic_hexweaver.png",
+      "icon": "roblox/model/pickaxe_pack/epic_prismatic_hexweaver_icon.png",
+      "icon_source": "rbxassetid://76848077741861"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_royal_diamond_talon",
+      "name": "epic_royal_diamond_talon",
+      "display_name": "皇家钻石爪镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Royal Diamond Talon Pickaxe",
+      "dimensions": [
+        4.708,
+        1.1,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_royal_diamond_talon.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_royal_diamond_talon.png",
+      "icon": "roblox/model/pickaxe_pack/epic_royal_diamond_talon_icon.png",
+      "icon_source": "rbxassetid://89103932789545"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_sanguine_cathedral_pick",
+      "name": "epic_sanguine_cathedral_pick",
+      "display_name": "血色圣堂镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Sanguine Cathedral Pick Pickaxe",
+      "dimensions": [
+        4.396,
+        1.074,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_sanguine_cathedral_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_sanguine_cathedral_pick.png",
+      "icon": "roblox/model/pickaxe_pack/epic_sanguine_cathedral_pick_icon.png",
+      "icon_source": "rbxassetid://95379047231922"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_sunken_relic_pick",
+      "name": "epic_sunken_relic_pick",
+      "display_name": "沉没遗物镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Sunken Relic Pick Pickaxe",
+      "dimensions": [
+        5.25,
+        1.181,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_sunken_relic_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_sunken_relic_pick.png",
+      "icon": "roblox/model/pickaxe_pack/epic_sunken_relic_pick_icon.png",
+      "icon_source": "rbxassetid://132706644997474"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_thunderbird_excavator",
+      "name": "epic_thunderbird_excavator",
+      "display_name": "雷鸟挖掘镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Thunderbird Excavator Pickaxe",
+      "dimensions": [
+        4.695,
+        1.148,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_thunderbird_excavator.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_thunderbird_excavator.png",
+      "icon": "roblox/model/pickaxe_pack/epic_thunderbird_excavator_icon.png",
+      "icon_source": "rbxassetid://124504449019198"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_volcanic_riftbreaker",
+      "name": "epic_volcanic_riftbreaker",
+      "display_name": "火山裂隙镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Volcanic Riftbreaker Pickaxe",
+      "dimensions": [
+        4.856,
+        0.775,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_volcanic_riftbreaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_volcanic_riftbreaker.png",
+      "icon": "roblox/model/pickaxe_pack/epic_volcanic_riftbreaker_icon.png",
+      "icon_source": "rbxassetid://130317832205867"
+    },
+    {
+      "asset_id": "pickaxe_pack/epic_worldroot_crystal_pick",
+      "name": "epic_worldroot_crystal_pick",
+      "display_name": "世界根水晶镐（史诗）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "史诗",
+        "史诗工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Epic Worldroot Crystal Pick Pickaxe",
+      "dimensions": [
+        4.589,
+        0.728,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/epic_worldroot_crystal_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/epic_worldroot_crystal_pick.png",
+      "icon": "roblox/model/pickaxe_pack/epic_worldroot_crystal_pick_icon.png",
+      "icon_source": "rbxassetid://124719094273693"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_amethyst_archon_lattice",
+      "name": "legendary_amethyst_archon_lattice",
+      "display_name": "紫晶执政晶格镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Amethyst Archon Lattice Pickaxe",
+      "dimensions": [
+        4.656,
+        0.701,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_amethyst_archon_lattice.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_amethyst_archon_lattice.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_amethyst_archon_lattice_icon.png",
+      "icon_source": "rbxassetid://116785885168614"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_ancient_titan_excavator",
+      "name": "legendary_ancient_titan_excavator",
+      "display_name": "远古泰坦挖掘镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Ancient Titan Excavator Pickaxe",
+      "dimensions": [
+        5.5,
+        1.147,
+        5.424
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_ancient_titan_excavator.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_ancient_titan_excavator.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_ancient_titan_excavator_icon.png",
+      "icon_source": "rbxassetid://78452874272794"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_arcane_grand_orrery",
+      "name": "legendary_arcane_grand_orrery",
+      "display_name": "奥术天体仪镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Arcane Grand Orrery Pickaxe",
+      "dimensions": [
+        4.906,
+        1.114,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_arcane_grand_orrery.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_arcane_grand_orrery.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_arcane_grand_orrery_icon.png",
+      "icon_source": "rbxassetid://86128578011654"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_celestial_starforge",
+      "name": "legendary_celestial_starforge",
+      "display_name": "天界星铸镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Celestial Starforge Pickaxe",
+      "dimensions": [
+        4.229,
+        0.974,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_celestial_starforge.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_celestial_starforge.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_celestial_starforge_icon.png",
+      "icon_source": "rbxassetid://100736624206291"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_crimson_bloodmoon_pick",
+      "name": "legendary_crimson_bloodmoon_pick",
+      "display_name": "赤红血月镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Crimson Bloodmoon Pick Pickaxe",
+      "dimensions": [
+        4.688,
+        0.723,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_crimson_bloodmoon_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_crimson_bloodmoon_pick.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_crimson_bloodmoon_pick_icon.png",
+      "icon_source": "rbxassetid://113410373000318"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_diamond_regent_talon",
+      "name": "legendary_diamond_regent_talon",
+      "display_name": "钻石摄政爪镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Diamond Regent Talon Pickaxe",
+      "dimensions": [
+        5.067,
+        1.074,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_diamond_regent_talon.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_diamond_regent_talon.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_diamond_regent_talon_icon.png",
+      "icon_source": "rbxassetid://106905368943892"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_dragon_emperor_worldpick",
+      "name": "legendary_dragon_emperor_worldpick",
+      "display_name": "龙帝世界镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Drag...mperor Worldpick Pickaxe",
+      "dimensions": [
+        4.448,
+        0.695,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_dragon_emperor_worldpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_dragon_emperor_worldpick.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_dragon_emperor_worldpick_icon.png",
+      "icon_source": "rbxassetid://99944240539489"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_frost_sovereign_crown",
+      "name": "legendary_frost_sovereign_crown",
+      "display_name": "冰霜君主冠镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Frost Sovereign Crown Pickaxe",
+      "dimensions": [
+        4.624,
+        0.689,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_frost_sovereign_crown.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_frost_sovereign_crown.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_frost_sovereign_crown_icon.png",
+      "icon_source": "rbxassetid://130897132374515"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_leviathan_trenchbreaker",
+      "name": "legendary_leviathan_trenchbreaker",
+      "display_name": "利维坦破渊镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Leviathan Trenchbreaker Pickaxe",
+      "dimensions": [
+        5.024,
+        0.994,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_leviathan_trenchbreaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_leviathan_trenchbreaker.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_leviathan_trenchbreaker_icon.png",
+      "icon_source": "rbxassetid://73922535712020"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_necromancer_spinepick",
+      "name": "legendary_necromancer_spinepick",
+      "display_name": "死灵法师脊骨镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Necromancer Spinepick Pickaxe",
+      "dimensions": [
+        4.708,
+        0.715,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_necromancer_spinepick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_necromancer_spinepick.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_necromancer_spinepick_icon.png",
+      "icon_source": "rbxassetid://83723473983220"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_obsidian_sun_crucible",
+      "name": "legendary_obsidian_sun_crucible",
+      "display_name": "黑曜太阳熔炉镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Obsidian Sun Crucible Pickaxe",
+      "dimensions": [
+        4.875,
+        0.931,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_obsidian_sun_crucible.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_obsidian_sun_crucible.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_obsidian_sun_crucible_icon.png",
+      "icon_source": "rbxassetid://105251503685129"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_pharaohs_gilded_scarab",
+      "name": "legendary_pharaohs_gilded_scarab",
+      "display_name": "法老鎏金圣甲虫镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Pharaohs Gilded Scarab Pickaxe",
+      "dimensions": [
+        4.753,
+        1.079,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_pharaohs_gilded_scarab.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_pharaohs_gilded_scarab.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_pharaohs_gilded_scarab_icon.png",
+      "icon_source": "rbxassetid://87935197670831"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_sacred_worldtree_pick",
+      "name": "legendary_sacred_worldtree_pick",
+      "display_name": "神圣世界树镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Sacred Worldtree Pick Pickaxe",
+      "dimensions": [
+        4.665,
+        1.034,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_sacred_worldtree_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_sacred_worldtree_pick.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_sacred_worldtree_pick_icon.png",
+      "icon_source": "rbxassetid://81510883230690"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_solstice_seraph_pick",
+      "name": "legendary_solstice_seraph_pick",
+      "display_name": "至日炽天使镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Solstice Seraph Pick Pickaxe",
+      "dimensions": [
+        4.847,
+        1.105,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_solstice_seraph_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_solstice_seraph_pick.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_solstice_seraph_pick_icon.png",
+      "icon_source": "rbxassetid://75564331174731"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_tempest_god_forkpick",
+      "name": "legendary_tempest_god_forkpick",
+      "display_name": "风暴之神叉镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Tempest God Forkpick Pickaxe",
+      "dimensions": [
+        4.576,
+        1.059,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_tempest_god_forkpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_tempest_god_forkpick.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_tempest_god_forkpick_icon.png",
+      "icon_source": "rbxassetid://81918469012811"
+    },
+    {
+      "asset_id": "pickaxe_pack/legendary_void_kings_fracture",
+      "name": "legendary_void_kings_fracture",
+      "display_name": "虚空之王裂隙镐（传说）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "传说",
+        "传说工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Legendary Void Kings Fracture Pickaxe",
+      "dimensions": [
+        5.025,
+        0.737,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/legendary_void_kings_fracture.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/legendary_void_kings_fracture.png",
+      "icon": "roblox/model/pickaxe_pack/legendary_void_kings_fracture_icon.png",
+      "icon_source": "rbxassetid://124699106173848"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_amethyst_prismhook",
+      "name": "rare_amethyst_prismhook",
+      "display_name": "紫晶棱钩镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Amethyst Prismhook Pickaxe",
+      "dimensions": [
+        4.266,
+        0.783,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_amethyst_prismhook.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_amethyst_prismhook.png",
+      "icon": "roblox/model/pickaxe_pack/rare_amethyst_prismhook_icon.png",
+      "icon_source": "rbxassetid://104390004189911"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_ancient_jade_mechanism",
+      "name": "rare_ancient_jade_mechanism",
+      "display_name": "远古翡翠机关镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Ancient Jade Mechanism Pickaxe",
+      "dimensions": [
+        4.539,
+        1.092,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_ancient_jade_mechanism.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_ancient_jade_mechanism.png",
+      "icon": "roblox/model/pickaxe_pack/rare_ancient_jade_mechanism_icon.png",
+      "icon_source": "rbxassetid://134963618420188"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_bloodstone_quarrylord",
+      "name": "rare_bloodstone_quarrylord",
+      "display_name": "血石采石王镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Bloodstone Quarrylord Pickaxe",
+      "dimensions": [
+        4.774,
+        0.814,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_bloodstone_quarrylord.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_bloodstone_quarrylord.png",
+      "icon": "roblox/model/pickaxe_pack/rare_bloodstone_quarrylord_icon.png",
+      "icon_source": "rbxassetid://92125298850525"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_cobalt_arcane_pick",
+      "name": "rare_cobalt_arcane_pick",
+      "display_name": "钴蓝奥术镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Cobalt Arcane Pick Pickaxe",
+      "dimensions": [
+        4.378,
+        1.139,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_cobalt_arcane_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_cobalt_arcane_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_cobalt_arcane_pick_icon.png",
+      "icon_source": "rbxassetid://128804742876092"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_dragonhide_talon",
+      "name": "rare_dragonhide_talon",
+      "display_name": "龙皮爪镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Dragonhide Talon Pickaxe",
+      "dimensions": [
+        4.203,
+        1.06,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_dragonhide_talon.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_dragonhide_talon.png",
+      "icon": "roblox/model/pickaxe_pack/rare_dragonhide_talon_icon.png",
+      "icon_source": "rbxassetid://104248283138813"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_fossil_drake_pick",
+      "name": "rare_fossil_drake_pick",
+      "display_name": "化石飞龙镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Fossil Drake Pick Pickaxe",
+      "dimensions": [
+        3.901,
+        1.026,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_fossil_drake_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_fossil_drake_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_fossil_drake_pick_icon.png",
+      "icon_source": "rbxassetid://95031146953112"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_frost_crystal",
+      "name": "rare_frost_crystal",
+      "display_name": "霜晶镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Frost Crystal Pickaxe",
+      "dimensions": [
+        4.251,
+        1.004,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_frost_crystal.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_frost_crystal.png",
+      "icon": "roblox/model/pickaxe_pack/rare_frost_crystal_icon.png",
+      "icon_source": "rbxassetid://128987402924618"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_gilded_monarch_pick",
+      "name": "rare_gilded_monarch_pick",
+      "display_name": "鎏金君王镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Gilded Monarch Pick Pickaxe",
+      "dimensions": [
+        4.212,
+        1.044,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_gilded_monarch_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_gilded_monarch_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_gilded_monarch_pick_icon.png",
+      "icon_source": "rbxassetid://81905134399978"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_glacier_ribcage_pick",
+      "name": "rare_glacier_ribcage_pick",
+      "display_name": "冰川肋骨镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Glacier Ribcage Pick Pickaxe",
+      "dimensions": [
+        4.363,
+        0.675,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_glacier_ribcage_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_glacier_ribcage_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_glacier_ribcage_pick_icon.png",
+      "icon_source": "rbxassetid://87148180047085"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_moonstone_crescent",
+      "name": "rare_moonstone_crescent",
+      "display_name": "月光石月牙镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Moonstone Crescent Pickaxe",
+      "dimensions": [
+        4.15,
+        1.056,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_moonstone_crescent.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_moonstone_crescent.png",
+      "icon": "roblox/model/pickaxe_pack/rare_moonstone_crescent_icon.png",
+      "icon_source": "rbxassetid://107614703395948"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_ruby_geode_splitter",
+      "name": "rare_ruby_geode_splitter",
+      "display_name": "红宝石晶洞裂镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Ruby Geode Splitter Pickaxe",
+      "dimensions": [
+        4.315,
+        0.71,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_ruby_geode_splitter.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_ruby_geode_splitter.png",
+      "icon": "roblox/model/pickaxe_pack/rare_ruby_geode_splitter_icon.png",
+      "icon_source": "rbxassetid://114192524522102"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_sand_wyrm_pick",
+      "name": "rare_sand_wyrm_pick",
+      "display_name": "沙龙镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Sand Wyrm Pick Pickaxe",
+      "dimensions": [
+        4.372,
+        1.191,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_sand_wyrm_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_sand_wyrm_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_sand_wyrm_pick_icon.png",
+      "icon_source": "rbxassetid://96230709689064"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_shadow_serpent_pick",
+      "name": "rare_shadow_serpent_pick",
+      "display_name": "暗影巨蛇镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Shadow Serpent Pick Pickaxe",
+      "dimensions": [
+        4.251,
+        0.77,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_shadow_serpent_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_shadow_serpent_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_shadow_serpent_pick_icon.png",
+      "icon_source": "rbxassetid://119827673027823"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_stormglass_forkpick",
+      "name": "rare_stormglass_forkpick",
+      "display_name": "风暴玻璃叉镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Stormglass Forkpick Pickaxe",
+      "dimensions": [
+        4.533,
+        1.108,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_stormglass_forkpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_stormglass_forkpick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_stormglass_forkpick_icon.png",
+      "icon_source": "rbxassetid://86558919592739"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_sun_temple_pick",
+      "name": "rare_sun_temple_pick",
+      "display_name": "太阳神殿镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Sun Temple Pick Pickaxe",
+      "dimensions": [
+        3.903,
+        1.047,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_sun_temple_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_sun_temple_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_sun_temple_pick_icon.png",
+      "icon_source": "rbxassetid://94287709695575"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_tidal_shellpiercer",
+      "name": "rare_tidal_shellpiercer",
+      "display_name": "潮汐穿壳镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Tidal Shellpiercer Pickaxe",
+      "dimensions": [
+        4.625,
+        1.136,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_tidal_shellpiercer.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_tidal_shellpiercer.png",
+      "icon": "roblox/model/pickaxe_pack/rare_tidal_shellpiercer_icon.png",
+      "icon_source": "rbxassetid://100478399475823"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_venomthorn_splitter",
+      "name": "rare_venomthorn_splitter",
+      "display_name": "毒刺裂镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Venomthorn Splitter Pickaxe",
+      "dimensions": [
+        4.827,
+        1.186,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_venomthorn_splitter.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_venomthorn_splitter.png",
+      "icon": "roblox/model/pickaxe_pack/rare_venomthorn_splitter_icon.png",
+      "icon_source": "rbxassetid://128053050517613"
+    },
+    {
+      "asset_id": "pickaxe_pack/rare_verdant_stag_pick",
+      "name": "rare_verdant_stag_pick",
+      "display_name": "翠绿雄鹿镐（稀有）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "稀有",
+        "稀有工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Rare Verdant Stag Pick Pickaxe",
+      "dimensions": [
+        3.92,
+        1.081,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/rare_verdant_stag_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/rare_verdant_stag_pick.png",
+      "icon": "roblox/model/pickaxe_pack/rare_verdant_stag_pick_icon.png",
+      "icon_source": "rbxassetid://117146924144423"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_abyssal_thronebreaker",
+      "name": "secret_abyssal_thronebreaker",
+      "display_name": "深渊碎王座镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Abyssal Thronebreaker Pickaxe",
+      "dimensions": [
+        4.813,
+        0.904,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_abyssal_thronebreaker.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_abyssal_thronebreaker.png",
+      "icon": "roblox/model/pickaxe_pack/secret_abyssal_thronebreaker_icon.png",
+      "icon_source": "rbxassetid://132397941520858"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_chronicle_of_ruin",
+      "name": "secret_chronicle_of_ruin",
+      "display_name": "毁灭编年镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Chronicle of Ruin Pickaxe",
+      "dimensions": [
+        4.794,
+        1.048,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_chronicle_of_ruin.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_chronicle_of_ruin.png",
+      "icon": "roblox/model/pickaxe_pack/secret_chronicle_of_ruin_icon.png",
+      "icon_source": "rbxassetid://94894885028622"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_cosmic_event_horizon",
+      "name": "secret_cosmic_event_horizon",
+      "display_name": "宇宙视界镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Cosmic Event Horizon Pickaxe",
+      "dimensions": [
+        4.601,
+        1.273,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_cosmic_event_horizon.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_cosmic_event_horizon.png",
+      "icon": "roblox/model/pickaxe_pack/secret_cosmic_event_horizon_icon.png",
+      "icon_source": "rbxassetid://77698757742174"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_demon_kings_soulforge",
+      "name": "secret_demon_kings_soulforge",
+      "display_name": "魔王魂铸镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Demon Kings Soulforge Pickaxe",
+      "dimensions": [
+        4.707,
+        0.751,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_demon_kings_soulforge.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_demon_kings_soulforge.png",
+      "icon": "roblox/model/pickaxe_pack/secret_demon_kings_soulforge_icon.png",
+      "icon_source": "rbxassetid://81551811888590"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_genesis_crystal_engine",
+      "name": "secret_genesis_crystal_engine",
+      "display_name": "创世水晶引擎镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Genesis Crystal Engine Pickaxe",
+      "dimensions": [
+        4.874,
+        1.109,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_genesis_crystal_engine.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_genesis_crystal_engine.png",
+      "icon": "roblox/model/pickaxe_pack/secret_genesis_crystal_engine_icon.png",
+      "icon_source": "rbxassetid://119638886617960"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_heart_of_the_first_flame",
+      "name": "secret_heart_of_the_first_flame",
+      "display_name": "初火之心镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Heart of the First Flame Pickaxe",
+      "dimensions": [
+        4.762,
+        0.709,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_heart_of_the_first_flame.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_heart_of_the_first_flame.png",
+      "icon": "roblox/model/pickaxe_pack/secret_heart_of_the_first_flame_icon.png",
+      "icon_source": "rbxassetid://135159455772466"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_heavens_final_verdict",
+      "name": "secret_heavens_final_verdict",
+      "display_name": "天堂终裁镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Heavens Final Verdict Pickaxe",
+      "dimensions": [
+        4.533,
+        0.994,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_heavens_final_verdict.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_heavens_final_verdict.png",
+      "icon": "roblox/model/pickaxe_pack/secret_heavens_final_verdict_icon.png",
+      "icon_source": "rbxassetid://130663660608647"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_ouroboros_worldpiercer",
+      "name": "secret_ouroboros_worldpiercer",
+      "display_name": "衔尾蛇穿世镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Ouroboros Worldpiercer Pickaxe",
+      "dimensions": [
+        4.557,
+        0.698,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_ouroboros_worldpiercer.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_ouroboros_worldpiercer.png",
+      "icon": "roblox/model/pickaxe_pack/secret_ouroboros_worldpiercer_icon.png",
+      "icon_source": "rbxassetid://106625012774313"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_singularity_rift_crown",
+      "name": "secret_singularity_rift_crown",
+      "display_name": "奇点裂隙冠镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Singularity Rift Crown Pickaxe",
+      "dimensions": [
+        4.414,
+        1.031,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_singularity_rift_crown.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_singularity_rift_crown.png",
+      "icon": "roblox/model/pickaxe_pack/secret_singularity_rift_crown_icon.png",
+      "icon_source": "rbxassetid://78069869278061"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_void_titan",
+      "name": "secret_void_titan",
+      "display_name": "虚空泰坦镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Void Titan Pickaxe",
+      "dimensions": [
+        4.887,
+        0.938,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_void_titan.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_void_titan.png",
+      "icon": "roblox/model/pickaxe_pack/secret_void_titan_icon.png",
+      "icon_source": "rbxassetid://114878677992304"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_winter_eternity_requiem",
+      "name": "secret_winter_eternity_requiem",
+      "display_name": "永冬安魂镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Winter Eternity Requiem Pickaxe",
+      "dimensions": [
+        4.613,
+        0.675,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_winter_eternity_requiem.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_winter_eternity_requiem.png",
+      "icon": "roblox/model/pickaxe_pack/secret_winter_eternity_requiem_icon.png",
+      "icon_source": "rbxassetid://133293919072650"
+    },
+    {
+      "asset_id": "pickaxe_pack/secret_worldroot_primeval_heart",
+      "name": "secret_worldroot_primeval_heart",
+      "display_name": "世界根太古之心镐（秘密）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "秘密",
+        "秘密工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Secret Worldroot Primeval Heart Pickaxe",
+      "dimensions": [
+        4.662,
+        0.681,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/secret_worldroot_primeval_heart.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/secret_worldroot_primeval_heart.png",
+      "icon": "roblox/model/pickaxe_pack/secret_worldroot_primeval_heart_icon.png",
+      "icon_source": "rbxassetid://121627921940959"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_amber_quarry_pick",
+      "name": "uncommon_amber_quarry_pick",
+      "display_name": "琥珀采石镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Amber Quarry Pick Pickaxe",
+      "dimensions": [
+        4.041,
+        1.211,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_amber_quarry_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_amber_quarry_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_amber_quarry_pick_icon.png",
+      "icon_source": "rbxassetid://133186417775922"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_ancient_bronze_pick",
+      "name": "uncommon_ancient_bronze_pick",
+      "display_name": "远古青铜镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Ancient Bronze Pick Pickaxe",
+      "dimensions": [
+        4.873,
+        1.218,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_ancient_bronze_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_ancient_bronze_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_ancient_bronze_pick_icon.png",
+      "icon_source": "rbxassetid://131765456270522"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_bonehook_delver",
+      "name": "uncommon_bonehook_delver",
+      "display_name": "骨钩探掘镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Bonehook Delver Pickaxe",
+      "dimensions": [
+        4.478,
+        0.785,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_bonehook_delver.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_bonehook_delver.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_bonehook_delver_icon.png",
+      "icon_source": "rbxassetid://111212807097135"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_brambled_iron_pick",
+      "name": "uncommon_brambled_iron_pick",
+      "display_name": "荆棘铁镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Brambled Iron Pick Pickaxe",
+      "dimensions": [
+        4.296,
+        0.789,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_brambled_iron_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_brambled_iron_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_brambled_iron_pick_icon.png",
+      "icon_source": "rbxassetid://135022903752442"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_cinderclaw_prospector",
+      "name": "uncommon_cinderclaw_prospector",
+      "display_name": "烬爪勘探镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Cinderclaw Prospector Pickaxe",
+      "dimensions": [
+        4.501,
+        0.77,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_cinderclaw_prospector.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_cinderclaw_prospector.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_cinderclaw_prospector_icon.png",
+      "icon_source": "rbxassetid://127671926730490"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_copper_coil_excavator",
+      "name": "uncommon_copper_coil_excavator",
+      "display_name": "铜卷挖掘镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Copper Coil Excavator Pickaxe",
+      "dimensions": [
+        4.876,
+        0.775,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_copper_coil_excavator.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_copper_coil_excavator.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_copper_coil_excavator_icon.png",
+      "icon_source": "rbxassetid://126873822782684"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_dune_scorpion_pick",
+      "name": "uncommon_dune_scorpion_pick",
+      "display_name": "沙丘蝎镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Dune Scorpion Pick Pickaxe",
+      "dimensions": [
+        4.728,
+        0.806,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_dune_scorpion_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_dune_scorpion_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_dune_scorpion_pick_icon.png",
+      "icon_source": "rbxassetid://91243258252779"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_duskglass_hookpick",
+      "name": "uncommon_duskglass_hookpick",
+      "display_name": "暮光玻璃钩镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Duskglass Hookpick Pickaxe",
+      "dimensions": [
+        4.302,
+        1.198,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_duskglass_hookpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_duskglass_hookpick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_duskglass_hookpick_icon.png",
+      "icon_source": "rbxassetid://72403443281124"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_embercoal_pick",
+      "name": "uncommon_embercoal_pick",
+      "display_name": "烬煤镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Embercoal Pick Pickaxe",
+      "dimensions": [
+        4.36,
+        1.185,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_embercoal_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_embercoal_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_embercoal_pick_icon.png",
+      "icon_source": "rbxassetid://120114856868949"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_frosted_ridge_pick",
+      "name": "uncommon_frosted_ridge_pick",
+      "display_name": "霜岭镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Frosted Ridge Pick Pickaxe",
+      "dimensions": [
+        4.019,
+        0.717,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_frosted_ridge_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_frosted_ridge_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_frosted_ridge_pick_icon.png",
+      "icon_source": "rbxassetid://132180153313078"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_ironbound_miner",
+      "name": "uncommon_ironbound_miner",
+      "display_name": "铁箍矿工镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Ironbound Miner Pickaxe",
+      "dimensions": [
+        4.912,
+        1.021,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_ironbound_miner.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_ironbound_miner.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_ironbound_miner_icon.png",
+      "icon_source": "rbxassetid://82083089085115"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_jade_hollow_pick",
+      "name": "uncommon_jade_hollow_pick",
+      "display_name": "翡翠空谷镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Jade Hollow Pick Pickaxe",
+      "dimensions": [
+        3.957,
+        1.125,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_jade_hollow_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_jade_hollow_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_jade_hollow_pick_icon.png",
+      "icon_source": "rbxassetid://96628608487585"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_moonlit_silver_pick",
+      "name": "uncommon_moonlit_silver_pick",
+      "display_name": "月光银镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Moonlit Silver Pick Pickaxe",
+      "dimensions": [
+        3.885,
+        1.122,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_moonlit_silver_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_moonlit_silver_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_moonlit_silver_pick_icon.png",
+      "icon_source": "rbxassetid://77709258755155"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_mossbound_rootpick",
+      "name": "uncommon_mossbound_rootpick",
+      "display_name": "苔缚根镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Mossbound Rootpick Pickaxe",
+      "dimensions": [
+        4.094,
+        0.717,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_mossbound_rootpick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_mossbound_rootpick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_mossbound_rootpick_icon.png",
+      "icon_source": "rbxassetid://138988956263357"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_royal_surveyor_pick",
+      "name": "uncommon_royal_surveyor_pick",
+      "display_name": "皇家测绘镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Royal Surveyor Pick Pickaxe",
+      "dimensions": [
+        4.226,
+        1.172,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_royal_surveyor_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_royal_surveyor_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_royal_surveyor_pick_icon.png",
+      "icon_source": "rbxassetid://135354654546779"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_seafarer_coral_pick",
+      "name": "uncommon_seafarer_coral_pick",
+      "display_name": "航海珊瑚镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Seafarer Coral Pick Pickaxe",
+      "dimensions": [
+        4.163,
+        1.172,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_seafarer_coral_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_seafarer_coral_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_seafarer_coral_pick_icon.png",
+      "icon_source": "rbxassetid://106016459239159"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_thunderplate_pick",
+      "name": "uncommon_thunderplate_pick",
+      "display_name": "雷板镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Thunderplate Pick Pickaxe",
+      "dimensions": [
+        4.621,
+        0.834,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_thunderplate_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_thunderplate_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_thunderplate_pick_icon.png",
+      "icon_source": "rbxassetid://85629924386231"
+    },
+    {
+      "asset_id": "pickaxe_pack/uncommon_viper_fang_pick",
+      "name": "uncommon_viper_fang_pick",
+      "display_name": "蝰蛇牙镐（优秀）",
+      "keywords": [
+        "镐子",
+        "十字镐",
+        "挖矿",
+        "采矿",
+        "工具",
+        "优秀",
+        "优秀工具"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Pickaxe Pack BBB.rbxl/Pickaxe Pack BBB.rbxl#Workspace/Fantasy Pickaxes/Uncommon Viper Fang Pick Pickaxe",
+      "dimensions": [
+        4.273,
+        1.155,
+        5.5
+      ],
+      "parts": 1,
+      "output": "roblox/model/pickaxe_pack/uncommon_viper_fang_pick.rbxm",
+      "preview": "resource/model/pickaxe_pack/previews/uncommon_viper_fang_pick.png",
+      "icon": "roblox/model/pickaxe_pack/uncommon_viper_fang_pick_icon.png",
+      "icon_source": "rbxassetid://111202659220049"
+    }
+  ]
+}

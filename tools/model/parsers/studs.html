@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studs 积木模型 导出脚本</title><style>body{margin:0;background:#f4f6f2;color:#18312e;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:900px;margin:auto;padding:40px 30px}code{background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}a{color:#176b51}</style></head><body><main><p><a href="../../../conventions.html">资源整理规范</a></p><h1>Studs 积木模型 导出脚本</h1>
+<p>源：<code>source/model/Studs/</code> 下的每个 <code>.rbxm</code>，一个文件一件。每个文件是一个用普通 Part 拼成的 Model，没有网格、贴图和脚本。目前有：</p><ul><li><code>MarketStall.rbxm</code>：集市摊位，绿白条纹遮阳棚，招牌写着 GEAR（SurfaceGui 文字）。</li></ul>
+<h2>运行</h2><pre>python tools/model/parsers/studs.py                  # 全部导出并发布
+python tools/model/parsers/studs.py --stage-only     # 只生成到 tools/work/studs/stage/，不发布
+python tools/model/parsers/studs.py --pick a,b       # 试跑：只跑指定名字的几件
+python tools/model/parsers/studs.py --reuse-previews # 沿用已发布的预览，只重新导出文件</pre>
+<p>脚本先用 Lune 生成 <code>tools/work/studs/studs.rbxl</code>（所有模型放在 Workspace/Studs 下），然后等 Studio 的品红闪屏。拍预览：另开一个 Studio 窗口打开这个 place（不在游戏窗口里操作，不保存），把 <code>tools/work/studs/stager.luau</code> 粘进命令栏运行，视口要露在屏幕最前面。刚打开的窗口可能还没开始渲染，等画面出来再运行。</p>
+<h2>输出</h2><ul><li><code>roblox/model/studs/</code>：每件一个 <code>&lt;名字&gt;.rbxm</code>，导入说明 <code>readme.html</code>。</li><li><code>resource/model/studs/</code>：预览和 <code>index.html</code>。</li><li><code>catalog/studs.json</code>：<code>source_sha256</code> 按全部源文件计算。</li></ul>
+<h2>处理规则</h2><ul><li><strong>不转 FBX</strong>：Part 模型本来就是 Roblox 原生对象，直接输出 rbxm。</li><li><strong>原点</strong>：整个模型平移，底部中心落在原点，WorldPivot 设在原点（不旋转）；Part 之间的相对位置、颜色、材质、SurfaceGui 都不变。</li><li><strong>缩放</strong>：1，单位就是 stud。</li><li><strong>朝向</strong>：保持源文件的朝向；以后有反了的件列进脚本的 <code>FLIP</code>。</li><li><strong>检查</strong>：每个文件必须正好一个 Model，含脚本或网格就报错（含网格的应按 Roblox 原生网格包处理）。</li><li><strong>排除</strong>：无。</li></ul>
+<p>新增模型：把 rbxm 放进 <code>source/model/Studs/</code>，在脚本的 <code>names</code> 里加一行（键是文件名去掉扩展名）。漏加时脚本会报错。</p>
+</main></body></html>

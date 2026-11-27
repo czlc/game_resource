@@ -1,0 +1,2208 @@
+{
+  "pack": "ultimate_crystal",
+  "kind": "model",
+  "title": "Ultimate Crystal Pack 1.0.2",
+  "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage",
+  "tool": "tools/model/parsers/ultimate_crystal.py",
+  "usage": "FBX 按 roblox/model/ultimate_crystal/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/ultimate_crystal/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/ultimate_crystal/library.blend",
+  "processing": {
+    "scale": 1.0,
+    "units": "whole pack x1: already at stud scale, 0.1-3.3 studs tall",
+    "axis": "FBX import to Z-up",
+    "pivot": "bottom 1% support-band center",
+    "material": "16-cell palette (8 colours x crystal/rock, rebuilt from the prefab colours), Closest, embedded and beside the FBX"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/ultimate_crystal/crystal_palette.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_aqua",
+      "name": "crystal_cluster_01_aqua",
+      "display_name": "青色水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_01_Aqua.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_aqua",
+      "name": "crystal_cluster_02_aqua",
+      "display_name": "青色水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_02_Aqua.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_aqua",
+      "name": "crystal_cluster_03_aqua",
+      "display_name": "青色水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_03_Aqua.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_aqua",
+      "name": "crystal_cluster_04_aqua",
+      "display_name": "青色水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_04_Aqua.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_aqua",
+      "name": "crystal_cluster_05_aqua",
+      "display_name": "青色水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_05_Aqua.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_aqua",
+      "name": "crystal_cluster_06_aqua",
+      "display_name": "青色水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_06_Aqua.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_aqua",
+      "name": "crystal_cluster_07_aqua",
+      "display_name": "青色水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_07_Aqua.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_aqua",
+      "name": "crystal_cluster_08_aqua",
+      "display_name": "青色水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/CrystalCluster_08_Aqua.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_aqua",
+      "name": "hex_crystal_01_aqua",
+      "display_name": "青色六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/HexCrystal_01_Aqua.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_aqua",
+      "name": "hex_crystal_02_aqua",
+      "display_name": "青色六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/HexCrystal_02_Aqua.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_aqua",
+      "name": "hex_crystal_03_aqua",
+      "display_name": "青色六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "青色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Aqua/HexCrystal_03_Aqua.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_aqua.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_aqua_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_aqua.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_blue",
+      "name": "crystal_cluster_01_blue",
+      "display_name": "蓝色水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_01_Blue.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_blue",
+      "name": "crystal_cluster_02_blue",
+      "display_name": "蓝色水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_02_Blue.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_blue",
+      "name": "crystal_cluster_03_blue",
+      "display_name": "蓝色水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_03_Blue.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_blue",
+      "name": "crystal_cluster_04_blue",
+      "display_name": "蓝色水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_04_Blue.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_blue",
+      "name": "crystal_cluster_05_blue",
+      "display_name": "蓝色水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_05_Blue.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_blue",
+      "name": "crystal_cluster_06_blue",
+      "display_name": "蓝色水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_06_Blue.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_blue",
+      "name": "crystal_cluster_07_blue",
+      "display_name": "蓝色水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_07_Blue.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_blue",
+      "name": "crystal_cluster_08_blue",
+      "display_name": "蓝色水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/CrystalCluster_08_Blue.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_blue",
+      "name": "hex_crystal_01_blue",
+      "display_name": "蓝色六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/HexCrystal_01_Blue.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_blue",
+      "name": "hex_crystal_02_blue",
+      "display_name": "蓝色六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/HexCrystal_02_Blue.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_blue",
+      "name": "hex_crystal_03_blue",
+      "display_name": "蓝色六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "蓝色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Blue/HexCrystal_03_Blue.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_blue.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_blue_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_blue.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_fire",
+      "name": "crystal_cluster_01_fire",
+      "display_name": "火焰橙水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_01_Fire.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_fire",
+      "name": "crystal_cluster_02_fire",
+      "display_name": "火焰橙水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_02_Fire.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_fire",
+      "name": "crystal_cluster_03_fire",
+      "display_name": "火焰橙水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_03_Fire.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_fire",
+      "name": "crystal_cluster_04_fire",
+      "display_name": "火焰橙水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_04_Fire.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_fire",
+      "name": "crystal_cluster_05_fire",
+      "display_name": "火焰橙水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_05_Fire.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_fire",
+      "name": "crystal_cluster_06_fire",
+      "display_name": "火焰橙水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_06_Fire.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_fire",
+      "name": "crystal_cluster_07_fire",
+      "display_name": "火焰橙水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_07_Fire.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_fire",
+      "name": "crystal_cluster_08_fire",
+      "display_name": "火焰橙水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/CrystalCluster_08_Fire.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_fire",
+      "name": "hex_crystal_01_fire",
+      "display_name": "火焰橙六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "六棱柱",
+        "岩石底座",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/HexCrystal_01_Fire.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_fire",
+      "name": "hex_crystal_02_fire",
+      "display_name": "火焰橙六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "六棱柱",
+        "岩石底座",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/HexCrystal_02_Fire.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_fire",
+      "name": "hex_crystal_03_fire",
+      "display_name": "火焰橙六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "火焰橙",
+        "六棱柱",
+        "岩石底座",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Fire/HexCrystal_03_Fire.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_fire.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_fire_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_fire.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_green",
+      "name": "crystal_cluster_01_green",
+      "display_name": "绿色水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_01_Green.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_green",
+      "name": "crystal_cluster_02_green",
+      "display_name": "绿色水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_02_Green.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_green",
+      "name": "crystal_cluster_03_green",
+      "display_name": "绿色水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_03_Green.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_green",
+      "name": "crystal_cluster_04_green",
+      "display_name": "绿色水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_04_Green.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_green",
+      "name": "crystal_cluster_05_green",
+      "display_name": "绿色水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_05_Green.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_green",
+      "name": "crystal_cluster_06_green",
+      "display_name": "绿色水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_06_Green.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_green",
+      "name": "crystal_cluster_07_green",
+      "display_name": "绿色水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_07_Green.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_green",
+      "name": "crystal_cluster_08_green",
+      "display_name": "绿色水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/CrystalCluster_08_Green.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_green",
+      "name": "hex_crystal_01_green",
+      "display_name": "绿色六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/HexCrystal_01_Green.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_green",
+      "name": "hex_crystal_02_green",
+      "display_name": "绿色六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/HexCrystal_02_Green.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_green",
+      "name": "hex_crystal_03_green",
+      "display_name": "绿色六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "绿色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Green/HexCrystal_03_Green.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_green.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_green_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_green.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_light",
+      "name": "crystal_cluster_01_light",
+      "display_name": "冰蓝水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_01_Light.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_light",
+      "name": "crystal_cluster_02_light",
+      "display_name": "冰蓝水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_02_Light.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_light",
+      "name": "crystal_cluster_03_light",
+      "display_name": "冰蓝水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_03_Light.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_light",
+      "name": "crystal_cluster_04_light",
+      "display_name": "冰蓝水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_04_Light.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_light",
+      "name": "crystal_cluster_05_light",
+      "display_name": "冰蓝水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_05_Light.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_light",
+      "name": "crystal_cluster_06_light",
+      "display_name": "冰蓝水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_06_Light.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_light",
+      "name": "crystal_cluster_07_light",
+      "display_name": "冰蓝水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_07_Light.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_light",
+      "name": "crystal_cluster_08_light",
+      "display_name": "冰蓝水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "晶簇",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/CrystalCluster_08_Light.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_light",
+      "name": "hex_crystal_01_light",
+      "display_name": "冰蓝六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "六棱柱",
+        "岩石底座",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/HexCrystal_01_Light.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_light",
+      "name": "hex_crystal_02_light",
+      "display_name": "冰蓝六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "六棱柱",
+        "岩石底座",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/HexCrystal_02_Light.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_light",
+      "name": "hex_crystal_03_light",
+      "display_name": "冰蓝六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "冰蓝",
+        "六棱柱",
+        "岩石底座",
+        "发光",
+        "魔法"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Light/HexCrystal_03_Light.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_light.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_light_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_light.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_purple",
+      "name": "crystal_cluster_01_purple",
+      "display_name": "紫色水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_01_Purple.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_purple",
+      "name": "crystal_cluster_02_purple",
+      "display_name": "紫色水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_02_Purple.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_purple",
+      "name": "crystal_cluster_03_purple",
+      "display_name": "紫色水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_03_Purple.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_purple",
+      "name": "crystal_cluster_04_purple",
+      "display_name": "紫色水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_04_Purple.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_purple",
+      "name": "crystal_cluster_05_purple",
+      "display_name": "紫色水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_05_Purple.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_purple",
+      "name": "crystal_cluster_06_purple",
+      "display_name": "紫色水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_06_Purple.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_purple",
+      "name": "crystal_cluster_07_purple",
+      "display_name": "紫色水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_07_Purple.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_purple",
+      "name": "crystal_cluster_08_purple",
+      "display_name": "紫色水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/CrystalCluster_08_Purple.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_purple",
+      "name": "hex_crystal_01_purple",
+      "display_name": "紫色六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/HexCrystal_01_Purple.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_purple",
+      "name": "hex_crystal_02_purple",
+      "display_name": "紫色六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/HexCrystal_02_Purple.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_purple",
+      "name": "hex_crystal_03_purple",
+      "display_name": "紫色六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "紫色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Purple/HexCrystal_03_Purple.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_purple.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_purple_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_purple.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_red",
+      "name": "crystal_cluster_01_red",
+      "display_name": "红色水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_01_Red.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_red",
+      "name": "crystal_cluster_02_red",
+      "display_name": "红色水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_02_Red.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_red",
+      "name": "crystal_cluster_03_red",
+      "display_name": "红色水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_03_Red.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_red",
+      "name": "crystal_cluster_04_red",
+      "display_name": "红色水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_04_Red.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_red",
+      "name": "crystal_cluster_05_red",
+      "display_name": "红色水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_05_Red.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_red",
+      "name": "crystal_cluster_06_red",
+      "display_name": "红色水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_06_Red.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_red",
+      "name": "crystal_cluster_07_red",
+      "display_name": "红色水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_07_Red.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_red",
+      "name": "crystal_cluster_08_red",
+      "display_name": "红色水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/CrystalCluster_08_Red.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_red",
+      "name": "hex_crystal_01_red",
+      "display_name": "红色六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/HexCrystal_01_Red.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_red",
+      "name": "hex_crystal_02_red",
+      "display_name": "红色六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/HexCrystal_02_Red.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_red",
+      "name": "hex_crystal_03_red",
+      "display_name": "红色六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "红色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Red/HexCrystal_03_Red.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_red.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_red_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_red.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_01_yellow",
+      "name": "crystal_cluster_01_yellow",
+      "display_name": "黄色水晶簇 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_01_Yellow.prefab",
+      "dimensions": [
+        2.405,
+        2.482,
+        2.425
+      ],
+      "triangles": 892,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_01_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_01_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_01_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_02_yellow",
+      "name": "crystal_cluster_02_yellow",
+      "display_name": "黄色水晶簇 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_02_Yellow.prefab",
+      "dimensions": [
+        2.238,
+        2.683,
+        1.844
+      ],
+      "triangles": 1921,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_02_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_02_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_02_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_03_yellow",
+      "name": "crystal_cluster_03_yellow",
+      "display_name": "黄色水晶簇 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_03_Yellow.prefab",
+      "dimensions": [
+        2.666,
+        2.815,
+        3.304
+      ],
+      "triangles": 2454,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_03_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_03_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_03_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_04_yellow",
+      "name": "crystal_cluster_04_yellow",
+      "display_name": "黄色水晶簇 04",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_04_Yellow.prefab",
+      "dimensions": [
+        1.71,
+        1.827,
+        2.215
+      ],
+      "triangles": 1747,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_04_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_04_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_04_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_05_yellow",
+      "name": "crystal_cluster_05_yellow",
+      "display_name": "黄色水晶簇 05",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_05_Yellow.prefab",
+      "dimensions": [
+        5.328,
+        3.463,
+        2.636
+      ],
+      "triangles": 2614,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_05_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_05_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_05_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_06_yellow",
+      "name": "crystal_cluster_06_yellow",
+      "display_name": "黄色水晶簇 06",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_06_Yellow.prefab",
+      "dimensions": [
+        2.965,
+        2.916,
+        3.153
+      ],
+      "triangles": 2838,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_06_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_06_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_06_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_07_yellow",
+      "name": "crystal_cluster_07_yellow",
+      "display_name": "黄色水晶簇 07",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_07_Yellow.prefab",
+      "dimensions": [
+        0.936,
+        0.942,
+        2.333
+      ],
+      "triangles": 184,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_07_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_07_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_07_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/crystal_cluster_08_yellow",
+      "name": "crystal_cluster_08_yellow",
+      "display_name": "黄色水晶簇 08",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "晶簇"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/CrystalCluster_08_Yellow.prefab",
+      "dimensions": [
+        2.203,
+        2.0,
+        0.113
+      ],
+      "triangles": 2572,
+      "output": "roblox/model/ultimate_crystal/crystal_cluster_08_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/crystal_cluster_08_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/crystal_cluster_08_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_01_yellow",
+      "name": "hex_crystal_01_yellow",
+      "display_name": "黄色六棱水晶 01",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/HexCrystal_01_Yellow.prefab",
+      "dimensions": [
+        1.399,
+        1.117,
+        1.232
+      ],
+      "triangles": 1188,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_01_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_01_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_01_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_02_yellow",
+      "name": "hex_crystal_02_yellow",
+      "display_name": "黄色六棱水晶 02",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/HexCrystal_02_Yellow.prefab",
+      "dimensions": [
+        1.155,
+        1.047,
+        1.294
+      ],
+      "triangles": 2025,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_02_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_02_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_02_yellow.png"
+    },
+    {
+      "asset_id": "ultimate_crystal/hex_crystal_03_yellow",
+      "name": "hex_crystal_03_yellow",
+      "display_name": "黄色六棱水晶 03",
+      "keywords": [
+        "水晶",
+        "晶体",
+        "宝石",
+        "矿石",
+        "黄色",
+        "六棱柱",
+        "岩石底座"
+      ],
+      "category": "Nature/Crystal",
+      "source": "source/model/Ultimate_Crystal_Pack/Ultimate Crystal Pack 1.0.2.unitypackage#Assets/AdventureAssets/Ultimate Crystal Pack/Prefabs/Crystals/Yellow/HexCrystal_03_Yellow.prefab",
+      "dimensions": [
+        1.426,
+        1.289,
+        1.287
+      ],
+      "triangles": 2156,
+      "output": "roblox/model/ultimate_crystal/hex_crystal_03_yellow.fbx",
+      "output_vc": "roblox/model/ultimate_crystal/hex_crystal_03_yellow_vc.fbx",
+      "preview": "resource/model/ultimate_crystal/previews/hex_crystal_03_yellow.png"
+    }
+  ]
+}

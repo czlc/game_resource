@@ -1,0 +1,1851 @@
+{
+  "pack": "lowpoly_trees",
+  "kind": "model",
+  "title": "C1871 Low Poly Trees",
+  "source": "source/model/C1871_Blend_S060",
+  "tool": "tools/model/parsers/lowpoly_trees.py",
+  "usage": "FBX 按 roblox/model/lowpoly_trees/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/lowpoly_trees/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/lowpoly_trees/library.blend",
+  "processing": {
+    "scale": 30.0,
+    "units": "whole pack x30: big trees ~30 studs, flowers ~1 stud",
+    "axis": "Blender source, Z-up, no rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "source palette world001.png, embedded and beside the FBX"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/lowpoly_trees/world001.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_001",
+      "name": "leaf_tree_001",
+      "display_name": "阔叶树 黄绿 宽冠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄绿",
+        "宽冠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree",
+      "dimensions": [
+        22.046,
+        24.503,
+        26.407
+      ],
+      "triangles": 2060,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_002",
+      "name": "leaf_tree_002",
+      "display_name": "阔叶树 浅绿 圆冠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "浅绿",
+        "圆冠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.001",
+      "dimensions": [
+        21.995,
+        21.4,
+        25.948
+      ],
+      "triangles": 1432,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/thin_tree_001",
+      "name": "thin_tree_001",
+      "display_name": "细枝小树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "细枝",
+        "稀疏",
+        "小树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.002",
+      "dimensions": [
+        20.026,
+        18.665,
+        37.614
+      ],
+      "triangles": 8055,
+      "output": "roblox/model/lowpoly_trees/thin_tree_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/thin_tree_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/thin_tree_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_003",
+      "name": "leaf_tree_003",
+      "display_name": "阔叶树 绿 圆冠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "圆冠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.003",
+      "dimensions": [
+        18.985,
+        16.528,
+        27.617
+      ],
+      "triangles": 1658,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_003.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_003_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_003.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_004",
+      "name": "leaf_tree_004",
+      "display_name": "阔叶树 深绿 圆冠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "深绿",
+        "圆冠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.004",
+      "dimensions": [
+        18.486,
+        16.094,
+        22.061
+      ],
+      "triangles": 866,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_004.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_004_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_004.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_005",
+      "name": "leaf_tree_005",
+      "display_name": "阔叶树 黄绿 伞冠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄绿",
+        "伞形"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.005",
+      "dimensions": [
+        18.739,
+        17.423,
+        23.907
+      ],
+      "triangles": 657,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_005.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_005_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_005.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_006",
+      "name": "leaf_tree_006",
+      "display_name": "黄叶树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄色",
+        "秋天",
+        "金黄"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.006",
+      "dimensions": [
+        30.819,
+        30.72,
+        27.073
+      ],
+      "triangles": 2704,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_006.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_006_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_006.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_007",
+      "name": "leaf_tree_007",
+      "display_name": "阔叶树 绿 细高",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "细高"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.007",
+      "dimensions": [
+        16.346,
+        17.23,
+        32.757
+      ],
+      "triangles": 1916,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_007.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_007_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_007.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_008",
+      "name": "leaf_tree_008",
+      "display_name": "阔叶树 绿 茂密",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.008",
+      "dimensions": [
+        27.255,
+        23.689,
+        29.66
+      ],
+      "triangles": 1179,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_008.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_008_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_008.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_009",
+      "name": "leaf_tree_009",
+      "display_name": "阔叶树 绿 平顶",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "平顶",
+        "宽冠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.009",
+      "dimensions": [
+        47.402,
+        43.064,
+        34.312
+      ],
+      "triangles": 1431,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_009.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_009_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_009.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_010",
+      "name": "leaf_tree_010",
+      "display_name": "阔叶树 深绿 高",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "深绿",
+        "高大"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.010",
+      "dimensions": [
+        23.012,
+        23.164,
+        37.952
+      ],
+      "triangles": 4046,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_010.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_010_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_010.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_011",
+      "name": "leaf_tree_011",
+      "display_name": "阔叶树 黄绿 不规则",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄绿",
+        "茂密"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.011",
+      "dimensions": [
+        45.056,
+        32.358,
+        39.971
+      ],
+      "triangles": 8280,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_011.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_011_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_011.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_012",
+      "name": "leaf_tree_012",
+      "display_name": "阔叶树 黄绿 锥形",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄绿",
+        "锥形"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.012",
+      "dimensions": [
+        20.69,
+        20.34,
+        35.754
+      ],
+      "triangles": 1194,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_012.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_012_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_012.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_013",
+      "name": "leaf_tree_013",
+      "display_name": "阔叶树 深绿 宽冠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "深绿",
+        "宽冠",
+        "大树"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.013",
+      "dimensions": [
+        57.214,
+        47.74,
+        38.045
+      ],
+      "triangles": 1850,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_013.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_013_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_013.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_014",
+      "name": "leaf_tree_014",
+      "display_name": "阔叶树 绿 层叠",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "层叠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.015",
+      "dimensions": [
+        19.973,
+        25.78,
+        36.937
+      ],
+      "triangles": 3303,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_014.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_014_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_014.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_015",
+      "name": "leaf_tree_015",
+      "display_name": "阔叶树 深绿 圆冠 高",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "深绿",
+        "圆冠"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.016",
+      "dimensions": [
+        22.086,
+        21.231,
+        33.649
+      ],
+      "triangles": 1488,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_015.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_015_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_015.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/mushroom_red_001",
+      "name": "mushroom_red_001",
+      "display_name": "红蘑菇 01",
+      "keywords": [
+        "蘑菇",
+        "红蘑菇",
+        "菌类",
+        "森林",
+        "植物"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.017",
+      "dimensions": [
+        0.657,
+        0.763,
+        0.488
+      ],
+      "triangles": 102,
+      "output": "roblox/model/lowpoly_trees/mushroom_red_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/mushroom_red_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/mushroom_red_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/mushroom_red_002",
+      "name": "mushroom_red_002",
+      "display_name": "红蘑菇 02",
+      "keywords": [
+        "蘑菇",
+        "红蘑菇",
+        "菌类",
+        "森林",
+        "植物"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.018",
+      "dimensions": [
+        0.937,
+        1.088,
+        1.068
+      ],
+      "triangles": 204,
+      "output": "roblox/model/lowpoly_trees/mushroom_red_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/mushroom_red_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/mushroom_red_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_016",
+      "name": "leaf_tree_016",
+      "display_name": "阔叶树 黄绿 高",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄绿",
+        "高大"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.019",
+      "dimensions": [
+        38.33,
+        27.255,
+        42.721
+      ],
+      "triangles": 1641,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_016.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_016_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_016.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/thin_tree_002",
+      "name": "thin_tree_002",
+      "display_name": "细枝高树",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "细枝",
+        "稀疏",
+        "细高"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.020",
+      "dimensions": [
+        16.993,
+        17.876,
+        40.494
+      ],
+      "triangles": 4323,
+      "output": "roblox/model/lowpoly_trees/thin_tree_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/thin_tree_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/thin_tree_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/dead_tree_001",
+      "name": "dead_tree_001",
+      "display_name": "枯树",
+      "keywords": [
+        "树",
+        "枯树",
+        "死树",
+        "秃树",
+        "荒野"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.021",
+      "dimensions": [
+        15.486,
+        10.562,
+        40.866
+      ],
+      "triangles": 1055,
+      "output": "roblox/model/lowpoly_trees/dead_tree_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/dead_tree_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/dead_tree_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/tree_stump_001",
+      "name": "tree_stump_001",
+      "display_name": "树桩 大",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "森林",
+        "树根"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.022",
+      "dimensions": [
+        7.98,
+        6.773,
+        3.819
+      ],
+      "triangles": 75,
+      "output": "roblox/model/lowpoly_trees/tree_stump_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/tree_stump_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/tree_stump_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_001",
+      "name": "pine_tree_001",
+      "display_name": "针叶树 黄绿 矮",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "黄绿",
+        "矮"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.023",
+      "dimensions": [
+        8.715,
+        8.516,
+        18.745
+      ],
+      "triangles": 1168,
+      "output": "roblox/model/lowpoly_trees/pine_tree_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_002",
+      "name": "pine_tree_002",
+      "display_name": "针叶灌木 黄绿",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "黄绿",
+        "灌木",
+        "锥形"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.024",
+      "dimensions": [
+        8.715,
+        8.516,
+        14.333
+      ],
+      "triangles": 1168,
+      "output": "roblox/model/lowpoly_trees/pine_tree_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_017",
+      "name": "leaf_tree_017",
+      "display_name": "阔叶树 绿 圆冠 粗干",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "圆冠",
+        "粗壮"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.025",
+      "dimensions": [
+        31.866,
+        30.633,
+        36.788
+      ],
+      "triangles": 2440,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_017.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_017_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_017.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_018",
+      "name": "leaf_tree_018",
+      "display_name": "阔叶树 浅绿 稀疏",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "浅绿",
+        "稀疏"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.026",
+      "dimensions": [
+        14.577,
+        13.86,
+        24.796
+      ],
+      "triangles": 1679,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_018.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_018_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_018.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_019",
+      "name": "leaf_tree_019",
+      "display_name": "阔叶树 绿 稀疏",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "稀疏"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.027",
+      "dimensions": [
+        13.267,
+        12.532,
+        24.724
+      ],
+      "triangles": 1501,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_019.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_019_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_019.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_020",
+      "name": "leaf_tree_020",
+      "display_name": "小阔叶树 绿",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "绿色",
+        "小树",
+        "矮"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.028",
+      "dimensions": [
+        12.129,
+        15.643,
+        17.789
+      ],
+      "triangles": 2124,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_020.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_020_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_020.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/leaf_tree_021",
+      "name": "leaf_tree_021",
+      "display_name": "阔叶树 黄绿 中",
+      "keywords": [
+        "树",
+        "阔叶树",
+        "树木",
+        "森林",
+        "植物",
+        "黄绿",
+        "中等"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.029",
+      "dimensions": [
+        22.775,
+        18.98,
+        26.957
+      ],
+      "triangles": 2417,
+      "output": "roblox/model/lowpoly_trees/leaf_tree_021.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/leaf_tree_021_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/leaf_tree_021.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/mushroom_brown_001",
+      "name": "mushroom_brown_001",
+      "display_name": "棕蘑菇",
+      "keywords": [
+        "蘑菇",
+        "棕蘑菇",
+        "菌类",
+        "森林",
+        "植物"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.030",
+      "dimensions": [
+        0.845,
+        0.808,
+        0.946
+      ],
+      "triangles": 55,
+      "output": "roblox/model/lowpoly_trees/mushroom_brown_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/mushroom_brown_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/mushroom_brown_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_yellow_tall",
+      "name": "flower_yellow_tall",
+      "display_name": "黄花 高茎",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "黄色",
+        "高茎"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.031",
+      "dimensions": [
+        1.149,
+        0.507,
+        1.979
+      ],
+      "triangles": 127,
+      "output": "roblox/model/lowpoly_trees/flower_yellow_tall.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_yellow_tall_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_yellow_tall.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_group_001",
+      "name": "flower_group_001",
+      "display_name": "花丛（黄红蓝）",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "花丛",
+        "多色",
+        "黄色",
+        "红色"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.032",
+      "dimensions": [
+        1.694,
+        1.777,
+        1.977
+      ],
+      "triangles": 381,
+      "output": "roblox/model/lowpoly_trees/flower_group_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_group_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_group_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/log_001",
+      "name": "log_001",
+      "display_name": "原木 粗",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木",
+        "森林"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.033",
+      "dimensions": [
+        13.961,
+        3.911,
+        3.778
+      ],
+      "triangles": 80,
+      "output": "roblox/model/lowpoly_trees/log_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/log_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/log_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_blue_001",
+      "name": "flower_blue_001",
+      "display_name": "蓝花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "蓝色"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.034",
+      "dimensions": [
+        1.077,
+        0.772,
+        1.013
+      ],
+      "triangles": 191,
+      "output": "roblox/model/lowpoly_trees/flower_blue_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_blue_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_blue_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/tree_stump_002",
+      "name": "tree_stump_002",
+      "display_name": "树桩 小",
+      "keywords": [
+        "树桩",
+        "木头",
+        "砍伐",
+        "森林",
+        "树根"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.035",
+      "dimensions": [
+        6.452,
+        6.212,
+        2.496
+      ],
+      "triangles": 71,
+      "output": "roblox/model/lowpoly_trees/tree_stump_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/tree_stump_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/tree_stump_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/mushroom_red_003",
+      "name": "mushroom_red_003",
+      "display_name": "红蘑菇 03",
+      "keywords": [
+        "蘑菇",
+        "红蘑菇",
+        "菌类",
+        "森林",
+        "植物"
+      ],
+      "category": "Nature/Mushroom",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.036",
+      "dimensions": [
+        0.845,
+        0.808,
+        0.946
+      ],
+      "triangles": 55,
+      "output": "roblox/model/lowpoly_trees/mushroom_red_003.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/mushroom_red_003_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/mushroom_red_003.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_red_001",
+      "name": "flower_red_001",
+      "display_name": "红花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "红色"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.037",
+      "dimensions": [
+        1.077,
+        0.772,
+        1.013
+      ],
+      "triangles": 191,
+      "output": "roblox/model/lowpoly_trees/flower_red_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_red_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_red_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_purple_001",
+      "name": "flower_purple_001",
+      "display_name": "紫花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "紫色"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.038",
+      "dimensions": [
+        1.077,
+        0.772,
+        1.013
+      ],
+      "triangles": 191,
+      "output": "roblox/model/lowpoly_trees/flower_purple_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_purple_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_purple_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_red_tall",
+      "name": "flower_red_tall",
+      "display_name": "红花 高茎",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "红色",
+        "高茎"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.039",
+      "dimensions": [
+        1.149,
+        0.507,
+        1.979
+      ],
+      "triangles": 127,
+      "output": "roblox/model/lowpoly_trees/flower_red_tall.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_red_tall_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_red_tall.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_blue_tall",
+      "name": "flower_blue_tall",
+      "display_name": "蓝花 高茎",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "蓝色",
+        "高茎"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.040",
+      "dimensions": [
+        1.149,
+        0.507,
+        1.979
+      ],
+      "triangles": 127,
+      "output": "roblox/model/lowpoly_trees/flower_blue_tall.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_blue_tall_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_blue_tall.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/palm_tree_001",
+      "name": "palm_tree_001",
+      "display_name": "棕榈树",
+      "keywords": [
+        "树",
+        "棕榈树",
+        "椰子树",
+        "热带",
+        "海边"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.041",
+      "dimensions": [
+        13.796,
+        16.232,
+        20.475
+      ],
+      "triangles": 690,
+      "output": "roblox/model/lowpoly_trees/palm_tree_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/palm_tree_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/palm_tree_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/palm_tree_002",
+      "name": "palm_tree_002",
+      "display_name": "弯曲棕榈树",
+      "keywords": [
+        "树",
+        "棕榈树",
+        "椰子树",
+        "热带",
+        "弯曲"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.042",
+      "dimensions": [
+        24.186,
+        16.462,
+        17.721
+      ],
+      "triangles": 660,
+      "output": "roblox/model/lowpoly_trees/palm_tree_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/palm_tree_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/palm_tree_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/cactus_001",
+      "name": "cactus_001",
+      "display_name": "仙人掌 高",
+      "keywords": [
+        "仙人掌",
+        "沙漠",
+        "多肉",
+        "植物",
+        "刺"
+      ],
+      "category": "Nature/Plant",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.043",
+      "dimensions": [
+        2.38,
+        2.033,
+        6.576
+      ],
+      "triangles": 364,
+      "output": "roblox/model/lowpoly_trees/cactus_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/cactus_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/cactus_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/cactus_002",
+      "name": "cactus_002",
+      "display_name": "仙人掌 开花",
+      "keywords": [
+        "仙人掌",
+        "沙漠",
+        "开花",
+        "植物",
+        "刺"
+      ],
+      "category": "Nature/Plant",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.044",
+      "dimensions": [
+        2.536,
+        1.234,
+        3.879
+      ],
+      "triangles": 372,
+      "output": "roblox/model/lowpoly_trees/cactus_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/cactus_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/cactus_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/cactus_003",
+      "name": "cactus_003",
+      "display_name": "团状仙人掌 开花",
+      "keywords": [
+        "仙人掌",
+        "沙漠",
+        "开花",
+        "多肉",
+        "植物"
+      ],
+      "category": "Nature/Plant",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.045",
+      "dimensions": [
+        2.288,
+        2.16,
+        3.921
+      ],
+      "triangles": 418,
+      "output": "roblox/model/lowpoly_trees/cactus_003.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/cactus_003_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/cactus_003.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_003",
+      "name": "pine_tree_003",
+      "display_name": "针叶树 浅绿 塔形",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "浅绿",
+        "塔形"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.046",
+      "dimensions": [
+        9.789,
+        9.807,
+        30.173
+      ],
+      "triangles": 644,
+      "output": "roblox/model/lowpoly_trees/pine_tree_003.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_003_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_003.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_004",
+      "name": "pine_tree_004",
+      "display_name": "云杉 绿",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "云杉",
+        "绿色"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.047",
+      "dimensions": [
+        11.142,
+        11.118,
+        29.763
+      ],
+      "triangles": 782,
+      "output": "roblox/model/lowpoly_trees/pine_tree_004.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_004_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_004.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_005",
+      "name": "pine_tree_005",
+      "display_name": "针叶树 半秃",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "稀疏",
+        "枯枝"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.048",
+      "dimensions": [
+        10.387,
+        11.681,
+        30.173
+      ],
+      "triangles": 575,
+      "output": "roblox/model/lowpoly_trees/pine_tree_005.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_005_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_005.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_006",
+      "name": "pine_tree_006",
+      "display_name": "针叶树 黄绿 高",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "黄绿",
+        "高"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.049",
+      "dimensions": [
+        7.041,
+        7.206,
+        26.957
+      ],
+      "triangles": 752,
+      "output": "roblox/model/lowpoly_trees/pine_tree_006.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_006_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_006.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_007",
+      "name": "pine_tree_007",
+      "display_name": "针叶树 浅绿",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "浅绿"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.050",
+      "dimensions": [
+        6.097,
+        6.097,
+        23.055
+      ],
+      "triangles": 144,
+      "output": "roblox/model/lowpoly_trees/pine_tree_007.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_007_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_007.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_008",
+      "name": "pine_tree_008",
+      "display_name": "针叶灌木 黄绿 圆锥",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "黄绿",
+        "灌木",
+        "圆锥"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.051",
+      "dimensions": [
+        8.908,
+        8.908,
+        16.615
+      ],
+      "triangles": 144,
+      "output": "roblox/model/lowpoly_trees/pine_tree_008.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_008_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_008.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/pine_tree_009",
+      "name": "pine_tree_009",
+      "display_name": "云杉 绿 矮",
+      "keywords": [
+        "树",
+        "针叶树",
+        "松树",
+        "杉树",
+        "森林",
+        "云杉",
+        "绿色",
+        "矮"
+      ],
+      "category": "Nature/Tree",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.052",
+      "dimensions": [
+        7.041,
+        7.206,
+        19.932
+      ],
+      "triangles": 752,
+      "output": "roblox/model/lowpoly_trees/pine_tree_009.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/pine_tree_009_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/pine_tree_009.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/log_002",
+      "name": "log_002",
+      "display_name": "原木 细长",
+      "keywords": [
+        "原木",
+        "木头",
+        "树干",
+        "倒木",
+        "细长"
+      ],
+      "category": "Nature/Wood",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.053",
+      "dimensions": [
+        17.053,
+        2.508,
+        2.236
+      ],
+      "triangles": 80,
+      "output": "roblox/model/lowpoly_trees/log_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/log_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/log_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/grass_001",
+      "name": "grass_001",
+      "display_name": "草丛 01",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "地面"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.054",
+      "dimensions": [
+        1.187,
+        1.188,
+        2.898
+      ],
+      "triangles": 150,
+      "output": "roblox/model/lowpoly_trees/grass_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/grass_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/grass_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/grass_002",
+      "name": "grass_002",
+      "display_name": "草丛 02",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "地面"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.055",
+      "dimensions": [
+        1.187,
+        1.188,
+        1.783
+      ],
+      "triangles": 150,
+      "output": "roblox/model/lowpoly_trees/grass_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/grass_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/grass_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/grass_003",
+      "name": "grass_003",
+      "display_name": "草丛 03",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "地面"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.056",
+      "dimensions": [
+        1.187,
+        1.188,
+        1.783
+      ],
+      "triangles": 150,
+      "output": "roblox/model/lowpoly_trees/grass_003.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/grass_003_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/grass_003.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/grass_004",
+      "name": "grass_004",
+      "display_name": "草丛 04",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "地面"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.057",
+      "dimensions": [
+        1.187,
+        1.188,
+        2.898
+      ],
+      "triangles": 150,
+      "output": "roblox/model/lowpoly_trees/grass_004.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/grass_004_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/grass_004.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_white_cup_001",
+      "name": "flower_white_cup_001",
+      "display_name": "白色杯形花 01",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "白色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.058",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_white_cup_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_white_cup_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_white_cup_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_red_cup",
+      "name": "flower_red_cup",
+      "display_name": "红色杯形花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "红色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.059",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_red_cup.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_red_cup_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_red_cup.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_purple_cup_001",
+      "name": "flower_purple_cup_001",
+      "display_name": "紫色杯形花 01",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "紫色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.060",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_purple_cup_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_purple_cup_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_purple_cup_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_teal_cup_001",
+      "name": "flower_teal_cup_001",
+      "display_name": "青色杯形花 01",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "青色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.061",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_teal_cup_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_teal_cup_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_teal_cup_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_white_cup_002",
+      "name": "flower_white_cup_002",
+      "display_name": "白色杯形花 02",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "白色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.062",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_white_cup_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_white_cup_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_white_cup_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_blue_cup",
+      "name": "flower_blue_cup",
+      "display_name": "蓝色杯形花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "蓝色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.063",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_blue_cup.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_blue_cup_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_blue_cup.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_yellow_cup_001",
+      "name": "flower_yellow_cup_001",
+      "display_name": "淡黄杯形花 01",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "淡黄",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.064",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_yellow_cup_001.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_yellow_cup_001_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_yellow_cup_001.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_crimson_cup",
+      "name": "flower_crimson_cup",
+      "display_name": "深红杯形花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "红色",
+        "深红",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.065",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_crimson_cup.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_crimson_cup_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_crimson_cup.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_purple_cup_002",
+      "name": "flower_purple_cup_002",
+      "display_name": "紫色杯形花 02",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "紫色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.066",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_purple_cup_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_purple_cup_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_purple_cup_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_pink_cup",
+      "name": "flower_pink_cup",
+      "display_name": "粉白杯形花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "粉色",
+        "粉白",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.067",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_pink_cup.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_pink_cup_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_pink_cup.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_white_cup_003",
+      "name": "flower_white_cup_003",
+      "display_name": "白色杯形花 03",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "白色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.068",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_white_cup_003.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_white_cup_003_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_white_cup_003.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_lightblue_cup",
+      "name": "flower_lightblue_cup",
+      "display_name": "浅蓝杯形花",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "浅蓝",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.069",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_lightblue_cup.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_lightblue_cup_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_lightblue_cup.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_white_cup_004",
+      "name": "flower_white_cup_004",
+      "display_name": "白色杯形花 04",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "白色",
+        "灰白",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.070",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_white_cup_004.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_white_cup_004_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_white_cup_004.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_teal_cup_002",
+      "name": "flower_teal_cup_002",
+      "display_name": "青色杯形花 02",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "青色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.071",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_teal_cup_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_teal_cup_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_teal_cup_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_yellow_cup_002",
+      "name": "flower_yellow_cup_002",
+      "display_name": "淡黄杯形花 02",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "淡黄",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.072",
+      "dimensions": [
+        0.68,
+        0.62,
+        0.806
+      ],
+      "triangles": 37,
+      "output": "roblox/model/lowpoly_trees/flower_yellow_cup_002.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_yellow_cup_002_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_yellow_cup_002.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/grass_005",
+      "name": "grass_005",
+      "display_name": "草丛 05",
+      "keywords": [
+        "草",
+        "草丛",
+        "杂草",
+        "植物",
+        "茂密"
+      ],
+      "category": "Nature/Grass",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.073",
+      "dimensions": [
+        2.265,
+        2.337,
+        3.389
+      ],
+      "triangles": 243,
+      "output": "roblox/model/lowpoly_trees/grass_005.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/grass_005_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/grass_005.png"
+    },
+    {
+      "asset_id": "lowpoly_trees/flower_white_cup_005",
+      "name": "flower_white_cup_005",
+      "display_name": "白色杯形花 05",
+      "keywords": [
+        "花",
+        "花朵",
+        "植物",
+        "小花",
+        "装饰",
+        "白色",
+        "杯形"
+      ],
+      "category": "Nature/Flower",
+      "source": "source/model/C1871_Blend_S060/Blend_C1871/Blend_S060.blend#tree.074",
+      "dimensions": [
+        0.784,
+        0.763,
+        0.84
+      ],
+      "triangles": 99,
+      "output": "roblox/model/lowpoly_trees/flower_white_cup_005.fbx",
+      "output_vc": "roblox/model/lowpoly_trees/flower_white_cup_005_vc.fbx",
+      "preview": "resource/model/lowpoly_trees/previews/flower_white_cup_005.png"
+    }
+  ]
+}

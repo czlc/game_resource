@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>十种风格界面整理</title><style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:30px;line-height:1.3;margin:0 0 16px}h2{font-size:22px;margin:28px 0 10px}h3{font-size:18px;margin:22px 0 8px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{background:#f3f6f1}ul,ol{padding-left:24px}li{margin:6px 0}.back{display:inline-block;margin-bottom:14px;font-size:14px}@media(max-width:680px){main{padding:20px 16px}article{padding:20px}th,td{padding:8px;font-size:14px}}</style></head><body><main><a class="back" href="../../../conventions.html">资源整理规范</a> · <a class="back" href="../../../index.html">使用手册</a><article><h1>十种风格游戏界面 / gui_bundle</h1>
+<p>输入为 <code>source/icon/Unity GUI Bundle 10 Styles 2.0.2/2.0.2/</code> 中的十个完整 <code>.unitypackage</code>。输出包含独立界面图片及其使用参数：按钮、边框、弹窗、进度条、符号、物品、装饰、背景和示例角色图。</p>
+<h2>运行</h2><p>Python 3.10 或以上，Pillow 12.2.0、PyYAML（需带 LibYAML 的 CSafeLoader）。从库根目录执行：</p>
+<pre>python tools/icon/parsers/gui_bundle.py
+# 重新构建到工作目录并比较稳定 ID 与输出，不发布：
+python tools/icon/parsers/gui_bundle.py --check</pre>
+<p>第一次读取会逐包校验压缩数据并缓存源 PNG 与 Unity 元数据；之后用整包和逐文件 SHA-256 核对缓存，源变化或缓存损坏时重新读取。工作目录可删除，不是构建依赖。所有必需输入来自 source 和解析器配置。</p>
+<h2>当前状态与试导出范围</h2><p>导出图片已删除，保留解析器和原来的试用清单：每个风格 20 张，共 200 张。<code>include</code> 记录所选源条目，<code>names</code> 保留原资产 ID。默认运行只重新生成这 200 张；生成前浏览页不列出这些资源。</p><h2>收录与分类</h2><ul>
+<li>十种风格全部保留：蓝天、休闲奇幻、单色圆润、简约圆润、石质、童趣黄色、休闲游戏、奇幻角色扮演、简约休闲、生存简洁。不同风格、颜色、状态、阴影版本按独立条目识别；试导出仅处理 include 清单中的代表样本。</li>
+<li>只合并本包明确标记的图标分辨率目录，同一逻辑条目选择实际像素最多的一张。保留来源候选记录；不按相似外观合并不同图形，不跨风格合并。</li>
+<li>读取 Sprite / Sprites 目录中的 PNG；Unity 多 Sprite 元数据按矩形拆分，以完整矩形保留透明留白。完全透明图片排除并记入 catalog 的 excluded。宣传预览、代码、材质、Unity Prefab、字体、嵌套示例包不转换为独立图像。</li>
+<li>按钮、旗帜、长条面板与背景保留原宽高比；输出 RGBA、sRGB，长边不超过 1024，只缩小、不放大，不人为删除不透明背景。不额外生成染色遮罩；原有白色界面组件照常保留。</li>
+<li>每件有中文名称、用途分类、颜色与形状关键词；命名与补词由词表和配置控制，禁止直接改生成目录。</li></ul>
+<h2>目录与查找</h2><table><tr><th>位置</th><th>内容</th></tr>
+<tr><td><code>resource/icon/gui_bundle/</code></td><td>标准化单件 PNG；previews/ 为缩略图，九宫格组件展示拉伸效果</td></tr>
+<tr><td><code>roblox/icon/gui_bundle/</code></td><td>生产 PNG，与中间资源单件文件一致</td></tr>
+<tr><td><code>catalog/gui_bundle.json</code></td><td>稳定 ID、来源、所有尺寸候选、主题、分类、转换参数和 Roblox 属性</td></tr>
+<tr><td><code>tools/icon/packs/gui_bundle.json</code></td><td>include 试用清单、names 映射及可补充的 labels、keywords</td></tr>
+<tr><td><code>tools/icon/parsers/gui_bundle_words.json</code></td><td>本包中文词表</td></tr></table>
+<p>在 <a href="../../../browse.html">浏览页</a> 选择 gui_bundle 和风格，再按按钮、边框、进度滑条等用途筛选。可以搜索多个词，例如“蓝天 按钮”“药水 绿色”。页面分批显示，点击“显示更多”继续浏览；PNG 链接下载生产文件，预览图只用于查看。</p>
+<h2>Roblox 图片与九宫格</h2><p>把选中的 PNG 复制到游戏工程 <code>core/res/assets/</code>，由游戏上传和登记图片 ID。本库不上传、不保存 Roblox ID，不在 roblox/ 放游戏脚本。</p>
+<p>普通图片使用 <code>ScaleType = Fit</code>。有九宫格边距的图片使用 <code>ScaleType = Slice</code>、<code>SliceScale = 1</code>，并把记录中的四个 SliceCenter 数值设置为 Rect 的左右上下一对坐标。浏览页可以“复制参数”；通用参数是 ImageColor3 白色、BackgroundTransparency 为 1。按实际界面需求使用 ImageLabel 或 ImageButton。</p>
+<p>坐标转换：Unity border 为左、下、右、上；输出 SliceCenter 为 <code>[左, 上, 宽−右, 高−下]</code>。缩小图片时同步缩放切片坐标。Unity Sprite rect 的左下原点转换为 PNG 左上原点后裁切；source_pivot 仍保留 Unity 原值，不能直接当 Roblox AnchorPoint。</p>
+<p>源包部分切片边距越界：相对边距按比例缩到图片尺寸以内，并保存 adjusted_border。源中心宽度或高度为零时，在切片接缝复制一列或一行像素，生成 1 像素拉伸中心，记录 inserted_center_seams。浏览缩略图用这些参数生成拉伸示意。原始 source 不修改，source_border 和 source_dimensions 始终保留原值。</p>
+<p>Roblox 属性含义参考 <a href="https://create.roblox.com/docs/reference/engine/classes/ImageLabel">官方 ImageLabel 文档</a>。拉伸预览是本地参考渲染；仍需在游戏的实际尺寸、切片缩放和透明背景下检查。这里交付图像组件，不复原 Unity 的 Prefab 布局、文字排版、点击事件、动画或粒子行为。</p>
+<h2>稳定 ID、更新与溯源</h2><p>资产 ID 如 <code>gui_bundle/ui_00001</code>。逻辑源条目由风格和去除明确分辨率层级后的图片路径构成，多 Sprite 图另加 Sprite 名；names 首次自动分配，新增接最大编号，旧名不改变、不回收。source_guid、包内路径和 source_variants 用于回查原件。</p>
+<p>source_packages 保存每个 unitypackage 的 SHA-256；每件保存 PNG、Unity 元数据和输出的 SHA-256、原始尺寸、裁切矩形、边距、修正及最终参数。源包或规则更新后整包重建，通过 git diff 检查变化；Git 暂存与提交由人手动执行。</p>
+<p>先生成至 <code>tools/work/gui_bundle/stage/</code>，回读检查每张图和索引后一次性发布。源包缺失、未知词条、切片数据错误等都会以非零状态退出，不覆盖正式结果。</p></article></main></body></html>

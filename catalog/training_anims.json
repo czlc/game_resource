@@ -1,0 +1,705 @@
+{
+  "pack": "training_anims",
+  "kind": "animation",
+  "title": "Training Animation Pack (R15)",
+  "source": "source/animation/r15/Training Pack.rbxm",
+  "tool": "tools/animation/parsers/training_anims.py",
+  "source_sha256": "1e1227c5a5e1687dbd093e80302583d35de266d43c4182bb6e4244a48e50c544",
+  "origin": {
+    "creator": "robloxanimations.com",
+    "platform": "BuiltByBit",
+    "resource_id": 112770,
+    "version": "v1.1",
+    "product_id": "training-animation-pack",
+    "manifest_sha256": "1e1227c5a5e1687dbd093e80302583d35de266d43c4182bb6e4244a48e50c544"
+  },
+  "license": "BuiltByBit resource EULA of resource 112770 (LICENSE-NOTICE.txt); the pack .README and https://robloxanimations.com/license: use inside your own Roblox experiences; do not resell, redistribute, reupload or repackage the RBXM or animations as an asset pack",
+  "usage": "把 roblox/animation/training_anims/ 中的 .rbxm 拖进 Studio 得到 KeyframeSequence，用动画编辑器打开或右键“保存到 Roblox”发布成动画后，在游戏里用 Animator:LoadAnimation 播放；只适用于 R15 角色。",
+  "processing": {
+    "format": "one .rbxm per KeyframeSequence named after its asset, written from the source rbxm by Lune; body keyframes unchanged",
+    "held": "held-item joints renamed to held slots and zeroed at their first keyframe (conventions.html §4.3); the source joint and the zeroed offset are in each asset's held",
+    "attributes": "all attributes on the sequences and their poses removed (author retargeting data)",
+    "left_out": "_WeaponBindings (held-item setup note), .README (readme script with the licence), RA_ProvenanceManifest (pack provenance record)",
+    "preview": "320x320 looping webp, 15 fps, default R15 body in Studio; held items are not shown"
+  },
+  "assets": [
+    {
+      "asset_id": "training_anims/barbell_squat_idle",
+      "name": "barbell_squat_idle",
+      "display_name": "杠铃深蹲·待机",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "杠铃",
+        "深蹲",
+        "举重",
+        "待机",
+        "力量",
+        "杠铃"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Barbell Squat Idle_KeyframeSequence",
+      "rig": "R15",
+      "length": 0.333,
+      "keyframes": 2,
+      "loop": true,
+      "priority": "Action",
+      "held": [
+        {
+          "animated": false,
+          "keyframes": 2,
+          "limb": "RightHand",
+          "slot": "RightHeld",
+          "source_joint": "Cylinder",
+          "zeroed_offset": [
+            0,
+            0.8501,
+            0.996
+          ],
+          "item": "杠铃"
+        }
+      ],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "需要手持物：杠铃（RightHeld）"
+      ],
+      "attributes_removed": 27,
+      "output": "roblox/animation/training_anims/barbell_squat_idle.rbxm",
+      "preview": "resource/animation/training_anims/previews/barbell_squat_idle.webp"
+    },
+    {
+      "asset_id": "training_anims/barbell_squat",
+      "name": "barbell_squat",
+      "display_name": "杠铃深蹲",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "杠铃",
+        "深蹲",
+        "举重",
+        "腿部",
+        "力量",
+        "杠铃"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Barbell Squat_KeyframeSequence",
+      "rig": "R15",
+      "length": 2.5,
+      "keyframes": 151,
+      "loop": false,
+      "priority": "Action",
+      "held": [
+        {
+          "animated": false,
+          "keyframes": 1,
+          "limb": "RightHand",
+          "slot": "RightHeld",
+          "source_joint": "Cylinder",
+          "zeroed_offset": [
+            0,
+            0.8501,
+            0.996
+          ],
+          "item": "杠铃"
+        }
+      ],
+      "root_motion": false,
+      "root_travel": 0.711,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "需要手持物：杠铃（RightHeld）"
+      ],
+      "attributes_removed": 21,
+      "output": "roblox/animation/training_anims/barbell_squat.rbxm",
+      "preview": "resource/animation/training_anims/previews/barbell_squat.webp"
+    },
+    {
+      "asset_id": "training_anims/bench_press_idle",
+      "name": "bench_press_idle",
+      "display_name": "卧推·待机",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "卧推",
+        "杠铃",
+        "举重",
+        "躺",
+        "待机",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Benchpress Idle_KeyframeSequence",
+      "rig": "R15",
+      "length": 0.5,
+      "keyframes": 31,
+      "loop": true,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/bench_press_idle.rbxm",
+      "preview": "resource/animation/training_anims/previews/bench_press_idle.webp"
+    },
+    {
+      "asset_id": "training_anims/bench_press",
+      "name": "bench_press",
+      "display_name": "卧推",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "卧推",
+        "杠铃",
+        "举重",
+        "躺",
+        "胸肌",
+        "力量",
+        "杠铃"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Benchpress_KeyframeSequence",
+      "rig": "R15",
+      "length": 3,
+      "keyframes": 181,
+      "loop": false,
+      "priority": "Action",
+      "held": [
+        {
+          "animated": false,
+          "keyframes": 1,
+          "limb": "RightHand",
+          "slot": "RightHeld",
+          "source_joint": "Cylinder",
+          "zeroed_offset": [
+            0,
+            0.8163,
+            1.0103
+          ],
+          "item": "杠铃"
+        }
+      ],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "需要手持物：杠铃（RightHeld）"
+      ],
+      "attributes_removed": 21,
+      "output": "roblox/animation/training_anims/bench_press.rbxm",
+      "preview": "resource/animation/training_anims/previews/bench_press.webp"
+    },
+    {
+      "asset_id": "training_anims/durability_training",
+      "name": "durability_training",
+      "display_name": "耐力训练姿势（倒立）",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "耐力",
+        "倒立",
+        "静止姿势",
+        "姿势"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Durability Training_KeyframeSequence",
+      "rig": "R15",
+      "length": 0,
+      "keyframes": 1,
+      "loop": true,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "单帧姿势"
+      ],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/durability_training.rbxm",
+      "preview": "resource/animation/training_anims/previews/durability_training.webp"
+    },
+    {
+      "asset_id": "training_anims/handstand_pushup",
+      "name": "handstand_pushup",
+      "display_name": "倒立俯卧撑",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "倒立",
+        "俯卧撑",
+        "手臂",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Handstand Pushup_KeyframeSequence",
+      "rig": "R15",
+      "length": 1.317,
+      "keyframes": 80,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0.655,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/handstand_pushup.rbxm",
+      "preview": "resource/animation/training_anims/previews/handstand_pushup.webp"
+    },
+    {
+      "asset_id": "training_anims/jumping_jacks",
+      "name": "jumping_jacks",
+      "display_name": "开合跳",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "开合跳",
+        "跳跃",
+        "热身",
+        "有氧"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Jumping Jacks_KeyframeSequence",
+      "rig": "R15",
+      "length": 0.85,
+      "keyframes": 52,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0.622,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/jumping_jacks.rbxm",
+      "preview": "resource/animation/training_anims/previews/jumping_jacks.webp"
+    },
+    {
+      "asset_id": "training_anims/jumping_rope",
+      "name": "jumping_rope",
+      "display_name": "跳绳",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "跳绳",
+        "跳跃",
+        "有氧",
+        "热身",
+        "跳绳左手柄",
+        "跳绳右手柄"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Jumping Rope_KeyframeSequence",
+      "rig": "R15",
+      "length": 0.45,
+      "keyframes": 28,
+      "loop": false,
+      "priority": "Action",
+      "held": [
+        {
+          "animated": true,
+          "keyframes": 8,
+          "limb": "LeftHand",
+          "slot": "LeftHeld",
+          "source_joint": "Left",
+          "zeroed_offset": [
+            0,
+            0.8501,
+            0
+          ],
+          "item": "跳绳左手柄"
+        },
+        {
+          "animated": true,
+          "keyframes": 8,
+          "limb": "RightHand",
+          "slot": "RightHeld",
+          "source_joint": "Right",
+          "zeroed_offset": [
+            0,
+            0.8501,
+            0
+          ],
+          "item": "跳绳右手柄"
+        }
+      ],
+      "root_motion": true,
+      "root_travel": 1.457,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "根部位移",
+        "需要手持物：跳绳左手柄（LeftHeld）、跳绳右手柄（RightHeld）"
+      ],
+      "attributes_removed": 111,
+      "output": "roblox/animation/training_anims/jumping_rope.rbxm",
+      "preview": "resource/animation/training_anims/previews/jumping_rope.webp"
+    },
+    {
+      "asset_id": "training_anims/one_hand_pushup",
+      "name": "one_hand_pushup",
+      "display_name": "单手俯卧撑",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "单手",
+        "俯卧撑",
+        "手臂",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/One Hand Pushups_KeyframeSequence",
+      "rig": "R15",
+      "length": 1.317,
+      "keyframes": 80,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0.356,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/one_hand_pushup.rbxm",
+      "preview": "resource/animation/training_anims/previews/one_hand_pushup.webp"
+    },
+    {
+      "asset_id": "training_anims/pullup_idle",
+      "name": "pullup_idle",
+      "display_name": "引体向上·待机",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "引体向上",
+        "单杠",
+        "悬挂",
+        "待机",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Pullup Idle_KeyframeSequence",
+      "rig": "R15",
+      "length": 0.5,
+      "keyframes": 31,
+      "loop": true,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/pullup_idle.rbxm",
+      "preview": "resource/animation/training_anims/previews/pullup_idle.webp"
+    },
+    {
+      "asset_id": "training_anims/pullup",
+      "name": "pullup",
+      "display_name": "引体向上",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "引体向上",
+        "单杠",
+        "悬挂",
+        "背部",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Pullup_KeyframeSequence",
+      "rig": "R15",
+      "length": 3,
+      "keyframes": 181,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": true,
+      "root_travel": 1.089,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "根部位移"
+      ],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/pullup.rbxm",
+      "preview": "resource/animation/training_anims/previews/pullup.webp"
+    },
+    {
+      "asset_id": "training_anims/pushup_hold",
+      "name": "pushup_hold",
+      "display_name": "俯卧撑姿势",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "俯卧撑",
+        "静止姿势",
+        "姿势",
+        "平板支撑"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Pushup Loop_KeyframeSequence",
+      "rig": "R15",
+      "length": 0,
+      "keyframes": 1,
+      "loop": true,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "单帧姿势"
+      ],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/pushup_hold.rbxm",
+      "preview": "resource/animation/training_anims/previews/pushup_hold.webp"
+    },
+    {
+      "asset_id": "training_anims/pushup",
+      "name": "pushup",
+      "display_name": "俯卧撑",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "俯卧撑",
+        "手臂",
+        "胸肌",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Pushup_KeyframeSequence",
+      "rig": "R15",
+      "length": 1.15,
+      "keyframes": 70,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0.623,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/pushup.rbxm",
+      "preview": "resource/animation/training_anims/previews/pushup.webp"
+    },
+    {
+      "asset_id": "training_anims/situp",
+      "name": "situp",
+      "display_name": "仰卧起坐",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "仰卧起坐",
+        "腹肌",
+        "躺",
+        "核心"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Situp_KeyframeSequence",
+      "rig": "R15",
+      "length": 1.15,
+      "keyframes": 70,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": true,
+      "root_travel": 1.292,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "根部位移"
+      ],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/situp.rbxm",
+      "preview": "resource/animation/training_anims/previews/situp.webp"
+    },
+    {
+      "asset_id": "training_anims/squat",
+      "name": "squat",
+      "display_name": "深蹲",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "深蹲",
+        "徒手",
+        "腿部",
+        "力量"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Squat_KeyframeSequence",
+      "rig": "R15",
+      "length": 1.317,
+      "keyframes": 80,
+      "loop": false,
+      "priority": "Action",
+      "held": [],
+      "root_motion": false,
+      "root_travel": 0.477,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [],
+      "attributes_removed": 15,
+      "output": "roblox/animation/training_anims/squat.rbxm",
+      "preview": "resource/animation/training_anims/previews/squat.webp"
+    },
+    {
+      "asset_id": "training_anims/weight_twist_idle",
+      "name": "weight_twist_idle",
+      "display_name": "负重转体·待机",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "负重",
+        "转体",
+        "腹肌",
+        "待机",
+        "核心",
+        "负重物"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Weight Twist Idle_KeyframeSequence",
+      "rig": "R15",
+      "length": 0.333,
+      "keyframes": 2,
+      "loop": true,
+      "priority": "Action",
+      "held": [
+        {
+          "animated": false,
+          "keyframes": 2,
+          "limb": "RightHand",
+          "slot": "RightHeld",
+          "source_joint": "Weight",
+          "zeroed_offset": [
+            0.006,
+            1.0741,
+            0.6983
+          ],
+          "item": "负重物"
+        }
+      ],
+      "root_motion": false,
+      "root_travel": 0,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "需要手持物：负重物（RightHeld）"
+      ],
+      "attributes_removed": 27,
+      "output": "roblox/animation/training_anims/weight_twist_idle.rbxm",
+      "preview": "resource/animation/training_anims/previews/weight_twist_idle.webp"
+    },
+    {
+      "asset_id": "training_anims/weight_twist",
+      "name": "weight_twist",
+      "display_name": "负重转体",
+      "keywords": [
+        "健身",
+        "训练",
+        "锻炼",
+        "运动",
+        "负重",
+        "转体",
+        "腹肌",
+        "核心",
+        "负重物"
+      ],
+      "category": "Animation/Training",
+      "source": "source/animation/r15/Training Pack.rbxm#Training Animation Pack (R15)/Weight Twist_KeyframeSequence",
+      "rig": "R15",
+      "length": 2.5,
+      "keyframes": 151,
+      "loop": false,
+      "priority": "Action",
+      "held": [
+        {
+          "animated": true,
+          "keyframes": 5,
+          "limb": "RightHand",
+          "slot": "RightHeld",
+          "source_joint": "Weight",
+          "zeroed_offset": [
+            0.006,
+            1.0741,
+            0.6983
+          ],
+          "item": "负重物"
+        }
+      ],
+      "root_motion": false,
+      "root_travel": 0.185,
+      "markers": [
+        "RA_WATERMARK"
+      ],
+      "notes": [
+        "需要手持物：负重物（RightHeld）"
+      ],
+      "attributes_removed": 45,
+      "output": "roblox/animation/training_anims/weight_twist.rbxm",
+      "preview": "resource/animation/training_anims/previews/weight_twist.webp"
+    }
+  ]
+}

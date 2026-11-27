@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>斧头（Axe Pack BBB） 导出脚本</title><style>body{margin:0;background:#f4f6f2;color:#18312e;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:900px;margin:auto;padding:40px 30px}code{background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}a{color:#176b51}</style></head><body><main><p><a href="../../../conventions.html">资源整理规范</a></p><h1>斧头（Axe Pack BBB） 导出脚本</h1>
+<p>源：<code>source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl</code>（Roblox place）。<code>Axe Pack/Axes/&lt;稀有度&gt;/</code> 下的 100 把斧子（普通、优秀、稀有、史诗、传说、秘密），每把是若干上好色的 MeshPart 组成的 Model；<code>Axe Pack/IconDisplays</code> 是每把斧子的 2D 图标展示牌，不导出。 网格存放在 Roblox 上，所以素材保持 Roblox 原生模型：每件导出一个 <code>.rbxm</code>，不转 FBX。</p>
+<h2>运行</h2><pre>python tools/model/parsers/axe_pack.py               # 全部导出并发布
+python tools/model/parsers/axe_pack.py --sample 8    # 试跑：均匀抽 8 件，只生成 stage
+python tools/model/parsers/axe_pack.py --pick a,b    # 试跑：只跑指定名字的几件
+python tools/model/parsers/axe_pack.py --stage-only  # 全部生成到 stage，不发布</pre>
+<ol><li>脚本把源 place 复制到 <code>tools/work/axe_pack/axe_pack.rbxl</code>（源文件从不打开、不保存），用 Lune（<code>~/bin/lune/lune.exe</code> 或环境变量 <code>LUNE</code>）直接从 place 文件写出每件的 <code>.rbxm</code> 并量出尺寸。</li>
+<li>预览要在 Studio 里拍：另开一个 Studio 窗口打开上面的副本，把脚本写出的 <code>tools/work/axe_pack/stager.luau</code> 贴进命令栏运行。Studio 视口要露在屏幕最前面。</li>
+<li>展示脚本先闪一下品红（脚本据此找到视口），然后逐件摆出模型和一个 5.719 stud 高的白色方块人；每件等网格和贴图下载完（<code>ContentProvider</code>）再在视口左边缘亮一个品红小条，Python 看到小条才截图。网格是第一次显示时才下载的，所以不能按固定节拍截图。</li></ol>
+<h2>输出（先生成到 <code>tools/work/axe_pack/stage/</code>，检查后一次性替换）</h2><ul><li><code>roblox/model/axe_pack/</code>：每件一个 <code>.rbxm</code>（原样的 Model）和 <code>readme.html</code>。</li><li><code>resource/model/axe_pack/</code>：<code>previews/</code> 和预览页 <code>index.html</code>。</li><li><code>catalog/axe_pack.json</code>：ID、中文名、关键词、分类、来源路径、尺寸（X / 深度 / 高度，stud）、部件数、输出和预览。</li></ul>
+<h2>处理规则</h2><ul><li>5 把秘密级斧子（090、092、095、099、100）在源文件里斧刃朝向与其余相反，导出和预览时都绕中心转 180°（脚本里的 <code>FLIP</code>），整包朝向一致。</li><li>尺寸是 Roblox stud，原样不缩放。名称、中文名和关键词写在脚本的映射表里（以模型在 place 中的路径为键），关键词含稀有度；place 里的模型有增减或改名时脚本会停止。素材名一经发布不再改变。</li></ul></main></body></html>

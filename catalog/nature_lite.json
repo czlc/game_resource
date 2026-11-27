@@ -1,0 +1,520 @@
+{
+  "pack": "nature_lite",
+  "kind": "model",
+  "title": "Low Poly Nature Pack Lite",
+  "source": "source/model/LowPolyNaturePackLite",
+  "tool": "tools/model/parsers/nature_lite.py",
+  "usage": "FBX 按 roblox/model/nature_lite/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/nature_lite/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/nature_lite/library.blend",
+  "processing": {
+    "scale": 2,
+    "axis": "FBX Y-up -> Blender Z-up, no extra rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "shared colormap.png, Closest"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "assets": [
+    {
+      "asset_id": "nature_lite/branch_001",
+      "name": "branch_001",
+      "display_name": "树枝",
+      "category": "Nature/Wood",
+      "source": "source/model/LowPolyNaturePackLite/models/branch01.fbx",
+      "dimensions": [
+        12.169,
+        7.754,
+        1.9
+      ],
+      "triangles": 536,
+      "output": "roblox/model/nature_lite/branch_001.fbx",
+      "output_vc": "roblox/model/nature_lite/branch_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/branch_001.png"
+    },
+    {
+      "asset_id": "nature_lite/berry_bush_blue",
+      "name": "berry_bush_blue",
+      "display_name": "蓝莓灌木",
+      "category": "Nature/Bush",
+      "source": "source/model/LowPolyNaturePackLite/models/bush_berries_blue.fbx",
+      "dimensions": [
+        8.758,
+        7.49,
+        5.692
+      ],
+      "triangles": 720,
+      "output": "roblox/model/nature_lite/berry_bush_blue.fbx",
+      "output_vc": "roblox/model/nature_lite/berry_bush_blue_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/berry_bush_blue.png"
+    },
+    {
+      "asset_id": "nature_lite/berry_bush_empty",
+      "name": "berry_bush_empty",
+      "display_name": "无果灌木",
+      "category": "Nature/Bush",
+      "source": "source/model/LowPolyNaturePackLite/models/bush_berries_empty.fbx",
+      "dimensions": [
+        8.758,
+        7.49,
+        5.692
+      ],
+      "triangles": 80,
+      "output": "roblox/model/nature_lite/berry_bush_empty.fbx",
+      "output_vc": "roblox/model/nature_lite/berry_bush_empty_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/berry_bush_empty.png"
+    },
+    {
+      "asset_id": "nature_lite/berry_bush_red",
+      "name": "berry_bush_red",
+      "display_name": "红莓灌木",
+      "category": "Nature/Bush",
+      "source": "source/model/LowPolyNaturePackLite/models/bush_berries_red.fbx",
+      "dimensions": [
+        8.758,
+        7.49,
+        5.692
+      ],
+      "triangles": 720,
+      "output": "roblox/model/nature_lite/berry_bush_red.fbx",
+      "output_vc": "roblox/model/nature_lite/berry_bush_red_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/berry_bush_red.png"
+    },
+    {
+      "asset_id": "nature_lite/dead_tree_001",
+      "name": "dead_tree_001",
+      "display_name": "枯树 01",
+      "category": "Nature/Tree",
+      "source": "source/model/LowPolyNaturePackLite/models/dead_tree.fbx",
+      "dimensions": [
+        13.922,
+        11.059,
+        20.474
+      ],
+      "triangles": 1560,
+      "output": "roblox/model/nature_lite/dead_tree_001.fbx",
+      "output_vc": "roblox/model/nature_lite/dead_tree_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/dead_tree_001.png"
+    },
+    {
+      "asset_id": "nature_lite/wood_fence_001",
+      "name": "wood_fence_001",
+      "display_name": "木栅栏",
+      "category": "Prop/Fence",
+      "source": "source/model/LowPolyNaturePackLite/models/fence.fbx",
+      "dimensions": [
+        11.997,
+        1.33,
+        6.12
+      ],
+      "triangles": 174,
+      "output": "roblox/model/nature_lite/wood_fence_001.fbx",
+      "output_vc": "roblox/model/nature_lite/wood_fence_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/wood_fence_001.png"
+    },
+    {
+      "asset_id": "nature_lite/flower_orange",
+      "name": "flower_orange",
+      "display_name": "橙花",
+      "category": "Nature/Flower",
+      "source": "source/model/LowPolyNaturePackLite/models/flower02_orange.fbx",
+      "dimensions": [
+        3.063,
+        1.73,
+        3.891
+      ],
+      "triangles": 428,
+      "output": "roblox/model/nature_lite/flower_orange.fbx",
+      "output_vc": "roblox/model/nature_lite/flower_orange_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/flower_orange.png"
+    },
+    {
+      "asset_id": "nature_lite/flower_pink",
+      "name": "flower_pink",
+      "display_name": "粉花",
+      "category": "Nature/Flower",
+      "source": "source/model/LowPolyNaturePackLite/models/flower02_pink.fbx",
+      "dimensions": [
+        3.063,
+        1.73,
+        3.891
+      ],
+      "triangles": 428,
+      "output": "roblox/model/nature_lite/flower_pink.fbx",
+      "output_vc": "roblox/model/nature_lite/flower_pink_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/flower_pink.png"
+    },
+    {
+      "asset_id": "nature_lite/flower_yellow",
+      "name": "flower_yellow",
+      "display_name": "黄花",
+      "category": "Nature/Flower",
+      "source": "source/model/LowPolyNaturePackLite/models/flower02_yellow.fbx",
+      "dimensions": [
+        3.063,
+        1.73,
+        3.891
+      ],
+      "triangles": 428,
+      "output": "roblox/model/nature_lite/flower_yellow.fbx",
+      "output_vc": "roblox/model/nature_lite/flower_yellow_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/flower_yellow.png"
+    },
+    {
+      "asset_id": "nature_lite/grass_001",
+      "name": "grass_001",
+      "display_name": "草丛 01",
+      "category": "Nature/Grass",
+      "source": "source/model/LowPolyNaturePackLite/models/grass01.fbx",
+      "dimensions": [
+        3.113,
+        2.827,
+        5.448
+      ],
+      "triangles": 126,
+      "output": "roblox/model/nature_lite/grass_001.fbx",
+      "output_vc": "roblox/model/nature_lite/grass_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/grass_001.png"
+    },
+    {
+      "asset_id": "nature_lite/grass_002",
+      "name": "grass_002",
+      "display_name": "草丛 02",
+      "category": "Nature/Grass",
+      "source": "source/model/LowPolyNaturePackLite/models/grass03.fbx",
+      "dimensions": [
+        1.487,
+        1.912,
+        4.056
+      ],
+      "triangles": 16,
+      "output": "roblox/model/nature_lite/grass_002.fbx",
+      "output_vc": "roblox/model/nature_lite/grass_002_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/grass_002.png"
+    },
+    {
+      "asset_id": "nature_lite/grass_patch_001",
+      "name": "grass_patch_001",
+      "display_name": "成片草丛",
+      "category": "Nature/Grass",
+      "source": "source/model/LowPolyNaturePackLite/models/grass_array01.fbx",
+      "dimensions": [
+        6.492,
+        5.458,
+        5.935
+      ],
+      "triangles": 1840,
+      "output": "roblox/model/nature_lite/grass_patch_001.fbx",
+      "output_vc": "roblox/model/nature_lite/grass_patch_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/grass_patch_001.png"
+    },
+    {
+      "asset_id": "nature_lite/wide_mushroom_brown",
+      "name": "wide_mushroom_brown",
+      "display_name": "宽帽棕蘑菇",
+      "category": "Nature/Mushroom",
+      "source": "source/model/LowPolyNaturePackLite/models/hat_mushroom_brown.fbx",
+      "dimensions": [
+        2.979,
+        3.133,
+        3.297
+      ],
+      "triangles": 128,
+      "output": "roblox/model/nature_lite/wide_mushroom_brown.fbx",
+      "output_vc": "roblox/model/nature_lite/wide_mushroom_brown_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/wide_mushroom_brown.png"
+    },
+    {
+      "asset_id": "nature_lite/wide_mushroom_red",
+      "name": "wide_mushroom_red",
+      "display_name": "宽帽红蘑菇",
+      "category": "Nature/Mushroom",
+      "source": "source/model/LowPolyNaturePackLite/models/hat_mushroom_red.fbx",
+      "dimensions": [
+        2.979,
+        3.133,
+        3.297
+      ],
+      "triangles": 128,
+      "output": "roblox/model/nature_lite/wide_mushroom_red.fbx",
+      "output_vc": "roblox/model/nature_lite/wide_mushroom_red_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/wide_mushroom_red.png"
+    },
+    {
+      "asset_id": "nature_lite/hills_001",
+      "name": "hills_001",
+      "display_name": "丘陵 01",
+      "category": "Nature/Terrain",
+      "source": "source/model/LowPolyNaturePackLite/models/hills01.fbx",
+      "dimensions": [
+        40.0,
+        40.0,
+        6.207
+      ],
+      "triangles": 454,
+      "output": "roblox/model/nature_lite/hills_001.fbx",
+      "output_vc": "roblox/model/nature_lite/hills_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/hills_001.png"
+    },
+    {
+      "asset_id": "nature_lite/hills_002",
+      "name": "hills_002",
+      "display_name": "丘陵 02",
+      "category": "Nature/Terrain",
+      "source": "source/model/LowPolyNaturePackLite/models/hills02.fbx",
+      "dimensions": [
+        40.0,
+        40.0,
+        3.647
+      ],
+      "triangles": 708,
+      "output": "roblox/model/nature_lite/hills_002.fbx",
+      "output_vc": "roblox/model/nature_lite/hills_002_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/hills_002.png"
+    },
+    {
+      "asset_id": "nature_lite/log_001",
+      "name": "log_001",
+      "display_name": "原木",
+      "category": "Nature/Wood",
+      "source": "source/model/LowPolyNaturePackLite/models/log.fbx",
+      "dimensions": [
+        9.657,
+        5.783,
+        2.768
+      ],
+      "triangles": 674,
+      "output": "roblox/model/nature_lite/log_001.fbx",
+      "output_vc": "roblox/model/nature_lite/log_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/log_001.png"
+    },
+    {
+      "asset_id": "nature_lite/mountain_001",
+      "name": "mountain_001",
+      "display_name": "山体",
+      "category": "Nature/Terrain",
+      "source": "source/model/LowPolyNaturePackLite/models/mountain01.fbx",
+      "dimensions": [
+        200.0,
+        200.0,
+        63.142
+      ],
+      "triangles": 1742,
+      "output": "roblox/model/nature_lite/mountain_001.fbx",
+      "output_vc": "roblox/model/nature_lite/mountain_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/mountain_001.png"
+    },
+    {
+      "asset_id": "nature_lite/mushroom_brown",
+      "name": "mushroom_brown",
+      "display_name": "棕蘑菇",
+      "category": "Nature/Mushroom",
+      "source": "source/model/LowPolyNaturePackLite/models/mushrooom01_brown.fbx",
+      "dimensions": [
+        2.369,
+        2.491,
+        2.916
+      ],
+      "triangles": 124,
+      "output": "roblox/model/nature_lite/mushroom_brown.fbx",
+      "output_vc": "roblox/model/nature_lite/mushroom_brown_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/mushroom_brown.png"
+    },
+    {
+      "asset_id": "nature_lite/mushroom_red",
+      "name": "mushroom_red",
+      "display_name": "红蘑菇",
+      "category": "Nature/Mushroom",
+      "source": "source/model/LowPolyNaturePackLite/models/mushrooom01_red.fbx",
+      "dimensions": [
+        2.369,
+        2.491,
+        2.916
+      ],
+      "triangles": 124,
+      "output": "roblox/model/nature_lite/mushroom_red.fbx",
+      "output_vc": "roblox/model/nature_lite/mushroom_red_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/mushroom_red.png"
+    },
+    {
+      "asset_id": "nature_lite/pine_tree_001",
+      "name": "pine_tree_001",
+      "display_name": "松树",
+      "category": "Nature/Tree",
+      "source": "source/model/LowPolyNaturePackLite/models/pine01.fbx",
+      "dimensions": [
+        8.352,
+        7.48,
+        20.829
+      ],
+      "triangles": 436,
+      "output": "roblox/model/nature_lite/pine_tree_001.fbx",
+      "output_vc": "roblox/model/nature_lite/pine_tree_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/pine_tree_001.png"
+    },
+    {
+      "asset_id": "nature_lite/plant_001",
+      "name": "plant_001",
+      "display_name": "植物",
+      "category": "Nature/Plant",
+      "source": "source/model/LowPolyNaturePackLite/models/plant02.fbx",
+      "dimensions": [
+        4.6,
+        6.559,
+        6.059
+      ],
+      "triangles": 1962,
+      "output": "roblox/model/nature_lite/plant_001.fbx",
+      "output_vc": "roblox/model/nature_lite/plant_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/plant_001.png"
+    },
+    {
+      "asset_id": "nature_lite/rock_001",
+      "name": "rock_001",
+      "display_name": "岩石 01",
+      "category": "Nature/Rock",
+      "source": "source/model/LowPolyNaturePackLite/models/rock.fbx",
+      "dimensions": [
+        8.017,
+        7.3,
+        3.149
+      ],
+      "triangles": 216,
+      "output": "roblox/model/nature_lite/rock_001.fbx",
+      "output_vc": "roblox/model/nature_lite/rock_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/rock_001.png"
+    },
+    {
+      "asset_id": "nature_lite/rock_002",
+      "name": "rock_002",
+      "display_name": "岩石 02",
+      "category": "Nature/Rock",
+      "source": "source/model/LowPolyNaturePackLite/models/rock_big01.fbx",
+      "dimensions": [
+        8.024,
+        8.774,
+        5.855
+      ],
+      "triangles": 300,
+      "output": "roblox/model/nature_lite/rock_002.fbx",
+      "output_vc": "roblox/model/nature_lite/rock_002_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/rock_002.png"
+    },
+    {
+      "asset_id": "nature_lite/bush_001",
+      "name": "bush_001",
+      "display_name": "灌木",
+      "category": "Nature/Bush",
+      "source": "source/model/LowPolyNaturePackLite/models/simple_bush.fbx",
+      "dimensions": [
+        6.444,
+        7.049,
+        5.292
+      ],
+      "triangles": 80,
+      "output": "roblox/model/nature_lite/bush_001.fbx",
+      "output_vc": "roblox/model/nature_lite/bush_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/bush_001.png"
+    },
+    {
+      "asset_id": "nature_lite/stone_001",
+      "name": "stone_001",
+      "display_name": "石块",
+      "category": "Nature/Rock",
+      "source": "source/model/LowPolyNaturePackLite/models/stone01.fbx",
+      "dimensions": [
+        3.236,
+        3.442,
+        4.042
+      ],
+      "triangles": 56,
+      "output": "roblox/model/nature_lite/stone_001.fbx",
+      "output_vc": "roblox/model/nature_lite/stone_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/stone_001.png"
+    },
+    {
+      "asset_id": "nature_lite/tent_blue",
+      "name": "tent_blue",
+      "display_name": "蓝帐篷",
+      "category": "Prop/Camping",
+      "source": "source/model/LowPolyNaturePackLite/models/tent_blue.fbx",
+      "dimensions": [
+        12.936,
+        13.877,
+        9.087
+      ],
+      "triangles": 1078,
+      "output": "roblox/model/nature_lite/tent_blue.fbx",
+      "output_vc": "roblox/model/nature_lite/tent_blue_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/tent_blue.png"
+    },
+    {
+      "asset_id": "nature_lite/tent_red",
+      "name": "tent_red",
+      "display_name": "红帐篷",
+      "category": "Prop/Camping",
+      "source": "source/model/LowPolyNaturePackLite/models/tent_red.fbx",
+      "dimensions": [
+        12.936,
+        13.877,
+        9.087
+      ],
+      "triangles": 1078,
+      "output": "roblox/model/nature_lite/tent_red.fbx",
+      "output_vc": "roblox/model/nature_lite/tent_red_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/tent_red.png"
+    },
+    {
+      "asset_id": "nature_lite/ground_tile_001",
+      "name": "ground_tile_001",
+      "display_name": "平面地块",
+      "category": "Nature/Terrain",
+      "source": "source/model/LowPolyNaturePackLite/models/tile_flat.fbx",
+      "dimensions": [
+        40.0,
+        40.0,
+        0.0
+      ],
+      "triangles": 2,
+      "output": "roblox/model/nature_lite/ground_tile_001.fbx",
+      "output_vc": "roblox/model/nature_lite/ground_tile_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/ground_tile_001.png"
+    },
+    {
+      "asset_id": "nature_lite/leaf_tree_001",
+      "name": "leaf_tree_001",
+      "display_name": "阔叶树",
+      "category": "Nature/Tree",
+      "source": "source/model/LowPolyNaturePackLite/models/tree01.fbx",
+      "dimensions": [
+        11.321,
+        9.567,
+        16.858
+      ],
+      "triangles": 966,
+      "output": "roblox/model/nature_lite/leaf_tree_001.fbx",
+      "output_vc": "roblox/model/nature_lite/leaf_tree_001_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/leaf_tree_001.png"
+    },
+    {
+      "asset_id": "nature_lite/dead_tree_002",
+      "name": "dead_tree_002",
+      "display_name": "枯树 02",
+      "category": "Nature/Tree",
+      "source": "source/model/LowPolyNaturePackLite/models/tree_dead01.fbx",
+      "dimensions": [
+        4.932,
+        3.962,
+        14.471
+      ],
+      "triangles": 324,
+      "output": "roblox/model/nature_lite/dead_tree_002.fbx",
+      "output_vc": "roblox/model/nature_lite/dead_tree_002_vc.fbx",
+      "preview": "resource/model/nature_lite/previews/dead_tree_002.png"
+    }
+  ]
+}

@@ -1,0 +1,2528 @@
+{
+  "pack": "wooden_fence",
+  "kind": "model",
+  "title": "Wooden Fence Kit",
+  "source": "source/model/栅栏",
+  "tool": "tools/model/parsers/wooden_fence.py",
+  "usage": "FBX 按 roblox/model/wooden_fence/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/wooden_fence/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/wooden_fence/library.blend",
+  "processing": {
+    "scale": 0.45,
+    "units": "whole pack x0.45: ordinary fences ~3.4 studs, gate arches ~9 studs",
+    "axis": "Blender source, Z-up, no rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "hand-painted wood atlas (jpg), embedded and beside the FBX; the _vc.fbx has one averaged colour per face"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/wooden_fence/wood_atlas.jpg"
+  ],
+  "assets": [
+    {
+      "asset_id": "wooden_fence/pointed_001",
+      "name": "pointed_001",
+      "display_name": "尖头木栅栏 01",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#001_0_1",
+      "dimensions": [
+        8.358,
+        1.11,
+        5.791
+      ],
+      "triangles": 136,
+      "output": "roblox/model/wooden_fence/pointed_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_002",
+      "name": "pointed_002",
+      "display_name": "尖头木栅栏 02",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#002_0_2",
+      "dimensions": [
+        8.329,
+        1.055,
+        4.135
+      ],
+      "triangles": 136,
+      "output": "roblox/model/wooden_fence/pointed_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_003",
+      "name": "pointed_003",
+      "display_name": "尖头木栅栏 03",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#003_0_3",
+      "dimensions": [
+        9.377,
+        1.342,
+        4.135
+      ],
+      "triangles": 68,
+      "output": "roblox/model/wooden_fence/pointed_003.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_003_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_003.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_004",
+      "name": "pointed_004",
+      "display_name": "尖头木栅栏 04",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#004_0_4",
+      "dimensions": [
+        9.247,
+        1.236,
+        4.135
+      ],
+      "triangles": 88,
+      "output": "roblox/model/wooden_fence/pointed_004.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_004_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_004.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_001",
+      "name": "rail_fence_001",
+      "display_name": "横杆木栅栏 01",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#005_0_5",
+      "dimensions": [
+        7.914,
+        1.25,
+        3.081
+      ],
+      "triangles": 60,
+      "output": "roblox/model/wooden_fence/rail_fence_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_002",
+      "name": "rail_fence_002",
+      "display_name": "横杆木栅栏 02",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#006_0_6",
+      "dimensions": [
+        8.222,
+        1.364,
+        3.081
+      ],
+      "triangles": 184,
+      "output": "roblox/model/wooden_fence/rail_fence_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_003",
+      "name": "rail_fence_003",
+      "display_name": "横杆木栅栏 03",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#007_0_7",
+      "dimensions": [
+        7.152,
+        0.952,
+        3.081
+      ],
+      "triangles": 76,
+      "output": "roblox/model/wooden_fence/rail_fence_003.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_003_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_003.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_004",
+      "name": "rail_fence_004",
+      "display_name": "横杆木栅栏 04",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#008_0_8",
+      "dimensions": [
+        7.976,
+        1.856,
+        3.081
+      ],
+      "triangles": 112,
+      "output": "roblox/model/wooden_fence/rail_fence_004.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_004_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_004.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_005",
+      "name": "rail_fence_005",
+      "display_name": "横杆木栅栏 05",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#009_0_9",
+      "dimensions": [
+        7.811,
+        1.619,
+        3.307
+      ],
+      "triangles": 160,
+      "output": "roblox/model/wooden_fence/rail_fence_005.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_005_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_005.png"
+    },
+    {
+      "asset_id": "wooden_fence/plank_wall_001",
+      "name": "plank_wall_001",
+      "display_name": "木板墙 01",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "木板",
+        "围墙"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#010_0_10",
+      "dimensions": [
+        4.971,
+        1.202,
+        3.888
+      ],
+      "triangles": 110,
+      "output": "roblox/model/wooden_fence/plank_wall_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/plank_wall_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/plank_wall_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_006",
+      "name": "rail_fence_006",
+      "display_name": "横杆木栅栏 06",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#011_0_11",
+      "dimensions": [
+        8.365,
+        1.083,
+        3.382
+      ],
+      "triangles": 112,
+      "output": "roblox/model/wooden_fence/rail_fence_006.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_006_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_006.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_007",
+      "name": "rail_fence_007",
+      "display_name": "横杆木栅栏 07",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#012_0_12",
+      "dimensions": [
+        8.643,
+        1.083,
+        3.382
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_007.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_007_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_007.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_008",
+      "name": "rail_fence_008",
+      "display_name": "横杆木栅栏 08",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#013_0_13",
+      "dimensions": [
+        7.976,
+        1.2,
+        3.382
+      ],
+      "triangles": 116,
+      "output": "roblox/model/wooden_fence/rail_fence_008.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_008_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_008.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_009",
+      "name": "rail_fence_009",
+      "display_name": "横杆木栅栏 09",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#014_0_14",
+      "dimensions": [
+        7.463,
+        1.31,
+        3.382
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_009.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_009_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_009.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_010",
+      "name": "rail_fence_010",
+      "display_name": "横杆木栅栏 10",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#015_0_15",
+      "dimensions": [
+        8.203,
+        1.46,
+        3.382
+      ],
+      "triangles": 100,
+      "output": "roblox/model/wooden_fence/rail_fence_010.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_010_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_010.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_011",
+      "name": "rail_fence_011",
+      "display_name": "横杆木栅栏 11",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#016_0_16",
+      "dimensions": [
+        7.976,
+        1.055,
+        3.294
+      ],
+      "triangles": 128,
+      "output": "roblox/model/wooden_fence/rail_fence_011.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_011_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_011.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_012",
+      "name": "rail_fence_012",
+      "display_name": "横杆木栅栏 12",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#017_0_17",
+      "dimensions": [
+        7.463,
+        1.359,
+        3.382
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_012.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_012_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_012.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_013",
+      "name": "rail_fence_013",
+      "display_name": "横杆木栅栏 13",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#018_0_18",
+      "dimensions": [
+        7.847,
+        1.12,
+        3.081
+      ],
+      "triangles": 60,
+      "output": "roblox/model/wooden_fence/rail_fence_013.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_013_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_013.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_014",
+      "name": "rail_fence_014",
+      "display_name": "横杆木栅栏 14",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#019_0_19",
+      "dimensions": [
+        7.328,
+        1.122,
+        3.081
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_014.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_014_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_014.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_015",
+      "name": "rail_fence_015",
+      "display_name": "横杆木栅栏 15",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#020_0_20",
+      "dimensions": [
+        6.367,
+        0.506,
+        3.586
+      ],
+      "triangles": 80,
+      "output": "roblox/model/wooden_fence/rail_fence_015.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_015_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_015.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_016",
+      "name": "rail_fence_016",
+      "display_name": "横杆木栅栏 16",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#021_0_21",
+      "dimensions": [
+        7.111,
+        0.506,
+        3.586
+      ],
+      "triangles": 80,
+      "output": "roblox/model/wooden_fence/rail_fence_016.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_016_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_016.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_017",
+      "name": "rail_fence_017",
+      "display_name": "横杆木栅栏 17",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#022_0_22",
+      "dimensions": [
+        8.421,
+        0.941,
+        3.168
+      ],
+      "triangles": 100,
+      "output": "roblox/model/wooden_fence/rail_fence_017.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_017_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_017.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_018",
+      "name": "rail_fence_018",
+      "display_name": "横杆木栅栏 18",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#023_0_23",
+      "dimensions": [
+        8.121,
+        0.506,
+        3.168
+      ],
+      "triangles": 60,
+      "output": "roblox/model/wooden_fence/rail_fence_018.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_018_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_018.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_019",
+      "name": "rail_fence_019",
+      "display_name": "横杆木栅栏 19",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#024_0_24",
+      "dimensions": [
+        7.999,
+        0.817,
+        3.168
+      ],
+      "triangles": 100,
+      "output": "roblox/model/wooden_fence/rail_fence_019.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_019_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_019.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_020",
+      "name": "rail_fence_020",
+      "display_name": "横杆木栅栏 20",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#025_0_25",
+      "dimensions": [
+        8.121,
+        0.567,
+        3.414
+      ],
+      "triangles": 112,
+      "output": "roblox/model/wooden_fence/rail_fence_020.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_020_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_020.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_005",
+      "name": "pointed_005",
+      "display_name": "尖头木栅栏 05",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#026_0_26",
+      "dimensions": [
+        8.318,
+        1.554,
+        9.109
+      ],
+      "triangles": 126,
+      "output": "roblox/model/wooden_fence/pointed_005.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_005_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_005.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_021",
+      "name": "rail_fence_021",
+      "display_name": "横杆木栅栏 21",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#027_0_27",
+      "dimensions": [
+        7.047,
+        1.83,
+        6.373
+      ],
+      "triangles": 128,
+      "output": "roblox/model/wooden_fence/rail_fence_021.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_021_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_021.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_022",
+      "name": "rail_fence_022",
+      "display_name": "横杆木栅栏 22",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#028_0_28",
+      "dimensions": [
+        7.047,
+        1.83,
+        6.373
+      ],
+      "triangles": 128,
+      "output": "roblox/model/wooden_fence/rail_fence_022.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_022_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_022.png"
+    },
+    {
+      "asset_id": "wooden_fence/gate_001",
+      "name": "gate_001",
+      "display_name": "木门 01",
+      "keywords": [
+        "木门",
+        "大门",
+        "栅栏门",
+        "院门",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#029_0_29",
+      "dimensions": [
+        5.015,
+        1.402,
+        5.284
+      ],
+      "triangles": 88,
+      "output": "roblox/model/wooden_fence/gate_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/gate_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/gate_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/gate_002",
+      "name": "gate_002",
+      "display_name": "木门 02",
+      "keywords": [
+        "木门",
+        "大门",
+        "栅栏门",
+        "院门",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#030_0_30",
+      "dimensions": [
+        5.122,
+        1.717,
+        5.417
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/gate_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/gate_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/gate_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/gate_003",
+      "name": "gate_003",
+      "display_name": "木门 03",
+      "keywords": [
+        "木门",
+        "大门",
+        "栅栏门",
+        "院门",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#031_0_31",
+      "dimensions": [
+        5.072,
+        1.593,
+        5.978
+      ],
+      "triangles": 98,
+      "output": "roblox/model/wooden_fence/gate_003.fbx",
+      "output_vc": "roblox/model/wooden_fence/gate_003_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/gate_003.png"
+    },
+    {
+      "asset_id": "wooden_fence/gate_004",
+      "name": "gate_004",
+      "display_name": "木门 04",
+      "keywords": [
+        "木门",
+        "大门",
+        "栅栏门",
+        "院门",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#032_0_32",
+      "dimensions": [
+        5.072,
+        1.593,
+        5.978
+      ],
+      "triangles": 98,
+      "output": "roblox/model/wooden_fence/gate_004.fbx",
+      "output_vc": "roblox/model/wooden_fence/gate_004_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/gate_004.png"
+    },
+    {
+      "asset_id": "wooden_fence/gate_005",
+      "name": "gate_005",
+      "display_name": "木门 05",
+      "keywords": [
+        "木门",
+        "大门",
+        "栅栏门",
+        "院门",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#033_0_33",
+      "dimensions": [
+        5.122,
+        1.717,
+        5.417
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/gate_005.fbx",
+      "output_vc": "roblox/model/wooden_fence/gate_005_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/gate_005.png"
+    },
+    {
+      "asset_id": "wooden_fence/gate_006",
+      "name": "gate_006",
+      "display_name": "木门 06",
+      "keywords": [
+        "木门",
+        "大门",
+        "栅栏门",
+        "院门",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#034_0_34",
+      "dimensions": [
+        5.015,
+        1.402,
+        5.284
+      ],
+      "triangles": 88,
+      "output": "roblox/model/wooden_fence/gate_006.fbx",
+      "output_vc": "roblox/model/wooden_fence/gate_006_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/gate_006.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_006",
+      "name": "pointed_006",
+      "display_name": "尖头木栅栏 06",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#035_0_35",
+      "dimensions": [
+        8.318,
+        1.554,
+        9.109
+      ],
+      "triangles": 126,
+      "output": "roblox/model/wooden_fence/pointed_006.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_006_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_006.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_007",
+      "name": "pointed_007",
+      "display_name": "尖头木栅栏 07",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#036_0_36",
+      "dimensions": [
+        8.318,
+        1.554,
+        9.109
+      ],
+      "triangles": 126,
+      "output": "roblox/model/wooden_fence/pointed_007.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_007_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_007.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_023",
+      "name": "rail_fence_023",
+      "display_name": "横杆木栅栏 23",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#037_0_37",
+      "dimensions": [
+        7.047,
+        1.83,
+        6.373
+      ],
+      "triangles": 128,
+      "output": "roblox/model/wooden_fence/rail_fence_023.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_023_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_023.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_024",
+      "name": "rail_fence_024",
+      "display_name": "横杆木栅栏 24",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#038_0_38",
+      "dimensions": [
+        7.047,
+        1.83,
+        6.373
+      ],
+      "triangles": 128,
+      "output": "roblox/model/wooden_fence/rail_fence_024.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_024_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_024.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_008",
+      "name": "pointed_008",
+      "display_name": "尖头木栅栏 08",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#039_0_39",
+      "dimensions": [
+        8.318,
+        1.554,
+        9.109
+      ],
+      "triangles": 126,
+      "output": "roblox/model/wooden_fence/pointed_008.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_008_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_008.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_009",
+      "name": "pointed_009",
+      "display_name": "尖头木栅栏 09",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#040_0_40",
+      "dimensions": [
+        8.286,
+        1.115,
+        5.791
+      ],
+      "triangles": 168,
+      "output": "roblox/model/wooden_fence/pointed_009.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_009_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_009.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_001",
+      "name": "post_001",
+      "display_name": "木桩 01",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#041_0_41",
+      "dimensions": [
+        1.58,
+        1.58,
+        5.455
+      ],
+      "triangles": 10,
+      "output": "roblox/model/wooden_fence/post_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/spike_barrier_001",
+      "name": "spike_barrier_001",
+      "display_name": "拒马 01",
+      "keywords": [
+        "拒马",
+        "路障",
+        "防御",
+        "尖桩",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#042_0_42",
+      "dimensions": [
+        6.744,
+        4.419,
+        4.558
+      ],
+      "triangles": 136,
+      "output": "roblox/model/wooden_fence/spike_barrier_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/spike_barrier_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/spike_barrier_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/spike_barrier_002",
+      "name": "spike_barrier_002",
+      "display_name": "拒马 02",
+      "keywords": [
+        "拒马",
+        "路障",
+        "防御",
+        "尖桩",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#043_0_43",
+      "dimensions": [
+        6.744,
+        4.419,
+        4.558
+      ],
+      "triangles": 136,
+      "output": "roblox/model/wooden_fence/spike_barrier_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/spike_barrier_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/spike_barrier_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_010",
+      "name": "pointed_010",
+      "display_name": "尖头木栅栏 10",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#044_0_44",
+      "dimensions": [
+        8.191,
+        1.274,
+        4.554
+      ],
+      "triangles": 160,
+      "output": "roblox/model/wooden_fence/pointed_010.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_010_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_010.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_025",
+      "name": "rail_fence_025",
+      "display_name": "横杆木栅栏 25",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#045_0_45",
+      "dimensions": [
+        6.367,
+        0.506,
+        3.586
+      ],
+      "triangles": 80,
+      "output": "roblox/model/wooden_fence/rail_fence_025.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_025_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_025.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_026",
+      "name": "rail_fence_026",
+      "display_name": "横杆木栅栏 26",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#046_0_46",
+      "dimensions": [
+        7.111,
+        0.506,
+        3.586
+      ],
+      "triangles": 80,
+      "output": "roblox/model/wooden_fence/rail_fence_026.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_026_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_026.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_027",
+      "name": "rail_fence_027",
+      "display_name": "横杆木栅栏 27",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#047_0_47",
+      "dimensions": [
+        8.121,
+        0.567,
+        3.414
+      ],
+      "triangles": 112,
+      "output": "roblox/model/wooden_fence/rail_fence_027.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_027_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_027.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_028",
+      "name": "rail_fence_028",
+      "display_name": "横杆木栅栏 28",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#048_0_48",
+      "dimensions": [
+        7.999,
+        0.817,
+        3.168
+      ],
+      "triangles": 100,
+      "output": "roblox/model/wooden_fence/rail_fence_028.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_028_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_028.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_029",
+      "name": "rail_fence_029",
+      "display_name": "横杆木栅栏 29",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#049_0_49",
+      "dimensions": [
+        8.121,
+        0.506,
+        3.168
+      ],
+      "triangles": 60,
+      "output": "roblox/model/wooden_fence/rail_fence_029.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_029_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_029.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_030",
+      "name": "rail_fence_030",
+      "display_name": "横杆木栅栏 30",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#050_0_50",
+      "dimensions": [
+        8.421,
+        0.941,
+        3.168
+      ],
+      "triangles": 100,
+      "output": "roblox/model/wooden_fence/rail_fence_030.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_030_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_030.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_011",
+      "name": "pointed_011",
+      "display_name": "尖头木栅栏 11",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#051_0_51",
+      "dimensions": [
+        8.191,
+        1.274,
+        4.554
+      ],
+      "triangles": 160,
+      "output": "roblox/model/wooden_fence/pointed_011.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_011_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_011.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_012",
+      "name": "pointed_012",
+      "display_name": "尖头木栅栏 12",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#052_0_52",
+      "dimensions": [
+        8.286,
+        1.41,
+        5.791
+      ],
+      "triangles": 168,
+      "output": "roblox/model/wooden_fence/pointed_012.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_012_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_012.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_013",
+      "name": "pointed_013",
+      "display_name": "尖头木栅栏 13",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#053_0_53",
+      "dimensions": [
+        8.358,
+        1.11,
+        5.791
+      ],
+      "triangles": 136,
+      "output": "roblox/model/wooden_fence/pointed_013.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_013_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_013.png"
+    },
+    {
+      "asset_id": "wooden_fence/palisade_001",
+      "name": "palisade_001",
+      "display_name": "尖木桩墙 01",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖桩",
+        "木桩墙",
+        "防御"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#054_0_54",
+      "dimensions": [
+        4.13,
+        1.055,
+        4.728
+      ],
+      "triangles": 96,
+      "output": "roblox/model/wooden_fence/palisade_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/palisade_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/palisade_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_014",
+      "name": "pointed_014",
+      "display_name": "尖头木栅栏 14",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#055_0_55",
+      "dimensions": [
+        8.329,
+        1.055,
+        4.135
+      ],
+      "triangles": 136,
+      "output": "roblox/model/wooden_fence/pointed_014.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_014_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_014.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_015",
+      "name": "pointed_015",
+      "display_name": "尖头木栅栏 15",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#056_0_56",
+      "dimensions": [
+        9.247,
+        1.236,
+        4.135
+      ],
+      "triangles": 88,
+      "output": "roblox/model/wooden_fence/pointed_015.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_015_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_015.png"
+    },
+    {
+      "asset_id": "wooden_fence/pointed_016",
+      "name": "pointed_016",
+      "display_name": "尖头木栅栏 16",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖头",
+        "尖桩"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#057_0_57",
+      "dimensions": [
+        9.377,
+        1.342,
+        4.135
+      ],
+      "triangles": 68,
+      "output": "roblox/model/wooden_fence/pointed_016.fbx",
+      "output_vc": "roblox/model/wooden_fence/pointed_016_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pointed_016.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_031",
+      "name": "rail_fence_031",
+      "display_name": "横杆木栅栏 31",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#058_0_58",
+      "dimensions": [
+        7.811,
+        1.619,
+        3.307
+      ],
+      "triangles": 192,
+      "output": "roblox/model/wooden_fence/rail_fence_031.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_031_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_031.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_032",
+      "name": "rail_fence_032",
+      "display_name": "横杆木栅栏 32",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#059_0_59",
+      "dimensions": [
+        7.976,
+        1.856,
+        3.081
+      ],
+      "triangles": 144,
+      "output": "roblox/model/wooden_fence/rail_fence_032.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_032_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_032.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_033",
+      "name": "rail_fence_033",
+      "display_name": "横杆木栅栏 33",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#060_0_60",
+      "dimensions": [
+        7.152,
+        0.952,
+        3.081
+      ],
+      "triangles": 76,
+      "output": "roblox/model/wooden_fence/rail_fence_033.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_033_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_033.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_034",
+      "name": "rail_fence_034",
+      "display_name": "横杆木栅栏 34",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#061_0_61",
+      "dimensions": [
+        8.222,
+        1.364,
+        3.081
+      ],
+      "triangles": 184,
+      "output": "roblox/model/wooden_fence/rail_fence_034.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_034_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_034.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_035",
+      "name": "rail_fence_035",
+      "display_name": "横杆木栅栏 35",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#062_0_62",
+      "dimensions": [
+        7.847,
+        1.12,
+        3.081
+      ],
+      "triangles": 60,
+      "output": "roblox/model/wooden_fence/rail_fence_035.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_035_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_035.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_036",
+      "name": "rail_fence_036",
+      "display_name": "横杆木栅栏 36",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#063_0_63",
+      "dimensions": [
+        7.914,
+        1.25,
+        3.081
+      ],
+      "triangles": 60,
+      "output": "roblox/model/wooden_fence/rail_fence_036.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_036_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_036.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_037",
+      "name": "rail_fence_037",
+      "display_name": "横杆木栅栏 37",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#064_0_64",
+      "dimensions": [
+        8.365,
+        1.083,
+        3.382
+      ],
+      "triangles": 112,
+      "output": "roblox/model/wooden_fence/rail_fence_037.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_037_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_037.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_038",
+      "name": "rail_fence_038",
+      "display_name": "横杆木栅栏 38",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#065_0_65",
+      "dimensions": [
+        7.976,
+        1.2,
+        3.382
+      ],
+      "triangles": 116,
+      "output": "roblox/model/wooden_fence/rail_fence_038.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_038_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_038.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_039",
+      "name": "rail_fence_039",
+      "display_name": "横杆木栅栏 39",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#066_0_66",
+      "dimensions": [
+        8.203,
+        1.46,
+        3.382
+      ],
+      "triangles": 100,
+      "output": "roblox/model/wooden_fence/rail_fence_039.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_039_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_039.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_040",
+      "name": "rail_fence_040",
+      "display_name": "横杆木栅栏 40",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#067_0_67",
+      "dimensions": [
+        7.976,
+        1.055,
+        3.294
+      ],
+      "triangles": 128,
+      "output": "roblox/model/wooden_fence/rail_fence_040.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_040_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_040.png"
+    },
+    {
+      "asset_id": "wooden_fence/plank_wall_002",
+      "name": "plank_wall_002",
+      "display_name": "木板墙 02",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "木板",
+        "围墙"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#068_0_68",
+      "dimensions": [
+        4.971,
+        1.202,
+        3.888
+      ],
+      "triangles": 110,
+      "output": "roblox/model/wooden_fence/plank_wall_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/plank_wall_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/plank_wall_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_041",
+      "name": "rail_fence_041",
+      "display_name": "横杆木栅栏 41",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#069_0_69",
+      "dimensions": [
+        8.643,
+        1.083,
+        3.382
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_041.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_041_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_041.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_042",
+      "name": "rail_fence_042",
+      "display_name": "横杆木栅栏 42",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#070_0_70",
+      "dimensions": [
+        7.463,
+        1.31,
+        3.382
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_042.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_042_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_042.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_043",
+      "name": "rail_fence_043",
+      "display_name": "横杆木栅栏 43",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#071_0_71",
+      "dimensions": [
+        7.463,
+        1.359,
+        3.382
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_043.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_043_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_043.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_002",
+      "name": "post_002",
+      "display_name": "木桩 02",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#072_0_72",
+      "dimensions": [
+        1.634,
+        0.842,
+        5.269
+      ],
+      "triangles": 10,
+      "output": "roblox/model/wooden_fence/post_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_fence_044",
+      "name": "rail_fence_044",
+      "display_name": "横杆木栅栏 44",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "横杆",
+        "栏杆"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#073_0_73",
+      "dimensions": [
+        7.328,
+        1.122,
+        3.081
+      ],
+      "triangles": 84,
+      "output": "roblox/model/wooden_fence/rail_fence_044.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_fence_044_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_fence_044.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_003",
+      "name": "post_003",
+      "display_name": "木桩 03",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#074_0_74",
+      "dimensions": [
+        1.732,
+        1.754,
+        5.478
+      ],
+      "triangles": 22,
+      "output": "roblox/model/wooden_fence/post_003.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_003_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_003.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_004",
+      "name": "post_004",
+      "display_name": "木桩 04",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#075_0_75",
+      "dimensions": [
+        1.754,
+        1.754,
+        6.878
+      ],
+      "triangles": 24,
+      "output": "roblox/model/wooden_fence/post_004.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_004_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_004.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_001",
+      "name": "rail_001",
+      "display_name": "横木 01",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#076_0_76",
+      "dimensions": [
+        13.269,
+        0.797,
+        1.646
+      ],
+      "triangles": 36,
+      "output": "roblox/model/wooden_fence/rail_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_002",
+      "name": "rail_002",
+      "display_name": "横木 02",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#077_0_77",
+      "dimensions": [
+        12.841,
+        1.09,
+        1.694
+      ],
+      "triangles": 76,
+      "output": "roblox/model/wooden_fence/rail_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_002.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_003",
+      "name": "rail_003",
+      "display_name": "横木 03",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#078_0_78",
+      "dimensions": [
+        13.265,
+        0.622,
+        1.806
+      ],
+      "triangles": 36,
+      "output": "roblox/model/wooden_fence/rail_003.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_003_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_003.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_004",
+      "name": "rail_004",
+      "display_name": "横木 04",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#079_0_79",
+      "dimensions": [
+        11.59,
+        0.693,
+        1.993
+      ],
+      "triangles": 36,
+      "output": "roblox/model/wooden_fence/rail_004.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_004_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_004.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_005",
+      "name": "rail_005",
+      "display_name": "横木 05",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#080_0_80",
+      "dimensions": [
+        12.841,
+        1.09,
+        1.08
+      ],
+      "triangles": 44,
+      "output": "roblox/model/wooden_fence/rail_005.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_005_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_005.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_006",
+      "name": "rail_006",
+      "display_name": "横木 06",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#081_0_81",
+      "dimensions": [
+        13.265,
+        0.622,
+        1.305
+      ],
+      "triangles": 20,
+      "output": "roblox/model/wooden_fence/rail_006.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_006_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_006.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_007",
+      "name": "rail_007",
+      "display_name": "横木 07",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#082_0_82",
+      "dimensions": [
+        11.59,
+        0.693,
+        1.453
+      ],
+      "triangles": 20,
+      "output": "roblox/model/wooden_fence/rail_007.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_007_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_007.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_008",
+      "name": "rail_008",
+      "display_name": "横木 08",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#083_0_83",
+      "dimensions": [
+        13.269,
+        0.797,
+        1.646
+      ],
+      "triangles": 36,
+      "output": "roblox/model/wooden_fence/rail_008.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_008_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_008.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_009",
+      "name": "rail_009",
+      "display_name": "横木 09",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#084_0_84",
+      "dimensions": [
+        13.265,
+        0.622,
+        1.806
+      ],
+      "triangles": 36,
+      "output": "roblox/model/wooden_fence/rail_009.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_009_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_009.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_010",
+      "name": "rail_010",
+      "display_name": "横木 10",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#085_0_85",
+      "dimensions": [
+        11.59,
+        0.693,
+        1.993
+      ],
+      "triangles": 36,
+      "output": "roblox/model/wooden_fence/rail_010.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_010_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_010.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_011",
+      "name": "rail_011",
+      "display_name": "横木 11",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#086_0_86",
+      "dimensions": [
+        13.265,
+        0.622,
+        1.305
+      ],
+      "triangles": 20,
+      "output": "roblox/model/wooden_fence/rail_011.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_011_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_011.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_012",
+      "name": "rail_012",
+      "display_name": "横木 12",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#087_0_87",
+      "dimensions": [
+        12.841,
+        1.09,
+        1.08
+      ],
+      "triangles": 44,
+      "output": "roblox/model/wooden_fence/rail_012.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_012_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_012.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_013",
+      "name": "rail_013",
+      "display_name": "横木 13",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#088_0_88",
+      "dimensions": [
+        13.265,
+        0.27,
+        0.631
+      ],
+      "triangles": 20,
+      "output": "roblox/model/wooden_fence/rail_013.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_013_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_013.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_005",
+      "name": "post_005",
+      "display_name": "木桩 05",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#089_0_89",
+      "dimensions": [
+        1.586,
+        0.841,
+        5.965
+      ],
+      "triangles": 10,
+      "output": "roblox/model/wooden_fence/post_005.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_005_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_005.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_006",
+      "name": "post_006",
+      "display_name": "木桩 06",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#090_0_90",
+      "dimensions": [
+        1.634,
+        0.842,
+        5.269
+      ],
+      "triangles": 10,
+      "output": "roblox/model/wooden_fence/post_006.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_006_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_006.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_007",
+      "name": "post_007",
+      "display_name": "木桩 07",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#091_0_91",
+      "dimensions": [
+        1.754,
+        1.754,
+        6.878
+      ],
+      "triangles": 24,
+      "output": "roblox/model/wooden_fence/post_007.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_007_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_007.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_008",
+      "name": "post_008",
+      "display_name": "木桩 08",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#092_0_92",
+      "dimensions": [
+        1.732,
+        1.754,
+        5.478
+      ],
+      "triangles": 22,
+      "output": "roblox/model/wooden_fence/post_008.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_008_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_008.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_009",
+      "name": "post_009",
+      "display_name": "木桩 09",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#093_0_93",
+      "dimensions": [
+        1.58,
+        1.58,
+        5.455
+      ],
+      "triangles": 10,
+      "output": "roblox/model/wooden_fence/post_009.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_009_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_009.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_014",
+      "name": "rail_014",
+      "display_name": "横木 14",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#094_0_94",
+      "dimensions": [
+        11.59,
+        0.693,
+        1.453
+      ],
+      "triangles": 20,
+      "output": "roblox/model/wooden_fence/rail_014.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_014_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_014.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_015",
+      "name": "rail_015",
+      "display_name": "横木 15",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#095_0_95",
+      "dimensions": [
+        12.841,
+        1.09,
+        1.694
+      ],
+      "triangles": 76,
+      "output": "roblox/model/wooden_fence/rail_015.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_015_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_015.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_cap_001",
+      "name": "post_cap_001",
+      "display_name": "柱顶盖板",
+      "keywords": [
+        "柱顶",
+        "盖板",
+        "栅栏零件",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#096_0_96",
+      "dimensions": [
+        1.884,
+        1.888,
+        0.767
+      ],
+      "triangles": 12,
+      "output": "roblox/model/wooden_fence/post_cap_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_cap_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_cap_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_base_001",
+      "name": "post_base_001",
+      "display_name": "柱座",
+      "keywords": [
+        "柱座",
+        "底座",
+        "栅栏零件",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#097_0_97",
+      "dimensions": [
+        2.551,
+        2.557,
+        0.767
+      ],
+      "triangles": 44,
+      "output": "roblox/model/wooden_fence/post_base_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_base_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_base_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/rail_016",
+      "name": "rail_016",
+      "display_name": "横木 16",
+      "keywords": [
+        "横木",
+        "木条",
+        "栏杆",
+        "木头",
+        "栅栏零件"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#098_0_98",
+      "dimensions": [
+        13.265,
+        0.27,
+        0.631
+      ],
+      "triangles": 20,
+      "output": "roblox/model/wooden_fence/rail_016.fbx",
+      "output_vc": "roblox/model/wooden_fence/rail_016_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/rail_016.png"
+    },
+    {
+      "asset_id": "wooden_fence/pyramid_cap_001",
+      "name": "pyramid_cap_001",
+      "display_name": "尖顶盖",
+      "keywords": [
+        "尖顶",
+        "柱顶",
+        "栅栏零件",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#099_0_99",
+      "dimensions": [
+        0.8,
+        0.8,
+        0.503
+      ],
+      "triangles": 4,
+      "output": "roblox/model/wooden_fence/pyramid_cap_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/pyramid_cap_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/pyramid_cap_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/nail_001",
+      "name": "nail_001",
+      "display_name": "铁钉",
+      "keywords": [
+        "铁钉",
+        "钉子",
+        "栅栏零件",
+        "金属"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#100_0_100",
+      "dimensions": [
+        0.685,
+        0.685,
+        1.992
+      ],
+      "triangles": 12,
+      "output": "roblox/model/wooden_fence/nail_001.fbx",
+      "output_vc": "roblox/model/wooden_fence/nail_001_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/nail_001.png"
+    },
+    {
+      "asset_id": "wooden_fence/post_010",
+      "name": "post_010",
+      "display_name": "木桩 10",
+      "keywords": [
+        "木桩",
+        "柱子",
+        "栅栏柱",
+        "木头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#101_0_101",
+      "dimensions": [
+        1.586,
+        0.841,
+        5.965
+      ],
+      "triangles": 10,
+      "output": "roblox/model/wooden_fence/post_010.fbx",
+      "output_vc": "roblox/model/wooden_fence/post_010_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/post_010.png"
+    },
+    {
+      "asset_id": "wooden_fence/palisade_002",
+      "name": "palisade_002",
+      "display_name": "尖木桩墙 02",
+      "keywords": [
+        "栅栏",
+        "篱笆",
+        "围栏",
+        "木头",
+        "尖桩",
+        "木桩墙",
+        "防御"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/栅栏/Wooden.blend#blender布的-免费下载",
+      "dimensions": [
+        4.13,
+        1.055,
+        4.728
+      ],
+      "triangles": 96,
+      "output": "roblox/model/wooden_fence/palisade_002.fbx",
+      "output_vc": "roblox/model/wooden_fence/palisade_002_vc.fbx",
+      "vc_note": "顶点色版没有纹理细节（木纹），每个面一种颜色；要木纹用贴图版",
+      "preview": "resource/model/wooden_fence/previews/palisade_002.png"
+    }
+  ]
+}

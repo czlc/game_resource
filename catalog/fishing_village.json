@@ -1,0 +1,357 @@
+{
+  "pack": "fishing_village",
+  "kind": "model",
+  "title": "Fishing Village Pack",
+  "source": "source/model/Fishing_Village_Pack",
+  "tool": "tools/model/parsers/fishing_village.py",
+  "usage": "FBX 按 roblox/model/fishing_village/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/fishing_village/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/fishing_village/library.blend",
+  "processing": {
+    "scale": 9.6,
+    "units": "whole pack x9.6 (same as medieval_village): the cabin fits the player",
+    "axis": "glTF Y-up -> Blender Z-up, no extra rotation",
+    "pivot": "bottom 1% support-band center",
+    "material": "source palettes, embedded and beside the FBX"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/fishing_village/colorpalette2.png",
+    "roblox/model/fishing_village/colorpalette.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "fishing_village/rowboat_001",
+      "name": "rowboat_001",
+      "display_name": "小划艇",
+      "keywords": [
+        "船",
+        "小船",
+        "划艇",
+        "木船",
+        "渔船",
+        "水上"
+      ],
+      "category": "Prop/Boat",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#boat",
+      "dimensions": [
+        11.869,
+        25.134,
+        6.575
+      ],
+      "triangles": 580,
+      "output": "roblox/model/fishing_village/rowboat_001.fbx",
+      "output_vc": "roblox/model/fishing_village/rowboat_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/rowboat_001.png"
+    },
+    {
+      "asset_id": "fishing_village/fishing_boat_001",
+      "name": "fishing_boat_001",
+      "display_name": "带篷渔船",
+      "keywords": [
+        "船",
+        "渔船",
+        "木船",
+        "篷",
+        "遮阳",
+        "水上",
+        "捕鱼"
+      ],
+      "category": "Prop/Boat",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#boat2",
+      "dimensions": [
+        18.521,
+        25.618,
+        11.91
+      ],
+      "triangles": 1260,
+      "output": "roblox/model/fishing_village/fishing_boat_001.fbx",
+      "output_vc": "roblox/model/fishing_village/fishing_boat_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/fishing_boat_001.png"
+    },
+    {
+      "asset_id": "fishing_village/fishing_boat_002",
+      "name": "fishing_boat_002",
+      "display_name": "双桨木船",
+      "keywords": [
+        "船",
+        "木船",
+        "划艇",
+        "船桨",
+        "水上",
+        "捕鱼"
+      ],
+      "category": "Prop/Boat",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#boat3",
+      "dimensions": [
+        16.873,
+        25.134,
+        13.51
+      ],
+      "triangles": 876,
+      "output": "roblox/model/fishing_village/fishing_boat_002.fbx",
+      "output_vc": "roblox/model/fishing_village/fishing_boat_002_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/fishing_boat_002.png"
+    },
+    {
+      "asset_id": "fishing_village/wood_fence_001",
+      "name": "wood_fence_001",
+      "display_name": "木栅栏",
+      "keywords": [
+        "栅栏",
+        "围栏",
+        "篱笆",
+        "木头",
+        "护栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fence",
+      "dimensions": [
+        11.293,
+        2.868,
+        5.794
+      ],
+      "triangles": 1174,
+      "output": "roblox/model/fishing_village/wood_fence_001.fbx",
+      "output_vc": "roblox/model/fishing_village/wood_fence_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/wood_fence_001.png"
+    },
+    {
+      "asset_id": "fishing_village/wood_fence_002",
+      "name": "wood_fence_002",
+      "display_name": "木栅栏 02",
+      "keywords": [
+        "栅栏",
+        "围栏",
+        "篱笆",
+        "木头",
+        "护栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fence2",
+      "dimensions": [
+        10.811,
+        3.021,
+        5.323
+      ],
+      "triangles": 1064,
+      "output": "roblox/model/fishing_village/wood_fence_002.fbx",
+      "output_vc": "roblox/model/fishing_village/wood_fence_002_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/wood_fence_002.png"
+    },
+    {
+      "asset_id": "fishing_village/fence_post_001",
+      "name": "fence_post_001",
+      "display_name": "栏杆桩",
+      "keywords": [
+        "桩",
+        "木桩",
+        "柱子",
+        "栏杆",
+        "码头"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fence_post",
+      "dimensions": [
+        2.373,
+        2.373,
+        4.178
+      ],
+      "triangles": 246,
+      "output": "roblox/model/fishing_village/fence_post_001.fbx",
+      "output_vc": "roblox/model/fishing_village/fence_post_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/fence_post_001.png"
+    },
+    {
+      "asset_id": "fishing_village/rope_fence_001",
+      "name": "rope_fence_001",
+      "display_name": "绳索栏杆 短",
+      "keywords": [
+        "绳子",
+        "绳索",
+        "栏杆",
+        "码头",
+        "围栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fence_rope",
+      "dimensions": [
+        2.373,
+        9.655,
+        4.178
+      ],
+      "triangles": 354,
+      "output": "roblox/model/fishing_village/rope_fence_001.fbx",
+      "output_vc": "roblox/model/fishing_village/rope_fence_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/rope_fence_001.png"
+    },
+    {
+      "asset_id": "fishing_village/rope_fence_002",
+      "name": "rope_fence_002",
+      "display_name": "绳索栏杆 中",
+      "keywords": [
+        "绳子",
+        "绳索",
+        "栏杆",
+        "码头",
+        "围栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fence_rope2",
+      "dimensions": [
+        2.373,
+        11.422,
+        4.178
+      ],
+      "triangles": 600,
+      "output": "roblox/model/fishing_village/rope_fence_002.fbx",
+      "output_vc": "roblox/model/fishing_village/rope_fence_002_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/rope_fence_002.png"
+    },
+    {
+      "asset_id": "fishing_village/rope_fence_003",
+      "name": "rope_fence_003",
+      "display_name": "绳索栏杆 长",
+      "keywords": [
+        "绳子",
+        "绳索",
+        "栏杆",
+        "码头",
+        "围栏"
+      ],
+      "category": "Prop/Fence",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fence_rope3",
+      "dimensions": [
+        2.432,
+        20.547,
+        4.178
+      ],
+      "triangles": 954,
+      "output": "roblox/model/fishing_village/rope_fence_003.fbx",
+      "output_vc": "roblox/model/fishing_village/rope_fence_003_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/rope_fence_003.png"
+    },
+    {
+      "asset_id": "fishing_village/fishing_cabin_001",
+      "name": "fishing_cabin_001",
+      "display_name": "渔屋",
+      "keywords": [
+        "房子",
+        "小屋",
+        "木屋",
+        "渔村",
+        "建筑",
+        "海边"
+      ],
+      "category": "Building/House",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#fishing_cabin",
+      "dimensions": [
+        23.117,
+        29.634,
+        32.11
+      ],
+      "triangles": 9710,
+      "output": "roblox/model/fishing_village/fishing_cabin_001.fbx",
+      "output_vc": "roblox/model/fishing_village/fishing_cabin_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/fishing_cabin_001.png"
+    },
+    {
+      "asset_id": "fishing_village/fishing_net_001",
+      "name": "fishing_net_001",
+      "display_name": "渔网架",
+      "keywords": [
+        "渔网",
+        "网",
+        "捕鱼",
+        "晾网",
+        "渔村"
+      ],
+      "category": "Prop/Fishing",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#net",
+      "dimensions": [
+        15.452,
+        1.678,
+        14.164
+      ],
+      "triangles": 2080,
+      "output": "roblox/model/fishing_village/fishing_net_001.fbx",
+      "output_vc": "roblox/model/fishing_village/fishing_net_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/fishing_net_001.png"
+    },
+    {
+      "asset_id": "fishing_village/pier_001",
+      "name": "pier_001",
+      "display_name": "码头平台 01",
+      "keywords": [
+        "码头",
+        "栈桥",
+        "木平台",
+        "海边",
+        "水上"
+      ],
+      "category": "Building/Pier",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#platform",
+      "dimensions": [
+        19.45,
+        40.146,
+        17.932
+      ],
+      "triangles": 2602,
+      "output": "roblox/model/fishing_village/pier_001.fbx",
+      "output_vc": "roblox/model/fishing_village/pier_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/pier_001.png"
+    },
+    {
+      "asset_id": "fishing_village/pier_002",
+      "name": "pier_002",
+      "display_name": "斜坡码头",
+      "keywords": [
+        "码头",
+        "栈桥",
+        "斜坡",
+        "坡道",
+        "海边",
+        "水上"
+      ],
+      "category": "Building/Pier",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#platform2",
+      "dimensions": [
+        19.688,
+        39.07,
+        17.932
+      ],
+      "triangles": 2082,
+      "output": "roblox/model/fishing_village/pier_002.fbx",
+      "output_vc": "roblox/model/fishing_village/pier_002_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/pier_002.png"
+    },
+    {
+      "asset_id": "fishing_village/pier_deck_001",
+      "name": "pier_deck_001",
+      "display_name": "码头木板",
+      "keywords": [
+        "码头",
+        "木板",
+        "地板",
+        "栈桥",
+        "平台"
+      ],
+      "category": "Building/Pier",
+      "source": "source/model/Fishing_Village_Pack/fishing_village_pack.glb#platfrom3",
+      "dimensions": [
+        14.775,
+        40.146,
+        1.575
+      ],
+      "triangles": 242,
+      "output": "roblox/model/fishing_village/pier_deck_001.fbx",
+      "output_vc": "roblox/model/fishing_village/pier_deck_001_vc.fbx",
+      "preview": "resource/model/fishing_village/previews/pier_deck_001.png"
+    }
+  ]
+}

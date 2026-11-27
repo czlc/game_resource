@@ -1,0 +1,2542 @@
+{
+  "pack": "axe_pack",
+  "kind": "model",
+  "title": "Axe Pack BBB",
+  "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl",
+  "tool": "tools/model/parsers/axe_pack.py",
+  "source_sha256": "de07407012f7b85c8c48a6dac2fa17b6a64c6762f45354b0ca8f90e80e4f477c",
+  "usage": "把 roblox/model/axe_pack/ 中的 .rbxm 拖进 Studio（或 插入 → 从文件插入），得到原样的 Model；网格和颜色已在 Roblox 上。",
+  "reference": "block figure of the 5.719-stud reference player, in the Studio previews",
+  "processing": {
+    "scale": 1.0,
+    "units": "Roblox studs, as in the source place",
+    "format": "one .rbxm per model, written from the place file by Lune; models unchanged",
+    "left_out": "Axe Pack/IconDisplays (2D icon boards)"
+  },
+  "assets": [
+    {
+      "asset_id": "axe_pack/common_hearthguard_hatchet",
+      "name": "common_hearthguard_hatchet",
+      "display_name": "炉卫短斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/006_Common_Hearthguard_Hatchet",
+      "dimensions": [
+        2.316,
+        0.824,
+        4.6
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_hearthguard_hatchet.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_hearthguard_hatchet.png",
+      "icon": "roblox/model/axe_pack/common_hearthguard_hatchet_icon.png",
+      "icon_source": "rbxassetid://78032981607032"
+    },
+    {
+      "asset_id": "axe_pack/common_stonebank_chopper",
+      "name": "common_stonebank_chopper",
+      "display_name": "石岸劈斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/007_Common_Stonebank_Chopper",
+      "dimensions": [
+        2.088,
+        0.824,
+        4.826
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_stonebank_chopper.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_stonebank_chopper.png",
+      "icon": "roblox/model/axe_pack/common_stonebank_chopper_icon.png",
+      "icon_source": "rbxassetid://139557838670069"
+    },
+    {
+      "asset_id": "axe_pack/common_bronze_watchman_axe",
+      "name": "common_bronze_watchman_axe",
+      "display_name": "青铜守望斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/008_Common_Bronze_Watchman_Axe",
+      "dimensions": [
+        2.499,
+        0.824,
+        4.873
+      ],
+      "parts": 5,
+      "output": "roblox/model/axe_pack/common_bronze_watchman_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_bronze_watchman_axe.png",
+      "icon": "roblox/model/axe_pack/common_bronze_watchman_axe_icon.png",
+      "icon_source": "rbxassetid://115495703787473"
+    },
+    {
+      "asset_id": "axe_pack/common_northwatch_broad_axe",
+      "name": "common_northwatch_broad_axe",
+      "display_name": "北望宽斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/009_Common_Northwatch_Broad_Axe",
+      "dimensions": [
+        2.281,
+        0.824,
+        5.223
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_northwatch_broad_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_northwatch_broad_axe.png",
+      "icon": "roblox/model/axe_pack/common_northwatch_broad_axe_icon.png",
+      "icon_source": "rbxassetid://110654213790034"
+    },
+    {
+      "asset_id": "axe_pack/common_oakheart_hand_axe",
+      "name": "common_oakheart_hand_axe",
+      "display_name": "橡心手斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/010_Common_Oakheart_Hand_Axe",
+      "dimensions": [
+        2.431,
+        0.824,
+        4.378
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_oakheart_hand_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_oakheart_hand_axe.png",
+      "icon": "roblox/model/axe_pack/common_oakheart_hand_axe_icon.png",
+      "icon_source": "rbxassetid://119598931944455"
+    },
+    {
+      "asset_id": "axe_pack/common_ashwood_battle_hatchet",
+      "name": "common_ashwood_battle_hatchet",
+      "display_name": "灰木战斗短斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/011_Common_Ashwood_Battle_Hatchet",
+      "dimensions": [
+        2.221,
+        0.824,
+        5.196
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_ashwood_battle_hatchet.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_ashwood_battle_hatchet.png",
+      "icon": "roblox/model/axe_pack/common_ashwood_battle_hatchet_icon.png",
+      "icon_source": "rbxassetid://85074581166872"
+    },
+    {
+      "asset_id": "axe_pack/common_rivermarch_boarding_axe",
+      "name": "common_rivermarch_boarding_axe",
+      "display_name": "河境登船斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/012_Common_Rivermarch_Boarding_Axe",
+      "dimensions": [
+        2.811,
+        0.824,
+        4.603
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_rivermarch_boarding_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_rivermarch_boarding_axe.png",
+      "icon": "roblox/model/axe_pack/common_rivermarch_boarding_axe_icon.png",
+      "icon_source": "rbxassetid://114663643120012"
+    },
+    {
+      "asset_id": "axe_pack/common_copper_sentinel_axe",
+      "name": "common_copper_sentinel_axe",
+      "display_name": "铜哨卫斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/013_Common_Copper_Sentinel_Axe",
+      "dimensions": [
+        2.446,
+        0.824,
+        4.999
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_copper_sentinel_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_copper_sentinel_axe.png",
+      "icon": "roblox/model/axe_pack/common_copper_sentinel_axe_icon.png",
+      "icon_source": "rbxassetid://97397306987520"
+    },
+    {
+      "asset_id": "axe_pack/common_granite_jaw_axe",
+      "name": "common_granite_jaw_axe",
+      "display_name": "花岗颚斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/014_Common_Granite_Jaw_Axe",
+      "dimensions": [
+        2.393,
+        0.824,
+        5.591
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_granite_jaw_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_granite_jaw_axe.png",
+      "icon": "roblox/model/axe_pack/common_granite_jaw_axe_icon.png",
+      "icon_source": "rbxassetid://70798469707740"
+    },
+    {
+      "asset_id": "axe_pack/common_highland_bearded_axe",
+      "name": "common_highland_bearded_axe",
+      "display_name": "高地胡须斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/015_Common_Highland_Bearded_Axe",
+      "dimensions": [
+        2.117,
+        0.824,
+        5.529
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_highland_bearded_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_highland_bearded_axe.png",
+      "icon": "roblox/model/axe_pack/common_highland_bearded_axe_icon.png",
+      "icon_source": "rbxassetid://139075891733776"
+    },
+    {
+      "asset_id": "axe_pack/common_duneward_raider_axe",
+      "name": "common_duneward_raider_axe",
+      "display_name": "沙丘掠袭斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/016_Common_Duneward_Raider_Axe",
+      "dimensions": [
+        2.39,
+        0.824,
+        5.419
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_duneward_raider_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_duneward_raider_axe.png",
+      "icon": "roblox/model/axe_pack/common_duneward_raider_axe_icon.png",
+      "icon_source": "rbxassetid://114031979786053"
+    },
+    {
+      "asset_id": "axe_pack/common_blackiron_patrol_axe",
+      "name": "common_blackiron_patrol_axe",
+      "display_name": "黑铁巡逻斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/017_Common_Blackiron_Patrol_Axe",
+      "dimensions": [
+        2.136,
+        0.824,
+        4.903
+      ],
+      "parts": 5,
+      "output": "roblox/model/axe_pack/common_blackiron_patrol_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_blackiron_patrol_axe.png",
+      "icon": "roblox/model/axe_pack/common_blackiron_patrol_axe_icon.png",
+      "icon_source": "rbxassetid://85660948828950"
+    },
+    {
+      "asset_id": "axe_pack/common_wickerwood_hunter_axe",
+      "name": "common_wickerwood_hunter_axe",
+      "display_name": "柳木猎手斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/018_Common_Wickerwood_Hunter_Axe",
+      "dimensions": [
+        2.429,
+        0.824,
+        5.327
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/common_wickerwood_hunter_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_wickerwood_hunter_axe.png",
+      "icon": "roblox/model/axe_pack/common_wickerwood_hunter_axe_icon.png",
+      "icon_source": "rbxassetid://123137701933046"
+    },
+    {
+      "asset_id": "axe_pack/common_redstone_hewing_axe",
+      "name": "common_redstone_hewing_axe",
+      "display_name": "红石劈砍斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/019_Common_Redstone_Hewing_Axe",
+      "dimensions": [
+        2.428,
+        0.824,
+        5.24
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_redstone_hewing_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_redstone_hewing_axe.png",
+      "icon": "roblox/model/axe_pack/common_redstone_hewing_axe_icon.png",
+      "icon_source": "rbxassetid://131866058215881"
+    },
+    {
+      "asset_id": "axe_pack/common_harborhook_hand_axe",
+      "name": "common_harborhook_hand_axe",
+      "display_name": "港钩手斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/020_Common_Harborhook_Hand_Axe",
+      "dimensions": [
+        2.25,
+        0.824,
+        5.22
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_harborhook_hand_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_harborhook_hand_axe.png",
+      "icon": "roblox/model/axe_pack/common_harborhook_hand_axe_icon.png",
+      "icon_source": "rbxassetid://89588271108641"
+    },
+    {
+      "asset_id": "axe_pack/common_flint_ridge_cleaver",
+      "name": "common_flint_ridge_cleaver",
+      "display_name": "燧石岭劈斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/021_Common_Flint_Ridge_Cleaver",
+      "dimensions": [
+        2.272,
+        0.824,
+        4.689
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_flint_ridge_cleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_flint_ridge_cleaver.png",
+      "icon": "roblox/model/axe_pack/common_flint_ridge_cleaver_icon.png",
+      "icon_source": "rbxassetid://109371403070124"
+    },
+    {
+      "asset_id": "axe_pack/common_ironcrest_war_axe",
+      "name": "common_ironcrest_war_axe",
+      "display_name": "铁冠战斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/022_Common_Ironcrest_War_Axe",
+      "dimensions": [
+        2.533,
+        0.824,
+        5.243
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_ironcrest_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_ironcrest_war_axe.png",
+      "icon": "roblox/model/axe_pack/common_ironcrest_war_axe_icon.png",
+      "icon_source": "rbxassetid://86508583295059"
+    },
+    {
+      "asset_id": "axe_pack/common_reedbank_crescent_axe",
+      "name": "common_reedbank_crescent_axe",
+      "display_name": "苇岸月牙斧（普通）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "普通",
+        "普通武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/01_Common/023_Common_Reedbank_Crescent_Axe",
+      "dimensions": [
+        2.616,
+        0.824,
+        5.389
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/common_reedbank_crescent_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/common_reedbank_crescent_axe.png",
+      "icon": "roblox/model/axe_pack/common_reedbank_crescent_axe_icon.png",
+      "icon_source": "rbxassetid://97872645814929"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_ironwood_raider_axe",
+      "name": "uncommon_ironwood_raider_axe",
+      "display_name": "铁木掠袭斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/01_Uncommon_Ironwood_Raider_Axe",
+      "dimensions": [
+        2.76,
+        1.01,
+        5.097
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_ironwood_raider_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_ironwood_raider_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_ironwood_raider_axe_icon.png",
+      "icon_source": "rbxassetid://106583265949561"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_verdant_trailblazer_axe",
+      "name": "uncommon_verdant_trailblazer_axe",
+      "display_name": "翠绿开路斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/024_Uncommon_Verdant_Trailblazer_Axe",
+      "dimensions": [
+        2.585,
+        1.03,
+        6.226
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_verdant_trailblazer_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_verdant_trailblazer_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_verdant_trailblazer_axe_icon.png",
+      "icon_source": "rbxassetid://130436081387296"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_sandscar_reaver_axe",
+      "name": "uncommon_sandscar_reaver_axe",
+      "display_name": "沙痕掠夺斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/025_Uncommon_Sandscar_Reaver_Axe",
+      "dimensions": [
+        3.331,
+        1.03,
+        5.924
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_sandscar_reaver_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_sandscar_reaver_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_sandscar_reaver_axe_icon.png",
+      "icon_source": "rbxassetid://105256766271485"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_bronze_twinward_battle_axe",
+      "name": "uncommon_bronze_twinward_battle_axe",
+      "display_name": "青铜双卫战斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/026_Uncommon_Bronze_Twinward_Battle_Axe",
+      "dimensions": [
+        3.367,
+        0.787,
+        5.717
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/uncommon_bronze_twinward_battle_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_bronze_twinward_battle_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_bronze_twinward_battle_axe_icon.png",
+      "icon_source": "rbxassetid://124906945555617"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_fangrock_raider_axe",
+      "name": "uncommon_fangrock_raider_axe",
+      "display_name": "獠岩掠袭斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/027_Uncommon_Fangrock_Raider_Axe",
+      "dimensions": [
+        2.602,
+        0.787,
+        6.215
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/uncommon_fangrock_raider_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_fangrock_raider_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_fangrock_raider_axe_icon.png",
+      "icon_source": "rbxassetid://132798001043664"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_redmane_bearded_axe",
+      "name": "uncommon_redmane_bearded_axe",
+      "display_name": "红鬃胡须斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/028_Uncommon_Redmane_Bearded_Axe",
+      "dimensions": [
+        3.491,
+        1.03,
+        6.239
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_redmane_bearded_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_redmane_bearded_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_redmane_bearded_axe_icon.png",
+      "icon_source": "rbxassetid://101108831673327"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_tidehook_corsair_axe",
+      "name": "uncommon_tidehook_corsair_axe",
+      "display_name": "潮钩海盗斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/029_Uncommon_Tidehook_Corsair_Axe",
+      "dimensions": [
+        3.481,
+        1.03,
+        5.956
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_tidehook_corsair_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_tidehook_corsair_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_tidehook_corsair_axe_icon.png",
+      "icon_source": "rbxassetid://87910784944959"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_mossroot_splitter_axe",
+      "name": "uncommon_mossroot_splitter_axe",
+      "display_name": "苔根劈裂斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/030_Uncommon_Mossroot_Splitter_Axe",
+      "dimensions": [
+        2.89,
+        1.03,
+        6.161
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_mossroot_splitter_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_mossroot_splitter_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_mossroot_splitter_axe_icon.png",
+      "icon_source": "rbxassetid://128227708307753"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_nightwatch_iron_axe",
+      "name": "uncommon_nightwatch_iron_axe",
+      "display_name": "夜巡铁斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/031_Uncommon_Nightwatch_Iron_Axe",
+      "dimensions": [
+        3.118,
+        0.787,
+        6.035
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/uncommon_nightwatch_iron_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_nightwatch_iron_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_nightwatch_iron_axe_icon.png",
+      "icon_source": "rbxassetid://71305802635372"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_boarhide_war_axe",
+      "name": "uncommon_boarhide_war_axe",
+      "display_name": "野猪皮战斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/032_Uncommon_Boarhide_War_Axe",
+      "dimensions": [
+        3.459,
+        1.03,
+        6.232
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_boarhide_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_boarhide_war_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_boarhide_war_axe_icon.png",
+      "icon_source": "rbxassetid://97744366324565"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_amberwarden_axe",
+      "name": "uncommon_amberwarden_axe",
+      "display_name": "琥珀守卫斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/033_Uncommon_Amberwarden_Axe",
+      "dimensions": [
+        2.508,
+        1.03,
+        5.838
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_amberwarden_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_amberwarden_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_amberwarden_axe_icon.png",
+      "icon_source": "rbxassetid://94068981633069"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_coppercoil_vanguard_axe",
+      "name": "uncommon_coppercoil_vanguard_axe",
+      "display_name": "铜卷先锋斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/034_Uncommon_Coppercoil_Vanguard_Axe",
+      "dimensions": [
+        2.882,
+        0.787,
+        5.783
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/uncommon_coppercoil_vanguard_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_coppercoil_vanguard_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_coppercoil_vanguard_axe_icon.png",
+      "icon_source": "rbxassetid://131469067184269"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_saltwind_boarding_axe",
+      "name": "uncommon_saltwind_boarding_axe",
+      "display_name": "盐风登船斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/035_Uncommon_Saltwind_Boarding_Axe",
+      "dimensions": [
+        2.732,
+        1.03,
+        5.398
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/uncommon_saltwind_boarding_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_saltwind_boarding_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_saltwind_boarding_axe_icon.png",
+      "icon_source": "rbxassetid://82940352971868"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_pineward_crescent_axe",
+      "name": "uncommon_pineward_crescent_axe",
+      "display_name": "松卫月牙斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/036_Uncommon_Pineward_Crescent_Axe",
+      "dimensions": [
+        3.632,
+        1.03,
+        6.259
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_pineward_crescent_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_pineward_crescent_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_pineward_crescent_axe_icon.png",
+      "icon_source": "rbxassetid://138730217439507"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_moonlit_guard_axe",
+      "name": "uncommon_moonlit_guard_axe",
+      "display_name": "月光守卫斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/037_Uncommon_Moonlit_Guard_Axe",
+      "dimensions": [
+        3.58,
+        1.03,
+        6.092
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/uncommon_moonlit_guard_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_moonlit_guard_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_moonlit_guard_axe_icon.png",
+      "icon_source": "rbxassetid://105845014480162"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_slatebreaker_axe",
+      "name": "uncommon_slatebreaker_axe",
+      "display_name": "碎岩斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/038_Uncommon_Slatebreaker_Axe",
+      "dimensions": [
+        2.953,
+        0.787,
+        6.239
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/uncommon_slatebreaker_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_slatebreaker_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_slatebreaker_axe_icon.png",
+      "icon_source": "rbxassetid://107832919418321"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_embermark_raider_axe",
+      "name": "uncommon_embermark_raider_axe",
+      "display_name": "烬痕掠袭斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/039_Uncommon_Embermark_Raider_Axe",
+      "dimensions": [
+        3.319,
+        1.03,
+        5.988
+      ],
+      "parts": 5,
+      "output": "roblox/model/axe_pack/uncommon_embermark_raider_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_embermark_raider_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_embermark_raider_axe_icon.png",
+      "icon_source": "rbxassetid://74076878100585"
+    },
+    {
+      "asset_id": "axe_pack/uncommon_ivoryhorn_battle_axe",
+      "name": "uncommon_ivoryhorn_battle_axe",
+      "display_name": "象牙角战斧（优秀）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "优秀",
+        "优秀武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/02_Uncommon/040_Uncommon_Ivoryhorn_Battle_Axe",
+      "dimensions": [
+        2.859,
+        1.03,
+        6.522
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/uncommon_ivoryhorn_battle_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/uncommon_ivoryhorn_battle_axe.png",
+      "icon": "roblox/model/axe_pack/uncommon_ivoryhorn_battle_axe_icon.png",
+      "icon_source": "rbxassetid://78731948285167"
+    },
+    {
+      "asset_id": "axe_pack/rare_frostfang_axe",
+      "name": "rare_frostfang_axe",
+      "display_name": "霜牙斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/02_Rare_Frostfang_Axe",
+      "dimensions": [
+        4.422,
+        1.217,
+        6.336
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_frostfang_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_frostfang_axe.png",
+      "icon": "roblox/model/axe_pack/rare_frostfang_axe_icon.png",
+      "icon_source": "rbxassetid://93623744736735"
+    },
+    {
+      "asset_id": "axe_pack/rare_emberfang_cleaver",
+      "name": "rare_emberfang_cleaver",
+      "display_name": "烬牙劈斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/041_Rare_Emberfang_Cleaver",
+      "dimensions": [
+        3.269,
+        1.229,
+        7.327
+      ],
+      "parts": 5,
+      "output": "roblox/model/axe_pack/rare_emberfang_cleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_emberfang_cleaver.png",
+      "icon": "roblox/model/axe_pack/rare_emberfang_cleaver_icon.png",
+      "icon_source": "rbxassetid://134595808628045"
+    },
+    {
+      "asset_id": "axe_pack/rare_glacier_shard_axe",
+      "name": "rare_glacier_shard_axe",
+      "display_name": "冰川碎片斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/042_Rare_Glacier_Shard_Axe",
+      "dimensions": [
+        3.772,
+        1.229,
+        7.198
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_glacier_shard_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_glacier_shard_axe.png",
+      "icon": "roblox/model/axe_pack/rare_glacier_shard_axe_icon.png",
+      "icon_source": "rbxassetid://136657977436645"
+    },
+    {
+      "asset_id": "axe_pack/rare_stormcoil_battle_axe",
+      "name": "rare_stormcoil_battle_axe",
+      "display_name": "风暴卷战斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/043_Rare_Stormcoil_Battle_Axe",
+      "dimensions": [
+        4.309,
+        1.229,
+        7.366
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_stormcoil_battle_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_stormcoil_battle_axe.png",
+      "icon": "roblox/model/axe_pack/rare_stormcoil_battle_axe_icon.png",
+      "icon_source": "rbxassetid://114070920537399"
+    },
+    {
+      "asset_id": "axe_pack/rare_venomfang_reaver",
+      "name": "rare_venomfang_reaver",
+      "display_name": "毒牙掠夺斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/044_Rare_Venomfang_Reaver",
+      "dimensions": [
+        4.008,
+        1.229,
+        7.05
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_venomfang_reaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_venomfang_reaver.png",
+      "icon": "roblox/model/axe_pack/rare_venomfang_reaver_icon.png",
+      "icon_source": "rbxassetid://81272876318855"
+    },
+    {
+      "asset_id": "axe_pack/rare_moonsteel_harvester_axe",
+      "name": "rare_moonsteel_harvester_axe",
+      "display_name": "月钢收割斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/045_Rare_Moonsteel_Harvester_Axe",
+      "dimensions": [
+        3.529,
+        0.886,
+        7.269
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_moonsteel_harvester_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_moonsteel_harvester_axe.png",
+      "icon": "roblox/model/axe_pack/rare_moonsteel_harvester_axe_icon.png",
+      "icon_source": "rbxassetid://136826414729034"
+    },
+    {
+      "asset_id": "axe_pack/rare_bloodstone_headsman_axe",
+      "name": "rare_bloodstone_headsman_axe",
+      "display_name": "血石刽子手斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/046_Rare_Bloodstone_Headsman_Axe",
+      "dimensions": [
+        3.573,
+        1.229,
+        7.184
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_bloodstone_headsman_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_bloodstone_headsman_axe.png",
+      "icon": "roblox/model/axe_pack/rare_bloodstone_headsman_axe_icon.png",
+      "icon_source": "rbxassetid://78214494484840"
+    },
+    {
+      "asset_id": "axe_pack/rare_sundune_crescent_axe",
+      "name": "rare_sundune_crescent_axe",
+      "display_name": "日沙月牙斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/047_Rare_Sundune_Crescent_Axe",
+      "dimensions": [
+        3.89,
+        0.886,
+        7.118
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_sundune_crescent_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_sundune_crescent_axe.png",
+      "icon": "roblox/model/axe_pack/rare_sundune_crescent_axe_icon.png",
+      "icon_source": "rbxassetid://134600697587837"
+    },
+    {
+      "asset_id": "axe_pack/rare_jade_serpent_axe",
+      "name": "rare_jade_serpent_axe",
+      "display_name": "翡翠蛇斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/048_Rare_Jade_Serpent_Axe",
+      "dimensions": [
+        3.544,
+        1.229,
+        7.157
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_jade_serpent_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_jade_serpent_axe.png",
+      "icon": "roblox/model/axe_pack/rare_jade_serpent_axe_icon.png",
+      "icon_source": "rbxassetid://104571987925493"
+    },
+    {
+      "asset_id": "axe_pack/rare_amethyst_crown_axe",
+      "name": "rare_amethyst_crown_axe",
+      "display_name": "紫晶王冠斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/049_Rare_Amethyst_Crown_Axe",
+      "dimensions": [
+        3.235,
+        1.229,
+        7.075
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_amethyst_crown_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_amethyst_crown_axe.png",
+      "icon": "roblox/model/axe_pack/rare_amethyst_crown_axe_icon.png",
+      "icon_source": "rbxassetid://129419031958907"
+    },
+    {
+      "asset_id": "axe_pack/rare_coralcrest_corsair_axe",
+      "name": "rare_coralcrest_corsair_axe",
+      "display_name": "珊瑚冠海盗斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/050_Rare_Coralcrest_Corsair_Axe",
+      "dimensions": [
+        3.585,
+        1.229,
+        6.959
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/rare_coralcrest_corsair_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_coralcrest_corsair_axe.png",
+      "icon": "roblox/model/axe_pack/rare_coralcrest_corsair_axe_icon.png",
+      "icon_source": "rbxassetid://123279670616656"
+    },
+    {
+      "asset_id": "axe_pack/rare_thornbloom_guardian_axe",
+      "name": "rare_thornbloom_guardian_axe",
+      "display_name": "荆花守护斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/051_Rare_Thornbloom_Guardian_Axe",
+      "dimensions": [
+        4.062,
+        1.229,
+        7.39
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/rare_thornbloom_guardian_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_thornbloom_guardian_axe.png",
+      "icon": "roblox/model/axe_pack/rare_thornbloom_guardian_axe_icon.png",
+      "icon_source": "rbxassetid://109709149328401"
+    },
+    {
+      "asset_id": "axe_pack/rare_runescar_war_axe",
+      "name": "rare_runescar_war_axe",
+      "display_name": "符痕战斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/052_Rare_Runescar_War_Axe",
+      "dimensions": [
+        3.41,
+        1.229,
+        6.979
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/rare_runescar_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_runescar_war_axe.png",
+      "icon": "roblox/model/axe_pack/rare_runescar_war_axe_icon.png",
+      "icon_source": "rbxassetid://116263841448302"
+    },
+    {
+      "asset_id": "axe_pack/rare_duskwraith_reaver",
+      "name": "rare_duskwraith_reaver",
+      "display_name": "暮魂掠夺斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/053_Rare_Duskwraith_Reaver",
+      "dimensions": [
+        4.222,
+        0.886,
+        7.273
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_duskwraith_reaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_duskwraith_reaver.png",
+      "icon": "roblox/model/axe_pack/rare_duskwraith_reaver_icon.png",
+      "icon_source": "rbxassetid://75127609348281"
+    },
+    {
+      "asset_id": "axe_pack/rare_silver_talon_axe",
+      "name": "rare_silver_talon_axe",
+      "display_name": "银爪斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/054_Rare_Silver_Talon_Axe",
+      "dimensions": [
+        3.29,
+        1.466,
+        7.387
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/rare_silver_talon_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_silver_talon_axe.png",
+      "icon": "roblox/model/axe_pack/rare_silver_talon_axe_icon.png",
+      "icon_source": "rbxassetid://126717579234478"
+    },
+    {
+      "asset_id": "axe_pack/rare_sapphire_breakwater_axe",
+      "name": "rare_sapphire_breakwater_axe",
+      "display_name": "蓝宝石防波斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/055_Rare_Sapphire_Breakwater_Axe",
+      "dimensions": [
+        3.498,
+        1.229,
+        7.125
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/rare_sapphire_breakwater_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_sapphire_breakwater_axe.png",
+      "icon": "roblox/model/axe_pack/rare_sapphire_breakwater_axe_icon.png",
+      "icon_source": "rbxassetid://127366912885567"
+    },
+    {
+      "asset_id": "axe_pack/rare_ossuary_fang_axe",
+      "name": "rare_ossuary_fang_axe",
+      "display_name": "骸骨獠牙斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/056_Rare_Ossuary_Fang_Axe",
+      "dimensions": [
+        3.893,
+        1.229,
+        7.542
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/rare_ossuary_fang_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_ossuary_fang_axe.png",
+      "icon": "roblox/model/axe_pack/rare_ossuary_fang_axe_icon.png",
+      "icon_source": "rbxassetid://135479321108177"
+    },
+    {
+      "asset_id": "axe_pack/rare_royal_garnet_greataxe",
+      "name": "rare_royal_garnet_greataxe",
+      "display_name": "皇家石榴石巨斧（稀有）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "稀有",
+        "稀有武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/03_Rare/057_Rare_Royal_Garnet_Greataxe",
+      "dimensions": [
+        4.201,
+        1.466,
+        7.456
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/rare_royal_garnet_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/rare_royal_garnet_greataxe.png",
+      "icon": "roblox/model/axe_pack/rare_royal_garnet_greataxe_icon.png",
+      "icon_source": "rbxassetid://137572237803988"
+    },
+    {
+      "asset_id": "axe_pack/epic_magmabreaker_war_axe",
+      "name": "epic_magmabreaker_war_axe",
+      "display_name": "熔岩破碎战斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/03_Epic_Magmabreaker_War_Axe",
+      "dimensions": [
+        5.149,
+        1.49,
+        7.493
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_magmabreaker_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_magmabreaker_war_axe.png",
+      "icon": "roblox/model/axe_pack/epic_magmabreaker_war_axe_icon.png",
+      "icon_source": "rbxassetid://102526762078259"
+    },
+    {
+      "asset_id": "axe_pack/epic_thunderclap_war_axe",
+      "name": "epic_thunderclap_war_axe",
+      "display_name": "雷鸣战斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/058_Epic_Thunderclap_War_Axe",
+      "dimensions": [
+        5.74,
+        1.321,
+        8.36
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_thunderclap_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_thunderclap_war_axe.png",
+      "icon": "roblox/model/axe_pack/epic_thunderclap_war_axe_icon.png",
+      "icon_source": "rbxassetid://112568248013143"
+    },
+    {
+      "asset_id": "axe_pack/epic_ancient_rune_greataxe",
+      "name": "epic_ancient_rune_greataxe",
+      "display_name": "远古符文巨斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/059_Epic_Ancient_Rune_Greataxe",
+      "dimensions": [
+        5.544,
+        1.321,
+        7.841
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_ancient_rune_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_ancient_rune_greataxe.png",
+      "icon": "roblox/model/axe_pack/epic_ancient_rune_greataxe_icon.png",
+      "icon_source": "rbxassetid://84528193530858"
+    },
+    {
+      "asset_id": "axe_pack/epic_shadow_eclipse_cleaver",
+      "name": "epic_shadow_eclipse_cleaver",
+      "display_name": "暗影日蚀劈斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/060_Epic_Shadow_Eclipse_Cleaver",
+      "dimensions": [
+        5.062,
+        0.984,
+        8.401
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_shadow_eclipse_cleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_shadow_eclipse_cleaver.png",
+      "icon": "roblox/model/axe_pack/epic_shadow_eclipse_cleaver_icon.png",
+      "icon_source": "rbxassetid://86126640935831"
+    },
+    {
+      "asset_id": "axe_pack/epic_crystal_titan_axe",
+      "name": "epic_crystal_titan_axe",
+      "display_name": "水晶泰坦斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/061_Epic_Crystal_Titan_Axe",
+      "dimensions": [
+        5.539,
+        1.321,
+        8.494
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_crystal_titan_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_crystal_titan_axe.png",
+      "icon": "roblox/model/axe_pack/epic_crystal_titan_axe_icon.png",
+      "icon_source": "rbxassetid://131878628098532"
+    },
+    {
+      "asset_id": "axe_pack/epic_ocean_tempest_greataxe",
+      "name": "epic_ocean_tempest_greataxe",
+      "display_name": "海洋风暴巨斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/062_Epic_Ocean_Tempest_Greataxe",
+      "dimensions": [
+        6.068,
+        1.321,
+        8.295
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_ocean_tempest_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_ocean_tempest_greataxe.png",
+      "icon": "roblox/model/axe_pack/epic_ocean_tempest_greataxe_icon.png",
+      "icon_source": "rbxassetid://103793970691181"
+    },
+    {
+      "asset_id": "axe_pack/epic_infernal_oathbreaker_axe",
+      "name": "epic_infernal_oathbreaker_axe",
+      "display_name": "炼狱背誓斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/063_Epic_Infernal_Oathbreaker_Axe",
+      "dimensions": [
+        5.018,
+        1.321,
+        8.892
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_infernal_oathbreaker_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_infernal_oathbreaker_axe.png",
+      "icon": "roblox/model/axe_pack/epic_infernal_oathbreaker_axe_icon.png",
+      "icon_source": "rbxassetid://114630512937815"
+    },
+    {
+      "asset_id": "axe_pack/epic_forest_colossus_greataxe",
+      "name": "epic_forest_colossus_greataxe",
+      "display_name": "森林巨像巨斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/064_Epic_Forest_Colossus_Greataxe",
+      "dimensions": [
+        5.68,
+        1.321,
+        8.631
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_forest_colossus_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_forest_colossus_greataxe.png",
+      "icon": "roblox/model/axe_pack/epic_forest_colossus_greataxe_icon.png",
+      "icon_source": "rbxassetid://112758755871123"
+    },
+    {
+      "asset_id": "axe_pack/epic_winterfang_executioner",
+      "name": "epic_winterfang_executioner",
+      "display_name": "冬牙处刑斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/065_Epic_Winterfang_Executioner",
+      "dimensions": [
+        4.421,
+        1.321,
+        8.274
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_winterfang_executioner.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_winterfang_executioner.png",
+      "icon": "roblox/model/axe_pack/epic_winterfang_executioner_icon.png",
+      "icon_source": "rbxassetid://101618416643220"
+    },
+    {
+      "asset_id": "axe_pack/epic_solar_furnace_cleaver",
+      "name": "epic_solar_furnace_cleaver",
+      "display_name": "太阳熔炉劈斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/066_Epic_Solar_Furnace_Cleaver",
+      "dimensions": [
+        4.626,
+        0.984,
+        8.003
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_solar_furnace_cleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_solar_furnace_cleaver.png",
+      "icon": "roblox/model/axe_pack/epic_solar_furnace_cleaver_icon.png",
+      "icon_source": "rbxassetid://122898958081337"
+    },
+    {
+      "asset_id": "axe_pack/epic_dragonwing_reaver",
+      "name": "epic_dragonwing_reaver",
+      "display_name": "龙翼掠夺斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/067_Epic_Dragonwing_Reaver",
+      "dimensions": [
+        5.321,
+        1.321,
+        8.642
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_dragonwing_reaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_dragonwing_reaver.png",
+      "icon": "roblox/model/axe_pack/epic_dragonwing_reaver_icon.png",
+      "icon_source": "rbxassetid://100283636028593"
+    },
+    {
+      "asset_id": "axe_pack/epic_gravebound_war_axe",
+      "name": "epic_gravebound_war_axe",
+      "display_name": "缚墓战斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/068_Epic_Gravebound_War_Axe",
+      "dimensions": [
+        5.403,
+        1.321,
+        8.25
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_gravebound_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_gravebound_war_axe.png",
+      "icon": "roblox/model/axe_pack/epic_gravebound_war_axe_icon.png",
+      "icon_source": "rbxassetid://121406352393314"
+    },
+    {
+      "asset_id": "axe_pack/epic_toxic_marshlord_axe",
+      "name": "epic_toxic_marshlord_axe",
+      "display_name": "毒沼领主斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/069_Epic_Toxic_Marshlord_Axe",
+      "dimensions": [
+        4.531,
+        1.321,
+        8.786
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_toxic_marshlord_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_toxic_marshlord_axe.png",
+      "icon": "roblox/model/axe_pack/epic_toxic_marshlord_axe_icon.png",
+      "icon_source": "rbxassetid://126775660803246"
+    },
+    {
+      "asset_id": "axe_pack/epic_crimson_moon_greataxe",
+      "name": "epic_crimson_moon_greataxe",
+      "display_name": "赤月巨斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/070_Epic_Crimson_Moon_Greataxe",
+      "dimensions": [
+        6.17,
+        0.984,
+        8.313
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_crimson_moon_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_crimson_moon_greataxe.png",
+      "icon": "roblox/model/axe_pack/epic_crimson_moon_greataxe_icon.png",
+      "icon_source": "rbxassetid://124656961410238"
+    },
+    {
+      "asset_id": "axe_pack/epic_arcane_prism_breaker",
+      "name": "epic_arcane_prism_breaker",
+      "display_name": "奥术棱镜破坏斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/071_Epic_Arcane_Prism_Breaker",
+      "dimensions": [
+        5.733,
+        0.984,
+        8.177
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/epic_arcane_prism_breaker.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_arcane_prism_breaker.png",
+      "icon": "roblox/model/axe_pack/epic_arcane_prism_breaker_icon.png",
+      "icon_source": "rbxassetid://140734780831768"
+    },
+    {
+      "asset_id": "axe_pack/epic_obsidian_earthshatter",
+      "name": "epic_obsidian_earthshatter",
+      "display_name": "黑曜碎地斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/072_Epic_Obsidian_Earthshatter",
+      "dimensions": [
+        5.249,
+        1.321,
+        8.183
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_obsidian_earthshatter.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_obsidian_earthshatter.png",
+      "icon": "roblox/model/axe_pack/epic_obsidian_earthshatter_icon.png",
+      "icon_source": "rbxassetid://101876196932643"
+    },
+    {
+      "asset_id": "axe_pack/epic_gilded_lion_war_axe",
+      "name": "epic_gilded_lion_war_axe",
+      "display_name": "鎏金狮战斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/073_Epic_Gilded_Lion_War_Axe",
+      "dimensions": [
+        5.861,
+        1.558,
+        8.075
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_gilded_lion_war_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_gilded_lion_war_axe.png",
+      "icon": "roblox/model/axe_pack/epic_gilded_lion_war_axe_icon.png",
+      "icon_source": "rbxassetid://131357034110571"
+    },
+    {
+      "asset_id": "axe_pack/epic_stormreef_hookblade_axe",
+      "name": "epic_stormreef_hookblade_axe",
+      "display_name": "风暴礁钩刃斧（史诗）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "史诗",
+        "史诗武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/04_Epic/074_Epic_Stormreef_Hookblade_Axe",
+      "dimensions": [
+        4.396,
+        1.321,
+        8.502
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/epic_stormreef_hookblade_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/epic_stormreef_hookblade_axe.png",
+      "icon": "roblox/model/axe_pack/epic_stormreef_hookblade_axe_icon.png",
+      "icon_source": "rbxassetid://132718283799191"
+    },
+    {
+      "asset_id": "axe_pack/legendary_celestial_stormcleaver",
+      "name": "legendary_celestial_stormcleaver",
+      "display_name": "天界风暴劈斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/04_Legendary_Celestial_Stormcleaver",
+      "dimensions": [
+        6.558,
+        1.484,
+        8.68
+      ],
+      "parts": 8,
+      "output": "roblox/model/axe_pack/legendary_celestial_stormcleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_celestial_stormcleaver.png",
+      "icon": "roblox/model/axe_pack/legendary_celestial_stormcleaver_icon.png",
+      "icon_source": "rbxassetid://106919588277250"
+    },
+    {
+      "asset_id": "axe_pack/legendary_dragon_king_greataxe",
+      "name": "legendary_dragon_king_greataxe",
+      "display_name": "龙王巨斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/075_Legendary_Dragon_King_Greataxe",
+      "dimensions": [
+        7.085,
+        1.413,
+        9.458
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/legendary_dragon_king_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_dragon_king_greataxe.png",
+      "icon": "roblox/model/axe_pack/legendary_dragon_king_greataxe_icon.png",
+      "icon_source": "rbxassetid://77131580450088"
+    },
+    {
+      "asset_id": "axe_pack/legendary_solar_sovereign_executioner",
+      "name": "legendary_solar_sovereign_executioner",
+      "display_name": "太阳君主处刑斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/076_Legendary_Solar_Sovereign_Executioner",
+      "dimensions": [
+        5.241,
+        1.083,
+        9.703
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_solar_sovereign_executioner.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_solar_sovereign_executioner.png",
+      "icon": "roblox/model/axe_pack/legendary_solar_sovereign_executioner_icon.png",
+      "icon_source": "rbxassetid://84078477472269"
+    },
+    {
+      "asset_id": "axe_pack/legendary_frost_titan_greataxe",
+      "name": "legendary_frost_titan_greataxe",
+      "display_name": "冰霜泰坦巨斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/077_Legendary_Frost_Titan_Greataxe",
+      "dimensions": [
+        6.987,
+        1.413,
+        9.254
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_frost_titan_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_frost_titan_greataxe.png",
+      "icon": "roblox/model/axe_pack/legendary_frost_titan_greataxe_icon.png",
+      "icon_source": "rbxassetid://108252944117055"
+    },
+    {
+      "asset_id": "axe_pack/legendary_divine_judgment_axe",
+      "name": "legendary_divine_judgment_axe",
+      "display_name": "神圣审判斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/078_Legendary_Divine_Judgment_Axe",
+      "dimensions": [
+        7.142,
+        1.65,
+        9.465
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_divine_judgment_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_divine_judgment_axe.png",
+      "icon": "roblox/model/axe_pack/legendary_divine_judgment_axe_icon.png",
+      "icon_source": "rbxassetid://84654147514854"
+    },
+    {
+      "asset_id": "axe_pack/legendary_inferno_dragon_cleaver",
+      "name": "legendary_inferno_dragon_cleaver",
+      "display_name": "炼狱龙劈斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/079_Legendary_Inferno_Dragon_Cleaver",
+      "dimensions": [
+        5.4,
+        1.413,
+        9.698
+      ],
+      "parts": 5,
+      "output": "roblox/model/axe_pack/legendary_inferno_dragon_cleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_inferno_dragon_cleaver.png",
+      "icon": "roblox/model/axe_pack/legendary_inferno_dragon_cleaver_icon.png",
+      "icon_source": "rbxassetid://136852466257406"
+    },
+    {
+      "asset_id": "axe_pack/legendary_royal_starfall_axe",
+      "name": "legendary_royal_starfall_axe",
+      "display_name": "皇家星落斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/080_Legendary_Royal_Starfall_Axe",
+      "dimensions": [
+        6.863,
+        1.65,
+        9.315
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/legendary_royal_starfall_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_royal_starfall_axe.png",
+      "icon": "roblox/model/axe_pack/legendary_royal_starfall_axe_icon.png",
+      "icon_source": "rbxassetid://89932486855079"
+    },
+    {
+      "asset_id": "axe_pack/legendary_ancient_worldbreaker",
+      "name": "legendary_ancient_worldbreaker",
+      "display_name": "远古碎世斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/081_Legendary_Ancient_Worldbreaker",
+      "dimensions": [
+        6.032,
+        1.413,
+        8.962
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/legendary_ancient_worldbreaker.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_ancient_worldbreaker.png",
+      "icon": "roblox/model/axe_pack/legendary_ancient_worldbreaker_icon.png",
+      "icon_source": "rbxassetid://118856483710950"
+    },
+    {
+      "asset_id": "axe_pack/legendary_ocean_king_leviathan_axe",
+      "name": "legendary_ocean_king_leviathan_axe",
+      "display_name": "海王利维坦斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/082_Legendary_Ocean_King_Leviathan_Axe",
+      "dimensions": [
+        7.5,
+        1.413,
+        9.589
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/legendary_ocean_king_leviathan_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_ocean_king_leviathan_axe.png",
+      "icon": "roblox/model/axe_pack/legendary_ocean_king_leviathan_axe_icon.png",
+      "icon_source": "rbxassetid://84265069387652"
+    },
+    {
+      "asset_id": "axe_pack/legendary_eternal_grove_guardian",
+      "name": "legendary_eternal_grove_guardian",
+      "display_name": "永恒林地守护斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/083_Legendary_Eternal_Grove_Guardian",
+      "dimensions": [
+        7.015,
+        1.413,
+        9.501
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_eternal_grove_guardian.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_eternal_grove_guardian.png",
+      "icon": "roblox/model/axe_pack/legendary_eternal_grove_guardian_icon.png",
+      "icon_source": "rbxassetid://106427927339481"
+    },
+    {
+      "asset_id": "axe_pack/legendary_blood_emperor_headsman",
+      "name": "legendary_blood_emperor_headsman",
+      "display_name": "血帝刽子手斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/084_Legendary_Blood_Emperor_Headsman",
+      "dimensions": [
+        5.092,
+        1.413,
+        9.388
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_blood_emperor_headsman.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_blood_emperor_headsman.png",
+      "icon": "roblox/model/axe_pack/legendary_blood_emperor_headsman_icon.png",
+      "icon_source": "rbxassetid://83432050579823"
+    },
+    {
+      "asset_id": "axe_pack/legendary_moonveil_seraph_greataxe",
+      "name": "legendary_moonveil_seraph_greataxe",
+      "display_name": "月纱炽天使巨斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/085_Legendary_Moonveil_Seraph_Greataxe",
+      "dimensions": [
+        6.863,
+        1.083,
+        9.403
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_moonveil_seraph_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_moonveil_seraph_greataxe.png",
+      "icon": "roblox/model/axe_pack/legendary_moonveil_seraph_greataxe_icon.png",
+      "icon_source": "rbxassetid://128116249154783"
+    },
+    {
+      "asset_id": "axe_pack/legendary_amber_sun_monarch_axe",
+      "name": "legendary_amber_sun_monarch_axe",
+      "display_name": "琥珀太阳君王斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/086_Legendary_Amber_Sun_Monarch_Axe",
+      "dimensions": [
+        7.024,
+        1.083,
+        9.119
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/legendary_amber_sun_monarch_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_amber_sun_monarch_axe.png",
+      "icon": "roblox/model/axe_pack/legendary_amber_sun_monarch_axe_icon.png",
+      "icon_source": "rbxassetid://98058875933591"
+    },
+    {
+      "asset_id": "axe_pack/legendary_thunderlord_crownsplitter",
+      "name": "legendary_thunderlord_crownsplitter",
+      "display_name": "雷霆领主裂冠斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/087_Legendary_Thunderlord_Crownsplitter",
+      "dimensions": [
+        5.834,
+        1.413,
+        10.047
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_thunderlord_crownsplitter.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_thunderlord_crownsplitter.png",
+      "icon": "roblox/model/axe_pack/legendary_thunderlord_crownsplitter_icon.png",
+      "icon_source": "rbxassetid://116735740339682"
+    },
+    {
+      "asset_id": "axe_pack/legendary_runeforge_mountain_king",
+      "name": "legendary_runeforge_mountain_king",
+      "display_name": "符文熔炉山王斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/088_Legendary_Runeforge_Mountain_King",
+      "dimensions": [
+        6.644,
+        1.413,
+        8.986
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/legendary_runeforge_mountain_king.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_runeforge_mountain_king.png",
+      "icon": "roblox/model/axe_pack/legendary_runeforge_mountain_king_icon.png",
+      "icon_source": "rbxassetid://82707205351264"
+    },
+    {
+      "asset_id": "axe_pack/legendary_nightfire_demon_cleaver",
+      "name": "legendary_nightfire_demon_cleaver",
+      "display_name": "夜火恶魔劈斧（传说）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "传说",
+        "传说武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/05_Legendary/089_Legendary_Nightfire_Demon_Cleaver",
+      "dimensions": [
+        5.334,
+        1.413,
+        10.239
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/legendary_nightfire_demon_cleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/legendary_nightfire_demon_cleaver.png",
+      "icon": "roblox/model/axe_pack/legendary_nightfire_demon_cleaver_icon.png",
+      "icon_source": "rbxassetid://90894230561451"
+    },
+    {
+      "asset_id": "axe_pack/secret_voidreaver_executioner_axe",
+      "name": "secret_voidreaver_executioner_axe",
+      "display_name": "虚空掠夺处刑斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/05_Secret_Voidreaver_Executioner_Axe",
+      "dimensions": [
+        6.558,
+        1.513,
+        9.437
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/secret_voidreaver_executioner_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_voidreaver_executioner_axe.png",
+      "icon": "roblox/model/axe_pack/secret_voidreaver_executioner_axe_icon.png",
+      "icon_source": "rbxassetid://108065367138760"
+    },
+    {
+      "asset_id": "axe_pack/secret_reality_splitter",
+      "name": "secret_reality_splitter",
+      "display_name": "现实撕裂斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/090_Secret_Reality_Splitter",
+      "dimensions": [
+        6.726,
+        1.181,
+        11.13
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_reality_splitter.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_reality_splitter.png",
+      "icon": "roblox/model/axe_pack/secret_reality_splitter_icon.png",
+      "icon_source": "rbxassetid://122350740710584"
+    },
+    {
+      "asset_id": "axe_pack/secret_eternal_eclipse_greataxe",
+      "name": "secret_eternal_eclipse_greataxe",
+      "display_name": "永恒日蚀巨斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/091_Secret_Eternal_Eclipse_Greataxe",
+      "dimensions": [
+        8.39,
+        1.181,
+        10.186
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/secret_eternal_eclipse_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_eternal_eclipse_greataxe.png",
+      "icon": "roblox/model/axe_pack/secret_eternal_eclipse_greataxe_icon.png",
+      "icon_source": "rbxassetid://110335465251337"
+    },
+    {
+      "asset_id": "axe_pack/secret_abyssal_worldcleaver",
+      "name": "secret_abyssal_worldcleaver",
+      "display_name": "深渊劈世斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/092_Secret_Abyssal_Worldcleaver",
+      "dimensions": [
+        7.222,
+        1.505,
+        11.464
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_abyssal_worldcleaver.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_abyssal_worldcleaver.png",
+      "icon": "roblox/model/axe_pack/secret_abyssal_worldcleaver_icon.png",
+      "icon_source": "rbxassetid://130254581278138"
+    },
+    {
+      "asset_id": "axe_pack/secret_godfall_executioner",
+      "name": "secret_godfall_executioner",
+      "display_name": "神陨处刑斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/093_Secret_Godfall_Executioner",
+      "dimensions": [
+        7.822,
+        1.742,
+        11.264
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_godfall_executioner.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_godfall_executioner.png",
+      "icon": "roblox/model/axe_pack/secret_godfall_executioner_icon.png",
+      "icon_source": "rbxassetid://88450698569713"
+    },
+    {
+      "asset_id": "axe_pack/secret_celestial_ruin_greataxe",
+      "name": "secret_celestial_ruin_greataxe",
+      "display_name": "天界废墟巨斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/094_Secret_Celestial_Ruin_Greataxe",
+      "dimensions": [
+        8.172,
+        1.742,
+        10.338
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/secret_celestial_ruin_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_celestial_ruin_greataxe.png",
+      "icon": "roblox/model/axe_pack/secret_celestial_ruin_greataxe_icon.png",
+      "icon_source": "rbxassetid://99403417464082"
+    },
+    {
+      "asset_id": "axe_pack/secret_corrupted_titan_axe",
+      "name": "secret_corrupted_titan_axe",
+      "display_name": "腐化泰坦斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/095_Secret_Corrupted_Titan_Axe",
+      "dimensions": [
+        6.904,
+        1.505,
+        11.264
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_corrupted_titan_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_corrupted_titan_axe.png",
+      "icon": "roblox/model/axe_pack/secret_corrupted_titan_axe_icon.png",
+      "icon_source": "rbxassetid://89570595465249"
+    },
+    {
+      "asset_id": "axe_pack/secret_final_judgment_greataxe",
+      "name": "secret_final_judgment_greataxe",
+      "display_name": "最终审判巨斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/096_Secret_Final_Judgment_Greataxe",
+      "dimensions": [
+        8.107,
+        1.505,
+        10.259
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_final_judgment_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_final_judgment_greataxe.png",
+      "icon": "roblox/model/axe_pack/secret_final_judgment_greataxe_icon.png",
+      "icon_source": "rbxassetid://90889841952503"
+    },
+    {
+      "asset_id": "axe_pack/secret_void_dragon_executioner",
+      "name": "secret_void_dragon_executioner",
+      "display_name": "虚空龙处刑斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/097_Secret_Void_Dragon_Executioner",
+      "dimensions": [
+        7.968,
+        1.505,
+        11.614
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_void_dragon_executioner.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_void_dragon_executioner.png",
+      "icon": "roblox/model/axe_pack/secret_void_dragon_executioner_icon.png",
+      "icon_source": "rbxassetid://116465630565527"
+    },
+    {
+      "asset_id": "axe_pack/secret_infinite_rift_axe",
+      "name": "secret_infinite_rift_axe",
+      "display_name": "无尽裂隙斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/098_Secret_Infinite_Rift_Axe",
+      "dimensions": [
+        8.683,
+        1.181,
+        10.253
+      ],
+      "parts": 6,
+      "output": "roblox/model/axe_pack/secret_infinite_rift_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_infinite_rift_axe.png",
+      "icon": "roblox/model/axe_pack/secret_infinite_rift_axe_icon.png",
+      "icon_source": "rbxassetid://76812452287692"
+    },
+    {
+      "asset_id": "axe_pack/secret_ancient_godslayer_axe",
+      "name": "secret_ancient_godslayer_axe",
+      "display_name": "远古弑神斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/099_Secret_Ancient_Godslayer_Axe",
+      "dimensions": [
+        6.647,
+        1.505,
+        11.321
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/secret_ancient_godslayer_axe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_ancient_godslayer_axe.png",
+      "icon": "roblox/model/axe_pack/secret_ancient_godslayer_axe_icon.png",
+      "icon_source": "rbxassetid://96965619202857"
+    },
+    {
+      "asset_id": "axe_pack/secret_endbringer_greataxe",
+      "name": "secret_endbringer_greataxe",
+      "display_name": "终结者巨斧（秘密）",
+      "keywords": [
+        "斧头",
+        "斧子",
+        "武器",
+        "近战",
+        "秘密",
+        "秘密武器",
+        "巨斧",
+        "双手斧"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Axe Pack BBB.rbxl/Axe Pack BBB.rbxl#Workspace/Axe Pack/Axes/06_Secret/100_Secret_Endbringer_Greataxe",
+      "dimensions": [
+        8.32,
+        1.181,
+        11.605
+      ],
+      "parts": 7,
+      "output": "roblox/model/axe_pack/secret_endbringer_greataxe.rbxm",
+      "preview": "resource/model/axe_pack/previews/secret_endbringer_greataxe.png",
+      "icon": "roblox/model/axe_pack/secret_endbringer_greataxe_icon.png",
+      "icon_source": "rbxassetid://99742852840690"
+    }
+  ]
+}

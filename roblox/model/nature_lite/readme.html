@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自然与露营素材 · Roblox 导入说明</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:30px;line-height:1.3;margin:0 0 16px}h2{font-size:22px;margin:28px 0 10px}h3{font-size:18px;margin:22px 0 8px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{background:#f3f6f1}ul,ol{padding-left:24px}li{margin:6px 0}.back{display:inline-block;margin-bottom:14px;font-size:14px}@media(max-width:680px){main{padding:20px 16px}article{padding:20px}th,td{padding:8px;font-size:14px}}</style>
+</head>
+<body>
+<main>
+<a class="back" href="../../../conventions.html">资源整理规范</a> · <a class="back" href="../../../index.html">使用手册</a>
+<article>
+<h1>自然与露营素材 · Roblox 导入说明</h1>
+<p>浏览预览见 <code>../../../resource/model/nature_lite/index.html</code>。本目录含 31 个 FBX 和共享 <code>colormap.png</code>，每次导出整包覆盖；资产清单与参数见 <code>../../../catalog/nature_lite.json</code>。</p>
+<p>每件有两个 FBX，颜色相同：<code>&lt;名字&gt;.fbx</code> 带 UV 和调色板贴图；<code>&lt;名字&gt;_vc.fbx</code> 把颜色烘焙进顶点色，不带材质和贴图，导入后不用再上传或绑定贴图。</p><h2>Studio 导入</h2>
+<ol>
+<li>选择需要的独立 FBX，使用 Studio 的 3D 导入器导入。</li>
+<li>按官方 Blender 工作流，Scale Unit 选择 <strong>Stud</strong>，World Forward 选择 <strong>Front</strong>，World Up 选择 <strong>Top</strong>。文件采用 Z Forward / Y Up、FBX Unit Scale 导出，不额外乘 100 或 0.01。</li>
+<li>FBX 内包含贴图引用并启用内嵌；如导入器未自动识别颜色，使用本目录 <code>colormap.png</code> 作为基础色纹理。</li>
+<li>每个文件仅含一件模型，位于自身落脚原点；参考人物、单位方块和预览设施不在交付文件中。</li>
+<li>检查模型尺寸、颜色、底部位置和朝向，再按游戏需求配置 Anchored、碰撞及双面显示。薄片、草叶、地块或开放端口不能默认当作封闭碰撞体。</li>
+</ol>
+<p>资源库只负责整理和查找，不上传。上传和 ID 管理由游戏工程负责。</p>
+<h2>比例与范围</h2>
+<p>模型库沿用项目参考：人物约高 5.719，单位方块 1×1×1。整包从源 FBX 统一放大 2 倍并转到 Blender Z 轴朝上。保持原包内部尺寸差异；山体较大，草花也保留来源风格，不进行逐件任意缩放。尺寸按 Blender X/Y/Z 记录，导入后向上轴为 Roblox Y。</p>
+<h2>参考</h2>
+<ul>
+<li><a href="https://create.roblox.com/docs/art/blender">Roblox 官方 Blender 工作流</a></li>
+<li><a href="https://create.roblox.com/docs/art/modeling/specifications">Roblox 模型通用规范</a></li>
+</ul>
+</article>
+</main>
+</body>
+</html>

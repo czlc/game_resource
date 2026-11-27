@@ -1,0 +1,44 @@
+{
+  "pack": "studs",
+  "kind": "model",
+  "title": "Studs Models",
+  "source": "source/model/Studs",
+  "tool": "tools/model/parsers/studs.py",
+  "source_sha256": "66aff4bc2c2c305759cd298a80973db23ca0bc82fac0e01050df035433366290",
+  "usage": "把 roblox/model/studs/ 中的 .rbxm 拖进 Studio（或 插入 → 从文件插入），得到由普通 Part 拼成的 Model，颜色就在 Part 上，不需要上传任何东西。",
+  "reference": "block figure of the 5.719-stud reference player, in the Studio previews",
+  "processing": {
+    "scale": 1.0,
+    "units": "Roblox studs, as in the source",
+    "format": "one .rbxm per source file, written by Lune; parts unchanged except moved together so the bottom centre is at the origin, WorldPivot there"
+  },
+  "assets": [
+    {
+      "asset_id": "studs/market_stall",
+      "name": "market_stall",
+      "display_name": "集市摊位 绿白条纹（GEAR 招牌）",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "小摊",
+        "遮阳棚",
+        "条纹",
+        "柜台",
+        "招牌",
+        "装备",
+        "商店"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Studs/MarketStall.rbxm",
+      "dimensions": [
+        14,
+        8.367,
+        12.451
+      ],
+      "parts": 20,
+      "output": "roblox/model/studs/market_stall.rbxm",
+      "preview": "resource/model/studs/previews/market_stall.png"
+    }
+  ]
+}

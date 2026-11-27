@@ -1,0 +1,4675 @@
+{
+  "pack": "cute_marketplace",
+  "kind": "model",
+  "title": "Marketplace Cute Series",
+  "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage",
+  "tool": "tools/model/parsers/cute_marketplace.py",
+  "usage": "FBX 按 roblox/model/cute_marketplace/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/cute_marketplace/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/cute_marketplace/library.blend",
+  "processing": {
+    "scale": 3.2,
+    "units": "Unity metres x3.2 (1.8 m = player): stalls ~10 studs, biggest tent ~15 studs",
+    "axis": "FBX import to Z-up; prefab transforms Unity Y-up to Z-up; baskets 02-05 turned upright",
+    "pivot": "bottom 1% support-band center",
+    "material": "one palette material (Marketplace Color.psd as lossless PNG, Closest), embedded and beside the FBX; Stall 07/09 canopies vivid"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/cute_marketplace/marketplace_color.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "cute_marketplace/basket_set_01",
+      "name": "basket_set_01",
+      "display_name": "装货篮子 面包 01",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 01.prefab",
+      "dimensions": [
+        2.101,
+        2.101,
+        1.922
+      ],
+      "triangles": 1024,
+      "output": "roblox/model/cute_marketplace/basket_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_02",
+      "name": "basket_set_02",
+      "display_name": "装货篮子 凿子、锤子 02",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "凿子",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 02.prefab",
+      "dimensions": [
+        2.241,
+        2.341,
+        2.439
+      ],
+      "triangles": 1070,
+      "output": "roblox/model/cute_marketplace/basket_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_03",
+      "name": "basket_set_03",
+      "display_name": "装货篮子 面包 03",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 03.prefab",
+      "dimensions": [
+        2.275,
+        2.888,
+        3.584
+      ],
+      "triangles": 568,
+      "output": "roblox/model/cute_marketplace/basket_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_04",
+      "name": "basket_set_04",
+      "display_name": "装货篮子 甜瓜 04",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 04.prefab",
+      "dimensions": [
+        2.275,
+        2.888,
+        4.184
+      ],
+      "triangles": 518,
+      "output": "roblox/model/cute_marketplace/basket_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_05",
+      "name": "basket_set_05",
+      "display_name": "装货篮子 苹果 05",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 05.prefab",
+      "dimensions": [
+        2.626,
+        3.334,
+        1.354
+      ],
+      "triangles": 542,
+      "output": "roblox/model/cute_marketplace/basket_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_06",
+      "name": "basket_set_06",
+      "display_name": "装货篮子 鱼 06",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 06.prefab",
+      "dimensions": [
+        3.783,
+        4.803,
+        0.838
+      ],
+      "triangles": 752,
+      "output": "roblox/model/cute_marketplace/basket_set_06.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_06_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_06.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_07",
+      "name": "basket_set_07",
+      "display_name": "装货篮子 鱼 07",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 07.prefab",
+      "dimensions": [
+        3.783,
+        4.803,
+        0.79
+      ],
+      "triangles": 640,
+      "output": "roblox/model/cute_marketplace/basket_set_07.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_07_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_07.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_08",
+      "name": "basket_set_08",
+      "display_name": "装货篮子 鱼 08",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 08.prefab",
+      "dimensions": [
+        3.937,
+        4.803,
+        0.793
+      ],
+      "triangles": 704,
+      "output": "roblox/model/cute_marketplace/basket_set_08.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_08_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_08.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_09",
+      "name": "basket_set_09",
+      "display_name": "装货篮子 胡萝卜 09",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "胡萝卜",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 09.prefab",
+      "dimensions": [
+        2.626,
+        3.334,
+        1.294
+      ],
+      "triangles": 396,
+      "output": "roblox/model/cute_marketplace/basket_set_09.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_09_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_09.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_10",
+      "name": "basket_set_10",
+      "display_name": "装货篮子 绿瓜 10",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 10.prefab",
+      "dimensions": [
+        3.19,
+        4.049,
+        1.503
+      ],
+      "triangles": 644,
+      "output": "roblox/model/cute_marketplace/basket_set_10.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_10_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_10.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_11",
+      "name": "basket_set_11",
+      "display_name": "装货篮子 绿瓜 11",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 11.prefab",
+      "dimensions": [
+        3.19,
+        4.049,
+        1.503
+      ],
+      "triangles": 504,
+      "output": "roblox/model/cute_marketplace/basket_set_11.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_11_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_11.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_12",
+      "name": "basket_set_12",
+      "display_name": "装货篮子 南瓜 12",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 12.prefab",
+      "dimensions": [
+        3.19,
+        4.049,
+        2.499
+      ],
+      "triangles": 472,
+      "output": "roblox/model/cute_marketplace/basket_set_12.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_12_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_12.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_13",
+      "name": "basket_set_13",
+      "display_name": "装货篮子 苹果 13",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 13.prefab",
+      "dimensions": [
+        3.19,
+        4.049,
+        1.849
+      ],
+      "triangles": 542,
+      "output": "roblox/model/cute_marketplace/basket_set_13.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_13_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_13.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_14",
+      "name": "basket_set_14",
+      "display_name": "装货篮子 面包 14",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 14.prefab",
+      "dimensions": [
+        2.293,
+        2.293,
+        1.601
+      ],
+      "triangles": 608,
+      "output": "roblox/model/cute_marketplace/basket_set_14.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_14_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_14.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_15",
+      "name": "basket_set_15",
+      "display_name": "装货篮子 剑 15",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 15.prefab",
+      "dimensions": [
+        2.293,
+        3.807,
+        1.135
+      ],
+      "triangles": 406,
+      "output": "roblox/model/cute_marketplace/basket_set_15.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_15_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_15.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_16",
+      "name": "basket_set_16",
+      "display_name": "装货篮子 剪刀 16",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "剪刀",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 16.prefab",
+      "dimensions": [
+        2.781,
+        2.729,
+        1.639
+      ],
+      "triangles": 1052,
+      "output": "roblox/model/cute_marketplace/basket_set_16.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_16_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_16.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_17",
+      "name": "basket_set_17",
+      "display_name": "装货篮子 凿子、剪刀 17",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "凿子",
+        "剪刀",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 17.prefab",
+      "dimensions": [
+        2.543,
+        2.67,
+        2.533
+      ],
+      "triangles": 942,
+      "output": "roblox/model/cute_marketplace/basket_set_17.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_17_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_17.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_18",
+      "name": "basket_set_18",
+      "display_name": "装货篮子 鱼 18",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 18.prefab",
+      "dimensions": [
+        2.508,
+        3.043,
+        2.599
+      ],
+      "triangles": 624,
+      "output": "roblox/model/cute_marketplace/basket_set_18.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_18_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_18.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_19",
+      "name": "basket_set_19",
+      "display_name": "装货篮子 鱼 19",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 19.prefab",
+      "dimensions": [
+        2.475,
+        3.043,
+        2.854
+      ],
+      "triangles": 512,
+      "output": "roblox/model/cute_marketplace/basket_set_19.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_19_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_19.png"
+    },
+    {
+      "asset_id": "cute_marketplace/basket_set_20",
+      "name": "basket_set_20",
+      "display_name": "装货篮子 鱼 20",
+      "keywords": [
+        "篮子",
+        "筐",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Container",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Baskets and Pails/Basket CT 20.prefab",
+      "dimensions": [
+        2.471,
+        3.138,
+        1.968
+      ],
+      "triangles": 480,
+      "output": "roblox/model/cute_marketplace/basket_set_20.fbx",
+      "output_vc": "roblox/model/cute_marketplace/basket_set_20_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/basket_set_20.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_01",
+      "name": "crate_set_01",
+      "display_name": "装货木箱 剑、盾牌 01",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "剑",
+        "盾牌",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 01.prefab",
+      "dimensions": [
+        5.361,
+        3.73,
+        2.4
+      ],
+      "triangles": 1728,
+      "output": "roblox/model/cute_marketplace/crate_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_02",
+      "name": "crate_set_02",
+      "display_name": "装货木箱 胡萝卜 02",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "胡萝卜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 02.prefab",
+      "dimensions": [
+        2.992,
+        2.526,
+        1.912
+      ],
+      "triangles": 1052,
+      "output": "roblox/model/cute_marketplace/crate_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_03",
+      "name": "crate_set_03",
+      "display_name": "装货木箱 苹果 03",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 03.prefab",
+      "dimensions": [
+        2.463,
+        1.607,
+        2.077
+      ],
+      "triangles": 568,
+      "output": "roblox/model/cute_marketplace/crate_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_04",
+      "name": "crate_set_04",
+      "display_name": "装货木箱 苹果 04",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 04.prefab",
+      "dimensions": [
+        2.533,
+        1.6,
+        2.184
+      ],
+      "triangles": 356,
+      "output": "roblox/model/cute_marketplace/crate_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_05",
+      "name": "crate_set_05",
+      "display_name": "装货木箱 甜瓜 05",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 05.prefab",
+      "dimensions": [
+        2.181,
+        1.275,
+        1.495
+      ],
+      "triangles": 294,
+      "output": "roblox/model/cute_marketplace/crate_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_06",
+      "name": "crate_set_06",
+      "display_name": "装货木箱 土豆 06",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "土豆",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 06.prefab",
+      "dimensions": [
+        2.942,
+        2.199,
+        1.223
+      ],
+      "triangles": 582,
+      "output": "roblox/model/cute_marketplace/crate_set_06.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_06_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_06.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_07",
+      "name": "crate_set_07",
+      "display_name": "装货木箱 绿瓜 07",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 07.prefab",
+      "dimensions": [
+        2.942,
+        2.199,
+        1.056
+      ],
+      "triangles": 484,
+      "output": "roblox/model/cute_marketplace/crate_set_07.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_07_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_07.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_08",
+      "name": "crate_set_08",
+      "display_name": "装货木箱 南瓜 08",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 08.prefab",
+      "dimensions": [
+        2.942,
+        2.601,
+        2.343
+      ],
+      "triangles": 738,
+      "output": "roblox/model/cute_marketplace/crate_set_08.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_08_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_08.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_09",
+      "name": "crate_set_09",
+      "display_name": "装货木箱 苹果、梨 09",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "苹果",
+        "梨",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 09.prefab",
+      "dimensions": [
+        4.258,
+        2.144,
+        1.853
+      ],
+      "triangles": 910,
+      "output": "roblox/model/cute_marketplace/crate_set_09.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_09_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_09.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_10",
+      "name": "crate_set_10",
+      "display_name": "装货木箱 番茄 10",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 10.prefab",
+      "dimensions": [
+        2.942,
+        2.601,
+        1.7
+      ],
+      "triangles": 509,
+      "output": "roblox/model/cute_marketplace/crate_set_10.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_10_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_10.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_11",
+      "name": "crate_set_11",
+      "display_name": "装货木箱 鱼 11",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 11.prefab",
+      "dimensions": [
+        2.942,
+        2.199,
+        1.056
+      ],
+      "triangles": 450,
+      "output": "roblox/model/cute_marketplace/crate_set_11.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_11_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_11.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_12",
+      "name": "crate_set_12",
+      "display_name": "装货木箱 鱼 12",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 12.prefab",
+      "dimensions": [
+        4.725,
+        2.144,
+        1.322
+      ],
+      "triangles": 866,
+      "output": "roblox/model/cute_marketplace/crate_set_12.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_12_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_12.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_13",
+      "name": "crate_set_13",
+      "display_name": "装货木箱 鱼 13",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 13.prefab",
+      "dimensions": [
+        3.735,
+        2.199,
+        1.523
+      ],
+      "triangles": 380,
+      "output": "roblox/model/cute_marketplace/crate_set_13.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_13_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_13.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_14",
+      "name": "crate_set_14",
+      "display_name": "装货木箱 胡萝卜、甜瓜 14",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "胡萝卜",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 14.prefab",
+      "dimensions": [
+        5.493,
+        4.659,
+        2.325
+      ],
+      "triangles": 2394,
+      "output": "roblox/model/cute_marketplace/crate_set_14.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_14_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_14.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_15",
+      "name": "crate_set_15",
+      "display_name": "装货木箱 肉、鱼 15",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "肉",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 15.prefab",
+      "dimensions": [
+        6.343,
+        3.032,
+        3.157
+      ],
+      "triangles": 1172,
+      "output": "roblox/model/cute_marketplace/crate_set_15.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_15_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_15.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_16",
+      "name": "crate_set_16",
+      "display_name": "装货木箱 甜瓜 16",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 16.prefab",
+      "dimensions": [
+        2.992,
+        2.526,
+        2.645
+      ],
+      "triangles": 916,
+      "output": "roblox/model/cute_marketplace/crate_set_16.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_16_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_16.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_17",
+      "name": "crate_set_17",
+      "display_name": "装货木箱 肉 17",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 17.prefab",
+      "dimensions": [
+        4.258,
+        2.144,
+        1.502
+      ],
+      "triangles": 542,
+      "output": "roblox/model/cute_marketplace/crate_set_17.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_17_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_17.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_18",
+      "name": "crate_set_18",
+      "display_name": "装货木箱 面包 18",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 18.prefab",
+      "dimensions": [
+        2.942,
+        2.199,
+        1.164
+      ],
+      "triangles": 414,
+      "output": "roblox/model/cute_marketplace/crate_set_18.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_18_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_18.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_19",
+      "name": "crate_set_19",
+      "display_name": "装货木箱 面包 19",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 19.prefab",
+      "dimensions": [
+        2.942,
+        2.601,
+        1.603
+      ],
+      "triangles": 638,
+      "output": "roblox/model/cute_marketplace/crate_set_19.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_19_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_19.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_20",
+      "name": "crate_set_20",
+      "display_name": "装货木箱 面包 20",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 20.prefab",
+      "dimensions": [
+        2.942,
+        2.601,
+        1.603
+      ],
+      "triangles": 594,
+      "output": "roblox/model/cute_marketplace/crate_set_20.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_20_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_20.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_21",
+      "name": "crate_set_21",
+      "display_name": "装货木箱 剑 21",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 21.prefab",
+      "dimensions": [
+        4.787,
+        6.822,
+        1.322
+      ],
+      "triangles": 1294,
+      "output": "roblox/model/cute_marketplace/crate_set_21.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_21_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_21.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_22",
+      "name": "crate_set_22",
+      "display_name": "装货木箱 剑 22",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 22.prefab",
+      "dimensions": [
+        5.444,
+        7.549,
+        3.324
+      ],
+      "triangles": 1702,
+      "output": "roblox/model/cute_marketplace/crate_set_22.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_22_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_22.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_23",
+      "name": "crate_set_23",
+      "display_name": "装货木箱 绿瓜 23",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 23.prefab",
+      "dimensions": [
+        2.533,
+        1.6,
+        1.678
+      ],
+      "triangles": 458,
+      "output": "roblox/model/cute_marketplace/crate_set_23.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_23_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_23.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_24",
+      "name": "crate_set_24",
+      "display_name": "装货木箱 肉 24",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 24.prefab",
+      "dimensions": [
+        2.942,
+        2.199,
+        1.173
+      ],
+      "triangles": 398,
+      "output": "roblox/model/cute_marketplace/crate_set_24.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_24_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_24.png"
+    },
+    {
+      "asset_id": "cute_marketplace/crate_set_25",
+      "name": "crate_set_25",
+      "display_name": "装货木箱 盾牌、火钳 25",
+      "keywords": [
+        "木箱",
+        "货箱",
+        "装货",
+        "集市",
+        "盾牌",
+        "火钳",
+        "组合"
+      ],
+      "category": "Prop/Crate",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Crates/Crate CT 25.prefab",
+      "dimensions": [
+        4.258,
+        2.275,
+        2.802
+      ],
+      "triangles": 980,
+      "output": "roblox/model/cute_marketplace/crate_set_25.fbx",
+      "output_vc": "roblox/model/cute_marketplace/crate_set_25_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/crate_set_25.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_01",
+      "name": "food_set_01",
+      "display_name": "食物堆 肉 01",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 01.prefab",
+      "dimensions": [
+        2.637,
+        2.312,
+        0.765
+      ],
+      "triangles": 312,
+      "output": "roblox/model/cute_marketplace/food_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_02",
+      "name": "food_set_02",
+      "display_name": "食物堆 肉 02",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 02.prefab",
+      "dimensions": [
+        2.303,
+        3.092,
+        1.042
+      ],
+      "triangles": 534,
+      "output": "roblox/model/cute_marketplace/food_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_03",
+      "name": "food_set_03",
+      "display_name": "食物堆 肉 03",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 03.prefab",
+      "dimensions": [
+        3.484,
+        2.816,
+        0.837
+      ],
+      "triangles": 400,
+      "output": "roblox/model/cute_marketplace/food_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_04",
+      "name": "food_set_04",
+      "display_name": "食物堆 鱼 04",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 04.prefab",
+      "dimensions": [
+        2.262,
+        2.602,
+        0.511
+      ],
+      "triangles": 624,
+      "output": "roblox/model/cute_marketplace/food_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_05",
+      "name": "food_set_05",
+      "display_name": "食物堆 鱼 05",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 05.prefab",
+      "dimensions": [
+        3.152,
+        2.498,
+        0.605
+      ],
+      "triangles": 624,
+      "output": "roblox/model/cute_marketplace/food_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_06",
+      "name": "food_set_06",
+      "display_name": "食物堆 鱼 06",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 06.prefab",
+      "dimensions": [
+        2.616,
+        1.791,
+        0.528
+      ],
+      "triangles": 480,
+      "output": "roblox/model/cute_marketplace/food_set_06.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_06_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_06.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_07",
+      "name": "food_set_07",
+      "display_name": "食物堆 鱼 07",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 07.prefab",
+      "dimensions": [
+        2.508,
+        3.811,
+        0.291
+      ],
+      "triangles": 880,
+      "output": "roblox/model/cute_marketplace/food_set_07.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_07_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_07.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_08",
+      "name": "food_set_08",
+      "display_name": "食物堆 苹果 08",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 08.prefab",
+      "dimensions": [
+        1.494,
+        1.53,
+        0.75
+      ],
+      "triangles": 318,
+      "output": "roblox/model/cute_marketplace/food_set_08.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_08_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_08.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_09",
+      "name": "food_set_09",
+      "display_name": "食物堆 苹果 09",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 09.prefab",
+      "dimensions": [
+        1.494,
+        1.53,
+        1.259
+      ],
+      "triangles": 424,
+      "output": "roblox/model/cute_marketplace/food_set_09.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_09_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_09.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_10",
+      "name": "food_set_10",
+      "display_name": "食物堆 苹果 10",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 10.prefab",
+      "dimensions": [
+        1.56,
+        1.544,
+        0.831
+      ],
+      "triangles": 318,
+      "output": "roblox/model/cute_marketplace/food_set_10.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_10_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_10.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_11",
+      "name": "food_set_11",
+      "display_name": "食物堆 面包 11",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 11.prefab",
+      "dimensions": [
+        1.721,
+        1.599,
+        0.726
+      ],
+      "triangles": 344,
+      "output": "roblox/model/cute_marketplace/food_set_11.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_11_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_11.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_12",
+      "name": "food_set_12",
+      "display_name": "食物堆 面包 12",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 12.prefab",
+      "dimensions": [
+        1.683,
+        1.683,
+        0.715
+      ],
+      "triangles": 396,
+      "output": "roblox/model/cute_marketplace/food_set_12.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_12_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_12.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_13",
+      "name": "food_set_13",
+      "display_name": "食物堆 面包 13",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 13.prefab",
+      "dimensions": [
+        1.573,
+        1.552,
+        0.793
+      ],
+      "triangles": 264,
+      "output": "roblox/model/cute_marketplace/food_set_13.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_13_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_13.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_14",
+      "name": "food_set_14",
+      "display_name": "食物堆 面包 14",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 14.prefab",
+      "dimensions": [
+        1.236,
+        1.544,
+        0.441
+      ],
+      "triangles": 540,
+      "output": "roblox/model/cute_marketplace/food_set_14.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_14_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_14.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_15",
+      "name": "food_set_15",
+      "display_name": "食物堆 面包 15",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 15.prefab",
+      "dimensions": [
+        1.146,
+        1.348,
+        0.664
+      ],
+      "triangles": 360,
+      "output": "roblox/model/cute_marketplace/food_set_15.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_15_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_15.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_16",
+      "name": "food_set_16",
+      "display_name": "食物堆 胡萝卜 16",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "胡萝卜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 16.prefab",
+      "dimensions": [
+        1.378,
+        1.118,
+        0.405
+      ],
+      "triangles": 258,
+      "output": "roblox/model/cute_marketplace/food_set_16.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_16_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_16.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_17",
+      "name": "food_set_17",
+      "display_name": "食物堆 胡萝卜 17",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "胡萝卜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 17.prefab",
+      "dimensions": [
+        1.495,
+        0.694,
+        0.405
+      ],
+      "triangles": 172,
+      "output": "roblox/model/cute_marketplace/food_set_17.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_17_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_17.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_18",
+      "name": "food_set_18",
+      "display_name": "食物堆 甜瓜 18",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 18.prefab",
+      "dimensions": [
+        2.459,
+        2.763,
+        1.269
+      ],
+      "triangles": 588,
+      "output": "roblox/model/cute_marketplace/food_set_18.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_18_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_18.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_19",
+      "name": "food_set_19",
+      "display_name": "食物堆 甜瓜 19",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 19.prefab",
+      "dimensions": [
+        2.977,
+        2.816,
+        1.772
+      ],
+      "triangles": 882,
+      "output": "roblox/model/cute_marketplace/food_set_19.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_19_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_19.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_20",
+      "name": "food_set_20",
+      "display_name": "食物堆 南瓜、甜瓜 20",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "南瓜",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 20.prefab",
+      "dimensions": [
+        2.678,
+        2.711,
+        1.574
+      ],
+      "triangles": 790,
+      "output": "roblox/model/cute_marketplace/food_set_20.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_20_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_20.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_21",
+      "name": "food_set_21",
+      "display_name": "食物堆 绿瓜 21",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 21.prefab",
+      "dimensions": [
+        1.536,
+        1.201,
+        0.494
+      ],
+      "triangles": 280,
+      "output": "roblox/model/cute_marketplace/food_set_21.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_21_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_21.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_22",
+      "name": "food_set_22",
+      "display_name": "食物堆 绿瓜 22",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 22.prefab",
+      "dimensions": [
+        1.452,
+        1.494,
+        0.904
+      ],
+      "triangles": 700,
+      "output": "roblox/model/cute_marketplace/food_set_22.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_22_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_22.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_23",
+      "name": "food_set_23",
+      "display_name": "食物堆 梨 23",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "梨",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 23.prefab",
+      "dimensions": [
+        1.522,
+        1.49,
+        0.964
+      ],
+      "triangles": 366,
+      "output": "roblox/model/cute_marketplace/food_set_23.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_23_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_23.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_24",
+      "name": "food_set_24",
+      "display_name": "食物堆 土豆 24",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "土豆",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 24.prefab",
+      "dimensions": [
+        1.464,
+        1.268,
+        0.577
+      ],
+      "triangles": 204,
+      "output": "roblox/model/cute_marketplace/food_set_24.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_24_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_24.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_25",
+      "name": "food_set_25",
+      "display_name": "食物堆 南瓜 25",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 25.prefab",
+      "dimensions": [
+        2.561,
+        2.658,
+        1.713
+      ],
+      "triangles": 992,
+      "output": "roblox/model/cute_marketplace/food_set_25.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_25_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_25.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_26",
+      "name": "food_set_26",
+      "display_name": "食物堆 番茄 26",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 26.prefab",
+      "dimensions": [
+        1.487,
+        1.587,
+        0.599
+      ],
+      "triangles": 267,
+      "output": "roblox/model/cute_marketplace/food_set_26.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_26_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_26.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_27",
+      "name": "food_set_27",
+      "display_name": "食物堆 胡萝卜、土豆 27",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "胡萝卜",
+        "土豆",
+        "甜瓜",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 27.prefab",
+      "dimensions": [
+        3.015,
+        2.714,
+        1.288
+      ],
+      "triangles": 623,
+      "output": "roblox/model/cute_marketplace/food_set_27.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_27_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_27.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_28",
+      "name": "food_set_28",
+      "display_name": "食物堆 番茄、南瓜 28",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "番茄",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 28.prefab",
+      "dimensions": [
+        2.687,
+        2.744,
+        1.108
+      ],
+      "triangles": 763,
+      "output": "roblox/model/cute_marketplace/food_set_28.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_28_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_28.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_29",
+      "name": "food_set_29",
+      "display_name": "食物堆 苹果 29",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "苹果",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 29.prefab",
+      "dimensions": [
+        2.644,
+        2.41,
+        1.345
+      ],
+      "triangles": 742,
+      "output": "roblox/model/cute_marketplace/food_set_29.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_29_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_29.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_30",
+      "name": "food_set_30",
+      "display_name": "食物堆 面包 30",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 30.prefab",
+      "dimensions": [
+        2.213,
+        2.398,
+        0.613
+      ],
+      "triangles": 570,
+      "output": "roblox/model/cute_marketplace/food_set_30.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_30_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_30.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_31",
+      "name": "food_set_31",
+      "display_name": "食物堆 番茄 31",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 31.prefab",
+      "dimensions": [
+        1.499,
+        1.489,
+        0.568
+      ],
+      "triangles": 267,
+      "output": "roblox/model/cute_marketplace/food_set_31.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_31_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_31.png"
+    },
+    {
+      "asset_id": "cute_marketplace/food_set_32",
+      "name": "food_set_32",
+      "display_name": "食物堆 土豆、番茄 32",
+      "keywords": [
+        "食物",
+        "食材",
+        "一堆",
+        "集市",
+        "土豆",
+        "番茄",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Food",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Food/Food CT 32.prefab",
+      "dimensions": [
+        1.875,
+        2.415,
+        0.575
+      ],
+      "triangles": 454,
+      "output": "roblox/model/cute_marketplace/food_set_32.fbx",
+      "output_vc": "roblox/model/cute_marketplace/food_set_32_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/food_set_32.png"
+    },
+    {
+      "asset_id": "cute_marketplace/hay_set_01",
+      "name": "hay_set_01",
+      "display_name": "干草堆 干草捆 01",
+      "keywords": [
+        "干草",
+        "草垛",
+        "农场",
+        "稻草",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Farm",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 01.prefab",
+      "dimensions": [
+        7.489,
+        6.124,
+        3.404
+      ],
+      "triangles": 856,
+      "output": "roblox/model/cute_marketplace/hay_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/hay_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/hay_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/hay_set_02",
+      "name": "hay_set_02",
+      "display_name": "干草堆 干草捆 02",
+      "keywords": [
+        "干草",
+        "草垛",
+        "农场",
+        "稻草",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Farm",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 02.prefab",
+      "dimensions": [
+        7.123,
+        6.488,
+        6.412
+      ],
+      "triangles": 1284,
+      "output": "roblox/model/cute_marketplace/hay_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/hay_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/hay_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/hay_set_03",
+      "name": "hay_set_03",
+      "display_name": "干草堆 干草捆 03",
+      "keywords": [
+        "干草",
+        "草垛",
+        "农场",
+        "稻草",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Farm",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 03.prefab",
+      "dimensions": [
+        7.572,
+        4.225,
+        4.387
+      ],
+      "triangles": 2140,
+      "output": "roblox/model/cute_marketplace/hay_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/hay_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/hay_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/hay_set_04",
+      "name": "hay_set_04",
+      "display_name": "干草堆 干草捆 04",
+      "keywords": [
+        "干草",
+        "草垛",
+        "农场",
+        "稻草",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Farm",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Hay/Hay CT 04.prefab",
+      "dimensions": [
+        7.588,
+        4.784,
+        6.361
+      ],
+      "triangles": 2568,
+      "output": "roblox/model/cute_marketplace/hay_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/hay_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/hay_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_001_set_01",
+      "name": "market_stall_001_set_01",
+      "display_name": "集市摊位 米红条纹 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "水桶",
+        "盾牌",
+        "铁砧",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 01 CT 01.prefab",
+      "dimensions": [
+        17.247,
+        13.549,
+        10.12
+      ],
+      "triangles": 6393,
+      "output": "roblox/model/cute_marketplace/market_stall_001_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_001_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_001_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_001_set_02",
+      "name": "market_stall_001_set_02",
+      "display_name": "集市摊位 米红条纹 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "面包",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 01 CT 02.prefab",
+      "dimensions": [
+        20.649,
+        9.334,
+        10.764
+      ],
+      "triangles": 7112,
+      "output": "roblox/model/cute_marketplace/market_stall_001_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_001_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_001_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_001_set_03",
+      "name": "market_stall_001_set_03",
+      "display_name": "集市摊位 米红条纹 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "绿瓜",
+        "干草捆",
+        "甜瓜",
+        "番茄",
+        "苹果",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 01 CT 03.prefab",
+      "dimensions": [
+        22.356,
+        18.404,
+        10.764
+      ],
+      "triangles": 13047,
+      "output": "roblox/model/cute_marketplace/market_stall_001_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_001_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_001_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_001_set_04",
+      "name": "market_stall_001_set_04",
+      "display_name": "集市摊位 米红条纹 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "肉",
+        "货车",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 01 CT 04.prefab",
+      "dimensions": [
+        23.699,
+        15.094,
+        9.805
+      ],
+      "triangles": 6400,
+      "output": "roblox/model/cute_marketplace/market_stall_001_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_001_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_001_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_001_set_05",
+      "name": "market_stall_001_set_05",
+      "display_name": "集市摊位 米红条纹 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "胡萝卜",
+        "苹果",
+        "南瓜",
+        "绿瓜",
+        "水桶",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 01 CT 05.prefab",
+      "dimensions": [
+        16.86,
+        15.181,
+        9.805
+      ],
+      "triangles": 7268,
+      "output": "roblox/model/cute_marketplace/market_stall_001_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_001_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_001_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_002_set_01",
+      "name": "market_stall_002_set_01",
+      "display_name": "集市摊位 红白条纹 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "盾牌",
+        "水桶",
+        "树桩",
+        "火钳",
+        "货车",
+        "铁砧",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 02 CT 01.prefab",
+      "dimensions": [
+        26.48,
+        18.584,
+        11.472
+      ],
+      "triangles": 10199,
+      "output": "roblox/model/cute_marketplace/market_stall_002_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_002_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_002_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_002_set_02",
+      "name": "market_stall_002_set_02",
+      "display_name": "集市摊位 红白条纹 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "盾牌",
+        "货车",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 02 CT 02.prefab",
+      "dimensions": [
+        16.794,
+        19.228,
+        11.365
+      ],
+      "triangles": 8992,
+      "output": "roblox/model/cute_marketplace/market_stall_002_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_002_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_002_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_002_set_03",
+      "name": "market_stall_002_set_03",
+      "display_name": "集市摊位 红白条纹 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "水桶",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 02 CT 03.prefab",
+      "dimensions": [
+        19.322,
+        17.98,
+        11.324
+      ],
+      "triangles": 11196,
+      "output": "roblox/model/cute_marketplace/market_stall_002_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_002_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_002_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_002_set_04",
+      "name": "market_stall_002_set_04",
+      "display_name": "集市摊位 红白条纹 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "肉",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 02 CT 04.prefab",
+      "dimensions": [
+        26.942,
+        17.458,
+        11.324
+      ],
+      "triangles": 9590,
+      "output": "roblox/model/cute_marketplace/market_stall_002_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_002_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_002_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_002_set_05",
+      "name": "market_stall_002_set_05",
+      "display_name": "集市摊位 红白条纹 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "面包",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 02 CT 05.prefab",
+      "dimensions": [
+        19.275,
+        25.272,
+        12.323
+      ],
+      "triangles": 12530,
+      "output": "roblox/model/cute_marketplace/market_stall_002_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_002_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_002_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_003_set_01",
+      "name": "market_stall_003_set_01",
+      "display_name": "集市摊位 蓝紫条纹 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "土豆",
+        "苹果",
+        "番茄",
+        "梨",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 03 CT 01.prefab",
+      "dimensions": [
+        17.571,
+        12.814,
+        12.33
+      ],
+      "triangles": 7803,
+      "output": "roblox/model/cute_marketplace/market_stall_003_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_003_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_003_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_003_set_02",
+      "name": "market_stall_003_set_02",
+      "display_name": "集市摊位 蓝紫条纹 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "水桶",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 03 CT 02.prefab",
+      "dimensions": [
+        22.432,
+        14.006,
+        12.33
+      ],
+      "triangles": 8808,
+      "output": "roblox/model/cute_marketplace/market_stall_003_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_003_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_003_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_003_set_03",
+      "name": "market_stall_003_set_03",
+      "display_name": "集市摊位 蓝紫条纹 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "火钳",
+        "盾牌",
+        "锤子",
+        "凿子",
+        "剪刀",
+        "树桩",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 03 CT 03.prefab",
+      "dimensions": [
+        25.959,
+        14.921,
+        12.37
+      ],
+      "triangles": 9102,
+      "output": "roblox/model/cute_marketplace/market_stall_003_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_003_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_003_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_003_set_04",
+      "name": "market_stall_003_set_04",
+      "display_name": "集市摊位 蓝紫条纹 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "土豆",
+        "甜瓜",
+        "胡萝卜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 03 CT 04.prefab",
+      "dimensions": [
+        16.426,
+        12.23,
+        12.33
+      ],
+      "triangles": 8780,
+      "output": "roblox/model/cute_marketplace/market_stall_003_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_003_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_003_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_003_set_05",
+      "name": "market_stall_003_set_05",
+      "display_name": "集市摊位 蓝紫条纹 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 03 CT 05.prefab",
+      "dimensions": [
+        16.426,
+        12.23,
+        12.33
+      ],
+      "triangles": 5518,
+      "output": "roblox/model/cute_marketplace/market_stall_003_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_003_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_003_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_004_set_01",
+      "name": "market_stall_004_set_01",
+      "display_name": "集市摊位 黄绿条纹 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 04 CT 01.prefab",
+      "dimensions": [
+        16.098,
+        14.287,
+        10.737
+      ],
+      "triangles": 9416,
+      "output": "roblox/model/cute_marketplace/market_stall_004_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_004_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_004_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_004_set_02",
+      "name": "market_stall_004_set_02",
+      "display_name": "集市摊位 黄绿条纹 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "绿瓜",
+        "南瓜",
+        "水桶",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 04 CT 02.prefab",
+      "dimensions": [
+        21.91,
+        13.591,
+        10.778
+      ],
+      "triangles": 8232,
+      "output": "roblox/model/cute_marketplace/market_stall_004_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_004_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_004_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_004_set_03",
+      "name": "market_stall_004_set_03",
+      "display_name": "集市摊位 黄绿条纹 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剪刀",
+        "盾牌",
+        "剑",
+        "锤子",
+        "凿子",
+        "火钳",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 04 CT 03.prefab",
+      "dimensions": [
+        16.098,
+        13.342,
+        10.737
+      ],
+      "triangles": 8960,
+      "output": "roblox/model/cute_marketplace/market_stall_004_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_004_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_004_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_004_set_04",
+      "name": "market_stall_004_set_04",
+      "display_name": "集市摊位 黄绿条纹 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 04 CT 04.prefab",
+      "dimensions": [
+        16.098,
+        12.472,
+        10.737
+      ],
+      "triangles": 8180,
+      "output": "roblox/model/cute_marketplace/market_stall_004_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_004_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_004_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_004_set_05",
+      "name": "market_stall_004_set_05",
+      "display_name": "集市摊位 黄绿条纹 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "水桶",
+        "铁砧",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 04 CT 05.prefab",
+      "dimensions": [
+        20.855,
+        12.167,
+        10.885
+      ],
+      "triangles": 7691,
+      "output": "roblox/model/cute_marketplace/market_stall_004_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_004_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_004_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_005_set_01",
+      "name": "market_stall_005_set_01",
+      "display_name": "集市摊位 橙粉条纹 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "水桶",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 05 CT 01.prefab",
+      "dimensions": [
+        13.642,
+        11.25,
+        11.89
+      ],
+      "triangles": 6538,
+      "output": "roblox/model/cute_marketplace/market_stall_005_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_005_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_005_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_005_set_02",
+      "name": "market_stall_005_set_02",
+      "display_name": "集市摊位 橙粉条纹 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 05 CT 02.prefab",
+      "dimensions": [
+        16.996,
+        11.25,
+        11.89
+      ],
+      "triangles": 6102,
+      "output": "roblox/model/cute_marketplace/market_stall_005_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_005_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_005_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_005_set_03",
+      "name": "market_stall_005_set_03",
+      "display_name": "集市摊位 橙粉条纹 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "苹果",
+        "番茄",
+        "土豆",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 05 CT 03.prefab",
+      "dimensions": [
+        13.642,
+        11.25,
+        11.89
+      ],
+      "triangles": 5393,
+      "output": "roblox/model/cute_marketplace/market_stall_005_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_005_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_005_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_005_set_04",
+      "name": "market_stall_005_set_04",
+      "display_name": "集市摊位 橙粉条纹 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 05 CT 04.prefab",
+      "dimensions": [
+        13.642,
+        11.25,
+        11.89
+      ],
+      "triangles": 6194,
+      "output": "roblox/model/cute_marketplace/market_stall_005_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_005_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_005_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_005_set_05",
+      "name": "market_stall_005_set_05",
+      "display_name": "集市摊位 橙粉条纹 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "水桶",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 05 CT 05.prefab",
+      "dimensions": [
+        15.072,
+        11.25,
+        11.89
+      ],
+      "triangles": 4788,
+      "output": "roblox/model/cute_marketplace/market_stall_005_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_005_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_005_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_006_set_01",
+      "name": "market_stall_006_set_01",
+      "display_name": "集市摊位 米色 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 06 CT 01.prefab",
+      "dimensions": [
+        13.177,
+        9.334,
+        9.765
+      ],
+      "triangles": 4580,
+      "output": "roblox/model/cute_marketplace/market_stall_006_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_006_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_006_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_006_set_02",
+      "name": "market_stall_006_set_02",
+      "display_name": "集市摊位 米色 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "凿子",
+        "剪刀",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 06 CT 02.prefab",
+      "dimensions": [
+        13.177,
+        11.509,
+        9.913
+      ],
+      "triangles": 5084,
+      "output": "roblox/model/cute_marketplace/market_stall_006_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_006_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_006_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_006_set_03",
+      "name": "market_stall_006_set_03",
+      "display_name": "集市摊位 米色 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 06 CT 03.prefab",
+      "dimensions": [
+        21.798,
+        10.692,
+        9.881
+      ],
+      "triangles": 6510,
+      "output": "roblox/model/cute_marketplace/market_stall_006_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_006_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_006_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_006_set_04",
+      "name": "market_stall_006_set_04",
+      "display_name": "集市摊位 米色 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "绿瓜",
+        "胡萝卜",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 06 CT 04.prefab",
+      "dimensions": [
+        17.09,
+        9.774,
+        9.765
+      ],
+      "triangles": 4998,
+      "output": "roblox/model/cute_marketplace/market_stall_006_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_006_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_006_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_006_set_05",
+      "name": "market_stall_006_set_05",
+      "display_name": "集市摊位 米色 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 06 CT 05.prefab",
+      "dimensions": [
+        14.918,
+        11.147,
+        9.765
+      ],
+      "triangles": 4618,
+      "output": "roblox/model/cute_marketplace/market_stall_006_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_006_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_006_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_007_set_01",
+      "name": "market_stall_007_set_01",
+      "display_name": "集市摊位 白色 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 07 CT 01.prefab",
+      "dimensions": [
+        27.497,
+        18.093,
+        11.324
+      ],
+      "triangles": 10264,
+      "output": "roblox/model/cute_marketplace/market_stall_007_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_007_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_007_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_007_set_02",
+      "name": "market_stall_007_set_02",
+      "display_name": "集市摊位 白色 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 07 CT 02.prefab",
+      "dimensions": [
+        16.794,
+        16.276,
+        11.324
+      ],
+      "triangles": 7230,
+      "output": "roblox/model/cute_marketplace/market_stall_007_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_007_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_007_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_007_set_03",
+      "name": "market_stall_007_set_03",
+      "display_name": "集市摊位 白色 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "南瓜",
+        "绿瓜",
+        "水桶",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 07 CT 03.prefab",
+      "dimensions": [
+        16.794,
+        16.033,
+        11.365
+      ],
+      "triangles": 6360,
+      "output": "roblox/model/cute_marketplace/market_stall_007_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_007_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_007_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_007_set_04",
+      "name": "market_stall_007_set_04",
+      "display_name": "集市摊位 白色 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "货车",
+        "肉",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 07 CT 04.prefab",
+      "dimensions": [
+        29.53,
+        16.631,
+        11.365
+      ],
+      "triangles": 7214,
+      "output": "roblox/model/cute_marketplace/market_stall_007_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_007_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_007_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_007_set_05",
+      "name": "market_stall_007_set_05",
+      "display_name": "集市摊位 白色 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "苹果",
+        "胡萝卜",
+        "梨",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 07 CT 05.prefab",
+      "dimensions": [
+        16.794,
+        13.44,
+        11.324
+      ],
+      "triangles": 6740,
+      "output": "roblox/model/cute_marketplace/market_stall_007_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_007_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_007_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_008_set_01",
+      "name": "market_stall_008_set_01",
+      "display_name": "集市摊位 粉色拱顶 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "剪刀",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 08 CT 01.prefab",
+      "dimensions": [
+        16.426,
+        13.014,
+        12.446
+      ],
+      "triangles": 7862,
+      "output": "roblox/model/cute_marketplace/market_stall_008_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_008_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_008_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_008_set_02",
+      "name": "market_stall_008_set_02",
+      "display_name": "集市摊位 粉色拱顶 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "盾牌",
+        "火钳",
+        "剑",
+        "剪刀",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 08 CT 02.prefab",
+      "dimensions": [
+        16.426,
+        13.481,
+        12.33
+      ],
+      "triangles": 6038,
+      "output": "roblox/model/cute_marketplace/market_stall_008_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_008_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_008_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_008_set_03",
+      "name": "market_stall_008_set_03",
+      "display_name": "集市摊位 粉色拱顶 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 08 CT 03.prefab",
+      "dimensions": [
+        16.426,
+        14.558,
+        12.33
+      ],
+      "triangles": 9028,
+      "output": "roblox/model/cute_marketplace/market_stall_008_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_008_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_008_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_008_set_04",
+      "name": "market_stall_008_set_04",
+      "display_name": "集市摊位 粉色拱顶 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "土豆",
+        "苹果",
+        "番茄",
+        "南瓜",
+        "梨",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 08 CT 04.prefab",
+      "dimensions": [
+        16.426,
+        15.223,
+        12.33
+      ],
+      "triangles": 6735,
+      "output": "roblox/model/cute_marketplace/market_stall_008_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_008_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_008_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_008_set_05",
+      "name": "market_stall_008_set_05",
+      "display_name": "集市摊位 粉色拱顶 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "剑",
+        "盾牌",
+        "火钳",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 08 CT 05.prefab",
+      "dimensions": [
+        21.036,
+        13.376,
+        12.672
+      ],
+      "triangles": 7835,
+      "output": "roblox/model/cute_marketplace/market_stall_008_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_008_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_008_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_009_set_01",
+      "name": "market_stall_009_set_01",
+      "display_name": "集市摊位 灰色 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 09 CT 01.prefab",
+      "dimensions": [
+        16.098,
+        12.6,
+        10.737
+      ],
+      "triangles": 5182,
+      "output": "roblox/model/cute_marketplace/market_stall_009_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_009_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_009_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_009_set_02",
+      "name": "market_stall_009_set_02",
+      "display_name": "集市摊位 灰色 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 09 CT 02.prefab",
+      "dimensions": [
+        16.098,
+        14.932,
+        10.778
+      ],
+      "triangles": 5210,
+      "output": "roblox/model/cute_marketplace/market_stall_009_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_009_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_009_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_009_set_03",
+      "name": "market_stall_009_set_03",
+      "display_name": "集市摊位 灰色 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 09 CT 03.prefab",
+      "dimensions": [
+        16.098,
+        13.175,
+        10.854
+      ],
+      "triangles": 6090,
+      "output": "roblox/model/cute_marketplace/market_stall_009_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_009_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_009_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_009_set_04",
+      "name": "market_stall_009_set_04",
+      "display_name": "集市摊位 灰色 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 09 CT 04.prefab",
+      "dimensions": [
+        16.098,
+        12.256,
+        10.737
+      ],
+      "triangles": 6350,
+      "output": "roblox/model/cute_marketplace/market_stall_009_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_009_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_009_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_009_set_05",
+      "name": "market_stall_009_set_05",
+      "display_name": "集市摊位 灰色 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "苹果",
+        "南瓜",
+        "梨",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 09 CT 05.prefab",
+      "dimensions": [
+        20.682,
+        12.297,
+        11.921
+      ],
+      "triangles": 7294,
+      "output": "roblox/model/cute_marketplace/market_stall_009_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_009_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_009_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_010_set_01",
+      "name": "market_stall_010_set_01",
+      "display_name": "集市摊位 蓝色 陈列 01",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "水桶",
+        "凿子",
+        "剑",
+        "剪刀",
+        "盾牌",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 10 CT 01.prefab",
+      "dimensions": [
+        13.642,
+        17.156,
+        11.89
+      ],
+      "triangles": 6240,
+      "output": "roblox/model/cute_marketplace/market_stall_010_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_010_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_010_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_010_set_02",
+      "name": "market_stall_010_set_02",
+      "display_name": "集市摊位 蓝色 陈列 02",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "鱼",
+        "水桶",
+        "肉",
+        "货车",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 10 CT 02.prefab",
+      "dimensions": [
+        20.968,
+        17.833,
+        11.931
+      ],
+      "triangles": 10852,
+      "output": "roblox/model/cute_marketplace/market_stall_010_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_010_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_010_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_010_set_03",
+      "name": "market_stall_010_set_03",
+      "display_name": "集市摊位 蓝色 陈列 03",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "树桩",
+        "盾牌",
+        "火钳",
+        "铁砧",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 10 CT 03.prefab",
+      "dimensions": [
+        13.642,
+        14.673,
+        11.89
+      ],
+      "triangles": 5207,
+      "output": "roblox/model/cute_marketplace/market_stall_010_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_010_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_010_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_010_set_04",
+      "name": "market_stall_010_set_04",
+      "display_name": "集市摊位 蓝色 陈列 04",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "番茄",
+        "绿瓜",
+        "南瓜",
+        "凿子",
+        "剪刀",
+        "甜瓜",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 10 CT 04.prefab",
+      "dimensions": [
+        19.66,
+        12.141,
+        11.89
+      ],
+      "triangles": 7465,
+      "output": "roblox/model/cute_marketplace/market_stall_010_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_010_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_010_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/market_stall_010_set_05",
+      "name": "market_stall_010_set_05",
+      "display_name": "集市摊位 蓝色 陈列 05",
+      "keywords": [
+        "摊位",
+        "集市",
+        "市场",
+        "商店",
+        "小摊",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Stalls/Stall 10 CT 05.prefab",
+      "dimensions": [
+        17.557,
+        14.74,
+        11.89
+      ],
+      "triangles": 7020,
+      "output": "roblox/model/cute_marketplace/market_stall_010_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/market_stall_010_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/market_stall_010_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_001_set_01",
+      "name": "table_001_set_01",
+      "display_name": "深色长桌 陈列 01",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "剑",
+        "盾牌",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 01 CT 01.prefab",
+      "dimensions": [
+        7.897,
+        4.939,
+        3.122
+      ],
+      "triangles": 538,
+      "output": "roblox/model/cute_marketplace/table_001_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_001_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_001_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_001_set_02",
+      "name": "table_001_set_02",
+      "display_name": "深色长桌 陈列 02",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "凿子",
+        "剑",
+        "火钳",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 01 CT 02.prefab",
+      "dimensions": [
+        7.897,
+        4.939,
+        2.904
+      ],
+      "triangles": 1084,
+      "output": "roblox/model/cute_marketplace/table_001_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_001_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_001_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_001_set_03",
+      "name": "table_001_set_03",
+      "display_name": "深色长桌 陈列 03",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "剑",
+        "剪刀",
+        "火钳",
+        "盾牌",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 01 CT 03.prefab",
+      "dimensions": [
+        7.897,
+        4.939,
+        3.188
+      ],
+      "triangles": 1356,
+      "output": "roblox/model/cute_marketplace/table_001_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_001_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_001_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_001_set_04",
+      "name": "table_001_set_04",
+      "display_name": "深色长桌 陈列 04",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "苹果",
+        "番茄",
+        "土豆",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 01 CT 04.prefab",
+      "dimensions": [
+        7.897,
+        4.939,
+        3.76
+      ],
+      "triangles": 1623,
+      "output": "roblox/model/cute_marketplace/table_001_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_001_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_001_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_001_set_05",
+      "name": "table_001_set_05",
+      "display_name": "深色长桌 陈列 05",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 01 CT 05.prefab",
+      "dimensions": [
+        8.006,
+        4.939,
+        3.059
+      ],
+      "triangles": 1664,
+      "output": "roblox/model/cute_marketplace/table_001_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_001_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_001_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_002_set_01",
+      "name": "table_002_set_01",
+      "display_name": "木板桌 陈列 01",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 02 CT 01.prefab",
+      "dimensions": [
+        9.425,
+        5.442,
+        3.665
+      ],
+      "triangles": 3068,
+      "output": "roblox/model/cute_marketplace/table_002_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_002_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_002_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_002_set_02",
+      "name": "table_002_set_02",
+      "display_name": "木板桌 陈列 02",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "盾牌",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 02 CT 02.prefab",
+      "dimensions": [
+        9.425,
+        5.442,
+        3.56
+      ],
+      "triangles": 1125,
+      "output": "roblox/model/cute_marketplace/table_002_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_002_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_002_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_002_set_03",
+      "name": "table_002_set_03",
+      "display_name": "木板桌 陈列 03",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "番茄",
+        "南瓜",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 02 CT 03.prefab",
+      "dimensions": [
+        9.425,
+        5.75,
+        5.088
+      ],
+      "triangles": 1949,
+      "output": "roblox/model/cute_marketplace/table_002_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_002_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_002_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_002_set_04",
+      "name": "table_002_set_04",
+      "display_name": "木板桌 陈列 04",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 02 CT 04.prefab",
+      "dimensions": [
+        9.425,
+        5.669,
+        5.693
+      ],
+      "triangles": 1264,
+      "output": "roblox/model/cute_marketplace/table_002_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_002_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_002_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_002_set_05",
+      "name": "table_002_set_05",
+      "display_name": "木板桌 陈列 05",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "鱼",
+        "水桶",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 02 CT 05.prefab",
+      "dimensions": [
+        9.425,
+        5.442,
+        4.657
+      ],
+      "triangles": 1936,
+      "output": "roblox/model/cute_marketplace/table_002_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_002_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_002_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_003_set_01",
+      "name": "table_003_set_01",
+      "display_name": "窄木桌 陈列 01",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "水桶",
+        "凿子",
+        "剪刀",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 03 CT 01.prefab",
+      "dimensions": [
+        7.643,
+        3.261,
+        4.022
+      ],
+      "triangles": 2034,
+      "output": "roblox/model/cute_marketplace/table_003_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_003_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_003_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_003_set_02",
+      "name": "table_003_set_02",
+      "display_name": "窄木桌 陈列 02",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "胡萝卜",
+        "剪刀",
+        "土豆",
+        "甜瓜",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 03 CT 02.prefab",
+      "dimensions": [
+        7.643,
+        3.261,
+        3.733
+      ],
+      "triangles": 1361,
+      "output": "roblox/model/cute_marketplace/table_003_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_003_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_003_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_003_set_03",
+      "name": "table_003_set_03",
+      "display_name": "窄木桌 陈列 03",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "鱼",
+        "水桶",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 03 CT 03.prefab",
+      "dimensions": [
+        7.652,
+        3.261,
+        4.022
+      ],
+      "triangles": 1682,
+      "output": "roblox/model/cute_marketplace/table_003_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_003_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_003_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_003_set_04",
+      "name": "table_003_set_04",
+      "display_name": "窄木桌 陈列 04",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 03 CT 04.prefab",
+      "dimensions": [
+        7.643,
+        3.261,
+        5.056
+      ],
+      "triangles": 2518,
+      "output": "roblox/model/cute_marketplace/table_003_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_003_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_003_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_003_set_05",
+      "name": "table_003_set_05",
+      "display_name": "窄木桌 陈列 05",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 03 CT 05.prefab",
+      "dimensions": [
+        7.643,
+        4.193,
+        3.825
+      ],
+      "triangles": 1466,
+      "output": "roblox/model/cute_marketplace/table_003_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_003_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_003_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_004_set_01",
+      "name": "table_004_set_01",
+      "display_name": "木板长桌 陈列 01",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "苹果",
+        "甜瓜",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 04 CT 01.prefab",
+      "dimensions": [
+        7.106,
+        5.014,
+        5.797
+      ],
+      "triangles": 1508,
+      "output": "roblox/model/cute_marketplace/table_004_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_004_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_004_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_004_set_02",
+      "name": "table_004_set_02",
+      "display_name": "木板长桌 陈列 02",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "锤子",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 04 CT 02.prefab",
+      "dimensions": [
+        7.106,
+        4.773,
+        3.175
+      ],
+      "triangles": 1149,
+      "output": "roblox/model/cute_marketplace/table_004_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_004_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_004_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_004_set_03",
+      "name": "table_004_set_03",
+      "display_name": "木板长桌 陈列 03",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 04 CT 03.prefab",
+      "dimensions": [
+        8.323,
+        5.234,
+        3.424
+      ],
+      "triangles": 1792,
+      "output": "roblox/model/cute_marketplace/table_004_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_004_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_004_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_004_set_04",
+      "name": "table_004_set_04",
+      "display_name": "木板长桌 陈列 04",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "胡萝卜",
+        "南瓜",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 04 CT 04.prefab",
+      "dimensions": [
+        7.106,
+        4.773,
+        5.0
+      ],
+      "triangles": 1092,
+      "output": "roblox/model/cute_marketplace/table_004_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_004_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_004_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_004_set_05",
+      "name": "table_004_set_05",
+      "display_name": "木板长桌 陈列 05",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "凿子",
+        "剪刀",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 04 CT 05.prefab",
+      "dimensions": [
+        7.106,
+        4.773,
+        5.201
+      ],
+      "triangles": 1390,
+      "output": "roblox/model/cute_marketplace/table_004_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_004_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_004_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_005_set_01",
+      "name": "table_005_set_01",
+      "display_name": "带隔层木桌 陈列 01",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "面包",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 05 CT 01.prefab",
+      "dimensions": [
+        7.298,
+        5.051,
+        5.112
+      ],
+      "triangles": 2328,
+      "output": "roblox/model/cute_marketplace/table_005_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_005_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_005_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_005_set_02",
+      "name": "table_005_set_02",
+      "display_name": "带隔层木桌 陈列 02",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 05 CT 02.prefab",
+      "dimensions": [
+        7.298,
+        5.108,
+        5.305
+      ],
+      "triangles": 2250,
+      "output": "roblox/model/cute_marketplace/table_005_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_005_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_005_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_005_set_03",
+      "name": "table_005_set_03",
+      "display_name": "带隔层木桌 陈列 03",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 05 CT 03.prefab",
+      "dimensions": [
+        7.298,
+        5.315,
+        3.548
+      ],
+      "triangles": 1336,
+      "output": "roblox/model/cute_marketplace/table_005_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_005_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_005_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_005_set_04",
+      "name": "table_005_set_04",
+      "display_name": "带隔层木桌 陈列 04",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 05 CT 04.prefab",
+      "dimensions": [
+        7.298,
+        5.051,
+        3.602
+      ],
+      "triangles": 1294,
+      "output": "roblox/model/cute_marketplace/table_005_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_005_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_005_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/table_005_set_05",
+      "name": "table_005_set_05",
+      "display_name": "带隔层木桌 陈列 05",
+      "keywords": [
+        "桌子",
+        "木桌",
+        "家具",
+        "集市",
+        "陈列",
+        "摆货",
+        "肉",
+        "组合"
+      ],
+      "category": "Prop/Furniture",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tables/Table 05 CT 05.prefab",
+      "dimensions": [
+        7.298,
+        5.051,
+        3.337
+      ],
+      "triangles": 1238,
+      "output": "roblox/model/cute_marketplace/table_005_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/table_005_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/table_005_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tent_001",
+      "name": "tent_001",
+      "display_name": "圆帐篷 蓝紫",
+      "keywords": [
+        "帐篷",
+        "集市",
+        "营地",
+        "大帐"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tents/Tent 01.prefab",
+      "dimensions": [
+        20.167,
+        20.167,
+        15.185
+      ],
+      "triangles": 1116,
+      "output": "roblox/model/cute_marketplace/tent_001.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tent_001_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tent_001.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tent_002",
+      "name": "tent_002",
+      "display_name": "尖顶帐篷 橙色条纹",
+      "keywords": [
+        "帐篷",
+        "集市",
+        "营地",
+        "大帐"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tents/Tent 02.prefab",
+      "dimensions": [
+        33.892,
+        20.145,
+        12.875
+      ],
+      "triangles": 1288,
+      "output": "roblox/model/cute_marketplace/tent_002.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tent_002_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tent_002.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tent_003",
+      "name": "tent_003",
+      "display_name": "圆帐篷 红绿",
+      "keywords": [
+        "帐篷",
+        "集市",
+        "营地",
+        "大帐"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tents/Tent 03.prefab",
+      "dimensions": [
+        26.003,
+        26.003,
+        15.185
+      ],
+      "triangles": 1744,
+      "output": "roblox/model/cute_marketplace/tent_003.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tent_003_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tent_003.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tent_004",
+      "name": "tent_004",
+      "display_name": "大帐篷 紫橙",
+      "keywords": [
+        "帐篷",
+        "集市",
+        "营地",
+        "大帐"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tents/Tent 04.prefab",
+      "dimensions": [
+        33.322,
+        22.986,
+        15.083
+      ],
+      "triangles": 1874,
+      "output": "roblox/model/cute_marketplace/tent_004.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tent_004_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tent_004.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tent_005",
+      "name": "tent_005",
+      "display_name": "大圆帐篷 蓝红",
+      "keywords": [
+        "帐篷",
+        "集市",
+        "营地",
+        "大帐"
+      ],
+      "category": "Prop/Market",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tents/Tent 05.prefab",
+      "dimensions": [
+        40.489,
+        26.899,
+        15.339
+      ],
+      "triangles": 2714,
+      "output": "roblox/model/cute_marketplace/tent_005.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tent_005_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tent_005.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tool_set_01",
+      "name": "tool_set_01",
+      "display_name": "工具组合 剪刀、火钳 01",
+      "keywords": [
+        "工具",
+        "铁匠",
+        "手工",
+        "一套",
+        "剪刀",
+        "火钳",
+        "组合"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tools/Tools CT 01.prefab",
+      "dimensions": [
+        2.103,
+        2.898,
+        0.535
+      ],
+      "triangles": 840,
+      "output": "roblox/model/cute_marketplace/tool_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tool_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tool_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tool_set_02",
+      "name": "tool_set_02",
+      "display_name": "工具组合 凿子、剪刀 02",
+      "keywords": [
+        "工具",
+        "铁匠",
+        "手工",
+        "一套",
+        "凿子",
+        "剪刀",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tools/Tools CT 02.prefab",
+      "dimensions": [
+        2.663,
+        2.969,
+        1.005
+      ],
+      "triangles": 730,
+      "output": "roblox/model/cute_marketplace/tool_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tool_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tool_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tool_set_03",
+      "name": "tool_set_03",
+      "display_name": "工具组合 锤子 03",
+      "keywords": [
+        "工具",
+        "铁匠",
+        "手工",
+        "一套",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tools/Tools CT 03.prefab",
+      "dimensions": [
+        2.516,
+        2.535,
+        1.109
+      ],
+      "triangles": 408,
+      "output": "roblox/model/cute_marketplace/tool_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tool_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tool_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tool_set_04",
+      "name": "tool_set_04",
+      "display_name": "工具组合 凿子、火钳 04",
+      "keywords": [
+        "工具",
+        "铁匠",
+        "手工",
+        "一套",
+        "凿子",
+        "火钳",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tools/Tools CT 04.prefab",
+      "dimensions": [
+        4.186,
+        3.361,
+        0.547
+      ],
+      "triangles": 730,
+      "output": "roblox/model/cute_marketplace/tool_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tool_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tool_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/tool_set_05",
+      "name": "tool_set_05",
+      "display_name": "工具组合 锤子 05",
+      "keywords": [
+        "工具",
+        "铁匠",
+        "手工",
+        "一套",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Tool",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Tools/Tools CT 05.prefab",
+      "dimensions": [
+        3.487,
+        3.119,
+        0.556
+      ],
+      "triangles": 612,
+      "output": "roblox/model/cute_marketplace/tool_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/tool_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/tool_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/wagon_set_01",
+      "name": "wagon_set_01",
+      "display_name": "装货货车 水桶、番茄 01",
+      "keywords": [
+        "货车",
+        "马车",
+        "推车",
+        "装货",
+        "水桶",
+        "番茄",
+        "组合"
+      ],
+      "category": "Prop/Cart",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 01.prefab",
+      "dimensions": [
+        6.332,
+        10.573,
+        4.472
+      ],
+      "triangles": 2973,
+      "output": "roblox/model/cute_marketplace/wagon_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/wagon_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/wagon_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/wagon_set_02",
+      "name": "wagon_set_02",
+      "display_name": "装货货车 干草捆、货车 02",
+      "keywords": [
+        "货车",
+        "马车",
+        "推车",
+        "装货",
+        "干草捆",
+        "组合"
+      ],
+      "category": "Prop/Cart",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 02.prefab",
+      "dimensions": [
+        6.332,
+        10.573,
+        5.483
+      ],
+      "triangles": 1428,
+      "output": "roblox/model/cute_marketplace/wagon_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/wagon_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/wagon_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/wagon_set_03",
+      "name": "wagon_set_03",
+      "display_name": "装货货车 剑、盾牌 03",
+      "keywords": [
+        "货车",
+        "马车",
+        "推车",
+        "装货",
+        "剑",
+        "盾牌",
+        "锤子",
+        "组合"
+      ],
+      "category": "Prop/Cart",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 03.prefab",
+      "dimensions": [
+        6.332,
+        10.573,
+        4.504
+      ],
+      "triangles": 2728,
+      "output": "roblox/model/cute_marketplace/wagon_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/wagon_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/wagon_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/wagon_set_04",
+      "name": "wagon_set_04",
+      "display_name": "装货货车 肉、货车 04",
+      "keywords": [
+        "货车",
+        "马车",
+        "推车",
+        "装货",
+        "肉",
+        "鱼",
+        "组合"
+      ],
+      "category": "Prop/Cart",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 04.prefab",
+      "dimensions": [
+        6.332,
+        10.573,
+        4.472
+      ],
+      "triangles": 1778,
+      "output": "roblox/model/cute_marketplace/wagon_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/wagon_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/wagon_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/wagon_set_05",
+      "name": "wagon_set_05",
+      "display_name": "装货货车 南瓜、绿瓜 05",
+      "keywords": [
+        "货车",
+        "马车",
+        "推车",
+        "装货",
+        "南瓜",
+        "绿瓜",
+        "组合"
+      ],
+      "category": "Prop/Cart",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Wagons/Wagon CT 05.prefab",
+      "dimensions": [
+        6.332,
+        10.573,
+        5.015
+      ],
+      "triangles": 2426,
+      "output": "roblox/model/cute_marketplace/wagon_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/wagon_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/wagon_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_01",
+      "name": "weapon_set_01",
+      "display_name": "武器组合 剑 01",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 01.prefab",
+      "dimensions": [
+        1.803,
+        3.599,
+        0.337
+      ],
+      "triangles": 194,
+      "output": "roblox/model/cute_marketplace/weapon_set_01.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_01_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_01.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_02",
+      "name": "weapon_set_02",
+      "display_name": "武器组合 剑 02",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 02.prefab",
+      "dimensions": [
+        1.456,
+        3.81,
+        0.469
+      ],
+      "triangles": 200,
+      "output": "roblox/model/cute_marketplace/weapon_set_02.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_02_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_02.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_03",
+      "name": "weapon_set_03",
+      "display_name": "武器组合 剑 03",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 03.prefab",
+      "dimensions": [
+        1.302,
+        3.934,
+        0.461
+      ],
+      "triangles": 174,
+      "output": "roblox/model/cute_marketplace/weapon_set_03.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_03_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_03.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_04",
+      "name": "weapon_set_04",
+      "display_name": "武器组合 剑 04",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 04.prefab",
+      "dimensions": [
+        3.839,
+        4.115,
+        0.666
+      ],
+      "triangles": 568,
+      "output": "roblox/model/cute_marketplace/weapon_set_04.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_04_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_04.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_05",
+      "name": "weapon_set_05",
+      "display_name": "武器组合 剑、盾牌 05",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "盾牌",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 05.prefab",
+      "dimensions": [
+        3.028,
+        3.599,
+        0.942
+      ],
+      "triangles": 356,
+      "output": "roblox/model/cute_marketplace/weapon_set_05.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_05_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_05.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_06",
+      "name": "weapon_set_06",
+      "display_name": "武器组合 剑、盾牌 06",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "盾牌",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 06.prefab",
+      "dimensions": [
+        3.533,
+        3.81,
+        0.868
+      ],
+      "triangles": 378,
+      "output": "roblox/model/cute_marketplace/weapon_set_06.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_06_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_06.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_07",
+      "name": "weapon_set_07",
+      "display_name": "武器组合 剑、盾牌 07",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "剑",
+        "盾牌",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 07.prefab",
+      "dimensions": [
+        3.595,
+        2.889,
+        0.853
+      ],
+      "triangles": 357,
+      "output": "roblox/model/cute_marketplace/weapon_set_07.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_07_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_07.png"
+    },
+    {
+      "asset_id": "cute_marketplace/weapon_set_08",
+      "name": "weapon_set_08",
+      "display_name": "武器组合 盾牌 08",
+      "keywords": [
+        "武器",
+        "兵器",
+        "一套",
+        "铁匠铺",
+        "盾牌",
+        "组合"
+      ],
+      "category": "Prop/Weapon",
+      "source": "source/model/Marketplace_Cute_Series/Marketplace Cute Series [1.0].unitypackage#Assets/Marketplace Cute Series/Prefabs/Weapons/Weapons CT 08.prefab",
+      "dimensions": [
+        3.72,
+        4.095,
+        1.201
+      ],
+      "triangles": 523,
+      "output": "roblox/model/cute_marketplace/weapon_set_08.fbx",
+      "output_vc": "roblox/model/cute_marketplace/weapon_set_08_vc.fbx",
+      "preview": "resource/model/cute_marketplace/previews/weapon_set_08.png"
+    }
+  ]
+}

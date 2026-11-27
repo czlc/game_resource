@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LowPolyNaturePackLite 导入与导出</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:30px;line-height:1.3;margin:0 0 16px}h2{font-size:22px;margin:28px 0 10px}h3{font-size:18px;margin:22px 0 8px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{background:#f3f6f1}ul,ol{padding-left:24px}li{margin:6px 0}.back{display:inline-block;margin-bottom:14px;font-size:14px}@media(max-width:680px){main{padding:20px 16px}article{padding:20px}th,td{padding:8px;font-size:14px}}</style>
+</head>
+<body>
+<main>
+<a class="back" href="../../../conventions.html">资源整理规范</a> · <a class="back" href="../../../index.html">使用手册</a>
+<article>
+<h1>LowPolyNaturePackLite 导入与导出</h1>
+<p>适用源目录：<code>source/model/LowPolyNaturePackLite/</code>。使用 Blender 4.5.8 LTS 的后台 Python，不需要额外 pip 包。不会修改当前交互式 Blender 场景或原始素材。</p>
+<h2>运行</h2>
+<p>从库根目录执行（Blender 路径按本机安装位置替换）：</p>
+<pre><code class="language-powershell">&amp; 'E:\Program Files\Blender Foundation\Blender 4.5\blender.exe' --background --factory-startup --python-exit-code 1 --python tools/model/parsers/nature_lite.py
+&amp; 'E:\Program Files\Blender Foundation\Blender 4.5\blender.exe' --background --factory-startup --python-exit-code 1 --python tools/model/parsers/nature_lite_validate.py
+</code></pre>
+<p><code>--python-exit-code 1</code> 让脚本出错时退出码为 1（否则 Blender 总是返回 0）。参考人物与 stud 方块默认取库内的 <code>tools/model/reference.blend</code>（由 <code>tools/model/make_reference.py</code> 从项目的 studs.blend 生成），不需要库外文件；也可用 <code>-- --reference &lt;blend&gt;</code> 指定。</p>
+<p>所有输出先生成到 <code>tools/work/nature_lite/stage/</code>，检查齐全后才一次性替换正式目录（<code>tools/publish.py</code>）；任何一步失败，上一版保持不动。</p>
+<h2>输出（固定路径，每次整包覆盖）</h2>
+<ul>
+<li><code>resource/model/nature_lite/library.blend</code>：31 个资产及 Reference，打包依赖贴图，带资产标记和缩略图。</li>
+<li><code>resource/model/nature_lite/previews/</code>、<code>index.html</code>：逐件预览（左侧同比例参考人物）与中文、英文、类别搜索页。</li>
+<li><code>roblox/model/nature_lite/</code>：31 个独立 FBX 和共享 <code>colormap.png</code>。</li>
+<li><code>catalog/nature_lite.json</code>：整包处理参数，以及每件资产的 ID、名称、分类、来源、尺寸、面数、输出、预览和 Roblox ID。</li>
+<li>结束时运行 <code>tools/build_browse.py</code>，更新根目录跨包浏览页 <code>browse.html</code>。</li>
+</ul>
+<h2>何时重新导出</h2>
+<p>源文件、映射表或处理规则变化时，直接重新运行，整包重新生成，不逐件比较。生成后用 <code>git diff</code> 查看变化；Git 暂存与提交由人手动执行，不属于导出流程。历史版本通过 git 提交找回。</p>
+<h2>处理规则</h2>
+<p>每个源 FBX 对应一件资产，资产 ID 为 <code>nature_lite/&lt;名称&gt;</code>；已上传的资产不要改名。松树的两个静态部件保持世界变换合并。源模型为 Y 轴站立，由 FBX 导入器按元数据转为 Z 轴朝上，再统一乘 2，不额外旋转。保留源 UV 与平滑，重新连接源 <code>colormap.png</code>，使用 Closest 采样，不重画色表。</p>
+<p>原点取底部 1% 高度范围内支撑顶点的 XY 中心；去除孤立顶点，保留源薄片与开口。不自动封口、不提供精细碰撞。该支撑算法适用于本包；不承诺适用于任意新模型。</p>
+<p>输入条目采用显式映射。发现新增／删除／重命名 FBX 时停止，要求先更新映射表。</p>
+<h2>验证与限制</h2>
+<p>验证脚本只输出结果，不生成文件。检查所有 FBX 的对象数、尺寸、原点、落地、UV、三角面数量与三角化，并与源 FBX ×2 的尺寸比对以发现轴向或缩放错误；检查 blend 中参考对象、资产 ID、缩略图和贴图打包。该验证不代替 Studio 内的材质、碰撞及最终比例检查。</p>
+<p>本工具仅生成本地文件，不上传 Roblox，不填写推测的 Roblox ID。每张预览左侧放参考人物，与模型同比例、整体取景；山体等很大的模型中人物会很小，浏览页另显示"约 N 个人高"。比例以 blend 中 Reference 与记录尺寸为准，<code>nature_lite_scale.py</code> 可生成人物与几件模型的同比例对照图 <code>scale_comparison.png</code>。</p>
+<p><code>nature_lite_inspect.py</code> 用于只读检查源 FBX 的对象、尺寸、材质和 UV，需同样通过 Blender 后台运行。</p>
+<h2>删除素材</h2>
+<p>在浏览页（双击根目录 <code>browse.bat</code>）点"删除"即可：只是从浏览页隐藏，记在 <code>tools/browse_hidden.json</code>，FBX、预览、模型库和导出记录都保留。规则见 <code>conventions.html</code> §7。</p>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+*.unitypackage filter=lfs diff=lfs merge=lfs -text
+resource/**/*.webp filter=lfs diff=lfs merge=lfs -text
+resource/**/*.blend filter=lfs diff=lfs merge=lfs -text
+source/** filter=lfs diff=lfs merge=lfs -text
+tools/**/*.blend filter=lfs diff=lfs merge=lfs -text
