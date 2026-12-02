@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studded Map Pack (Smooth Vertex-Color) · Roblox 导入说明</title><style>body{margin:0;background:#f4f6f2;color:#18312e;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:900px;margin:auto;padding:40px 30px}code{background:#edf2ed;padding:2px 5px;border-radius:4px}pre{background:#eef3ee;padding:14px 18px;border-radius:8px;overflow-x:auto}</style></head><body><main><h1>Studded Map Pack (Smooth Vertex-Color) · Roblox 导入说明</h1><p>本目录含 1000 个 <code>&lt;名字&gt;_vc.fbx</code>（本地生成，不提交 Git）。由原始多 Part 模型经 Blender 合并为平滑顶点色 MeshPart，导出参数与 <code>D:/blender_models/scripts/roblox_export.py</code> 完全一致（<code>global_scale=0.01</code>、<code>-Z</code> 前、<code>Y</code> 上、sRGB 顶点色 <code>Col</code>、无材质贴图）。</p><h2>导入方法</h2><ol><li><strong>Studio 3D Importer</strong>：使用默认导入设置，保持 <code>Ignore Vertex Colors</code> 关闭，即得 1:1 Stud 比例与原始顶点颜色。</li><li><strong>Asphalt 上传</strong>：直接将 <code>*_vc.fbx</code> 复制到游戏工程 <code>core/res/assets/models/</code> 并运行 <code>asphalt sync cloud</code>，自动按 1:1 Stud 导入。</li><li><strong>恢复发光 / 半透明子网格</strong>：单材质模型为单个 MeshPart；含 <code>Neon</code> 或半透明件的模型含 2–3 个子网格（<code>Body</code> / <code>Neon</code> / <code>Plastic_T50</code> 等），导入后可按子网格名自动还原材质：</li></ol><pre>for _, d in model:GetDescendants() do
+    if d:IsA("MeshPart") then
+        if d.Name == "Neon" or string.sub(d.Name, 1, 5) == "Neon_" then
+            d.Material = Enum.Material.Neon
+        end
+        local pct = string.match(d.Name, "_T(%d+)$")
+        if pct then d.Transparency = tonumber(pct) / 100 end
+    end
+end</pre></main></body></html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1000+ Studded Map Pack（平滑顶点色）导出脚本</title><style>body{margin:0;background:#f4f6f2;color:#18312e;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:900px;margin:auto;padding:40px 30px}code{background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}a{color:#176b51}</style></head><body><main><p><a href="../../../conventions.html">资源整理规范</a></p><h1>1000+ Studded Map Pack（平滑顶点色）导出脚本</h1>
+<p>源：<code>source/model/StuddedMapPack/*.rbxl</code>（当前为 <code>1000+ Studded Map Pack.rbxl</code>），包含 20 个主题分区（<code>01 Grassland</code> ~ <code>20 Heavenly Realm</code>），每区 <code>Pieces</code> 下 50 件，共 1,000 件原生 Roblox 多 Part 模型（仅由 Block / WedgePart / Ball / Cylinder 与 Plastic / Neon 材质构成，无脚本、无贴图、无 Union）。各区中拼好的 <code>&lt;Zone&gt; Zone</code> 示范大地图不收录。</p>
+
+<h2>运行环境</h2>
+<ul>
+<li>Lune（<code>~/bin/lune/lune.exe</code> 或环境变量 <code>LUNE</code>）：解析 <code>.rbxl</code> 中全部主题区与散件几何/材质数据并计算内容哈希。</li>
+<li>Blender 4.5 LTS（后台运行）：构建平滑顶点色网格、导出 <code>*_vc.fbx</code>、渲染 360×360 预览并生成 <code>library.blend</code>；检测到 NVIDIA GPU 时自动启用 Cycles OptiX GPU 与 OptiX 降噪，无 GPU 时自动回退 CPU。</li>
+</ul>
+
+<h2>运行命令</h2>
+<pre>blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/studded_map_pack.py                     # 全量导出并发布
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/studded_map_pack.py -- --reuse-previews # 源 .rbxl 扩充后增量运行（仅渲染新增/改动的预览）
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/studded_map_pack.py -- --stage-only     # 只生成到 stage，不发布
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/studded_map_pack.py -- --sample 12      # 均匀抽样试跑（不发布）
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/studded_map_pack.py -- --pick a,b --verify-fbx # 抽样试跑并重导校验 FBX</pre>
+
+<h2>输出（先构建到 <code>tools/work/studded_map_pack/stage/</code>，校验后由 <code>tools/publish.py</code> 原子发布）</h2>
+<ul>
+<li><code>resource/model/studded_map_pack/</code>：<code>library.blend</code>（全部 1,000 件独立资产，按 20 个主题区分成 20 个 Collection 并排成 4×5 主题方阵，1 单位 = 1 stud，底部中心归零，带资产标记与参考人物；被 <code>.gitignore</code> 忽略）、<code>previews/*.png</code>（360×360 预览，入 Git）、<code>index.html</code>。</li>
+<li><code>roblox/model/studded_map_pack/</code>：每件一个 <code>&lt;名字&gt;_vc.fbx</code>（被 <code>.gitignore</code> 忽略，仅留本地）与导入说明 <code>readme.html</code>。</li>
+<li><code>catalog/studded_map_pack.json</code>：完整索引（中文名、分类、关键词、主题区、原 Part 数、合并后子网格列表、尺寸、三角面数与内容 SHA-256 哈希）。</li>
+<li><code>tools/model/packs/studded_map_pack.json</code>：持久化“源条目 → 稳定素材名”映射表，支持人工 <code>overrides</code> 与 <code>exclude</code>。</li>
+</ul>
+
+<h2>处理规则</h2>
+<ul>
+<li><strong>平滑顶点色导出（对齐 <code>D:/blender_models/scripts/roblox_export.py</code>）</strong>：去掉 Studs 颗粒贴图，使用 <code>FLOAT_COLOR</code> 颜色属性 <code>Col</code> 烘焙 sRGB 顶点色，清空材质与贴图；以 <code>global_scale=0.01</code>、<code>axis_forward='-Z'</code>、<code>axis_up='Y'</code>、<code>colors_type='SRGB'</code>、<code>prioritize_active_color=True</code> 导出。在 Roblox Studio 默认导入设置与 Asphalt 上传中均为严格 1:1 Stud 比例与原始顶点色。</li>
+<li><strong>按材质/透明度分网格</strong>：纯不透明 Plastic 资产导出为单个网格；含 <code>Neon</code> 或半透明（按 5% 分桶）零件的资产拆分为 2–4 个同级子网格（<code>Body</code> / <code>Neon</code> / <code>Plastic_T50</code> / <code>Neon_T20</code> 等），并在 catalog 的 <code>sub_meshes</code> 中登记，导入 Studio 后可按子网格名自动还原 <code>Enum.Material.Neon</code> 与 <code>Transparency</code>。</li>
+<li><strong>面数限制</strong>：全包最高单件为 <code>forest_giant_redwood</code>（503 Parts → 1 MeshPart，6,036 三角面），全部远低于 20,000 面限制。</li>
+<li><strong>支持后续扩充</strong>：向 <code>source/model/StuddedMapPack/</code> 的 <code>.rbxl</code> 新增分区或散件后，使用 <code>--reuse-previews</code> 重跑即可：已有素材名从 <code>tools/model/packs/studded_map_pack.json</code> 保持不变，新增条目自动分配唯一名称并追加，未改动的预览按每件 <code>content_sha256</code> 自动复用。</li>
+</ul>
+</main></body></html>
