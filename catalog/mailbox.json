@@ -1,0 +1,54 @@
+{
+  "pack": "mailbox",
+  "kind": "model",
+  "title": "Mailbox",
+  "source": "source/model/邮箱",
+  "tool": "tools/model/parsers/mailbox.py",
+  "usage": "FBX 按 roblox/model/mailbox/readme.html 的设置导入 Studio（Scale Unit = Stud）；或在 Blender 中打开 resource/model/mailbox/library.blend，从资产浏览器拖用。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/mailbox/library.blend",
+  "processing": {
+    "scale": 100,
+    "units": "source FBX published unchanged (global_scale 0.01, -Z forward, Y up); x100 in library.blend gives 1 unit = 1 stud",
+    "axis": "as exported by D:/blender_models scripts/roblox_export.py",
+    "pivot": "the source origin (on the ground, placed by the modeller)",
+    "material": "none: the colour is baked into vertex colours in the source; only the _vc.fbx exists"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [],
+  "assets": [
+    {
+      "asset_id": "mailbox/mailbox",
+      "name": "mailbox",
+      "display_name": "基地邮箱",
+      "keywords": [
+        "邮箱",
+        "信箱",
+        "邮件",
+        "收信",
+        "基地",
+        "拱顶",
+        "黄箱",
+        "绿旗",
+        "信封",
+        "互动"
+      ],
+      "category": "Gameplay/Interactive",
+      "source": "source/model/邮箱/Mailbox.fbx",
+      "dimensions": [
+        2.45,
+        3.1,
+        5.72
+      ],
+      "triangles": 640,
+      "output": "roblox/model/mailbox/mailbox_vc.fbx",
+      "vc_note": "源文件只有顶点色，没有贴图，所以只有顶点色版",
+      "preview": "resource/model/mailbox/previews/mailbox.png"
+    }
+  ]
+}
