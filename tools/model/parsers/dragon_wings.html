@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dragon Wings · 解析器说明</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:28px;margin:0 0 14px}h2{font-size:20px;margin:24px 0 10px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}ul{padding-left:24px}</style>
+</head>
+<body>
+<main>
+<a href="../../../conventions.html">资源整理规范</a> · <a href="../../../index.html">使用手册</a>
+<article>
+<h1>Dragon Wings 解析器</h1>
+<p>源包：<code>source/model/Dragon_Wings/Dragon_Wings.rbxl</code>（20 对共享 29 根主翼骨骼的蒙皮龙翼，网格与绘制贴图位于 Roblox 云端）。</p>
+<h2>运行环境与命令</h2>
+<p>需要 Python 3.10+、Pillow、Lune。</p>
+<pre><code># 沿用已发布预览图重建 .rbxm、catalog 和页面
+python tools/model/parsers/dragon_wings.py --reuse-previews
+
+# 使用新拍原始预览图目录重建
+python tools/model/parsers/dragon_wings.py --previews-dir tools/work/dragon_wings/raw_previews</code></pre>
+<h2>输入与输出</h2>
+<ul>
+<li><strong>输入</strong>：源 <code>.rbxl</code> 的 <code>ReplicatedStorage/DragonWings/Templates</code> 下 20 个龙翼 <code>Model</code>（排除演示环、服务端/客户端脚本与备份副本）。</li>
+<li><strong>中间层</strong>：<code>resource/model/dragon_wings/previews/*.png</code>（360×360，左侧附 5.719 stud 参考人物）、<code>index.html</code>。</li>
+<li><strong>生产层</strong>：<code>roblox/model/dragon_wings/&lt;素材名&gt;.rbxm</code>（纯模型无脚本，保留全部 <code>MeshPart</code>、<code>Bone</code> 与 <code>HolderRel</code> 属性）及 <code>readme.html</code>。</li>
+<li><strong>导出记录</strong>：<code>catalog/dragon_wings.json</code>（含 <code>dimensions</code>、<code>parts</code>、<code>bones</code>）。</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

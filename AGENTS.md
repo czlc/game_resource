@@ -6,7 +6,8 @@
 
 ## 查找素材
 
-- 搜索 `catalog/*.json`：按 `display_name`（中文名）、`keywords`（中文关键词）、`category` 和技术属性（如模型的 `dimensions`、`triangles`，特效的 `emission`、`blend`、`components`、`notes`）筛选。
+- 搜索 `catalog/*.json`：按 `display_name`（中文名）、`keywords`（中文关键词）、`category` 和技术属性（如模型的 `dimensions`、`triangles`，特效的 `emission`、`blend`、`components`、`notes`，光照的 `time_of_day`、`lighting`、`sky`、`atmosphere`、`effects`）筛选。
+- 需要给 Roblox 场景配置环境光、天空盒或后期氛围时，优先搜索 `catalog/*.json` 中 `kind == "lighting"` 的条目：每件都记录了完整的 `Lighting` 属性、`Sky` 六面贴图 ID、`Atmosphere` 与 `PostEffect` 参数，并提供纯数据 `.rbxm` 可直接导入或脚本套用。
 - 不要读 `browse.html`：它是由 catalog 生成的文件，体积大，内容与 catalog 相同。
 - 浏览页隐藏的素材记在 `tools/browse_hidden.json`，找素材时也应跳过它们。
 

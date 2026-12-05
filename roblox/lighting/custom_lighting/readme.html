@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advanced Custom Lighting Presets · Roblox 使用说明</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:28px;margin:0 0 14px}h2{font-size:20px;margin:24px 0 10px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}</style>
+</head>
+<body>
+<main>
+<a href="../../../conventions.html">资源整理规范</a> · <a href="../../../resource/lighting/custom_lighting/index.html">浏览本包预览</a>
+<article>
+<h1>Advanced Custom Lighting Presets V1.4 · Roblox 使用说明</h1>
+<p>本目录下每个 <code>.rbxm</code> 是一套纯数据光照预设（无脚本），顶层为以素材名命名的 <code>Folder</code>，包含 14 个 <code>Lighting</code> 属性 Value 对象以及 <code>Shaders</code> 子文件夹（<code>Sky</code>、<code>Atmosphere</code>、<code>BloomEffect</code>、<code>ColorCorrectionEffect</code>、<code>SunRaysEffect</code>、<code>DepthOfFieldEffect</code>、<code>BlurEffect</code> 等）。</p>
+<h2>方式一：Studio 手动应用</h2>
+<ol>
+<li>将选中的 <code>&lt;素材名&gt;.rbxm</code> 拖入 Roblox Studio。</li>
+<li>将 <code>Lighting.Technology</code> 设为 <code>Future</code>（或按游戏性能选 <code>ShadowMap</code>）。</li>
+<li>清空当前 <code>Lighting</code> 下的旧 <code>Sky</code> / <code>Atmosphere</code> / <code>PostEffect</code>，将预设 <code>Shaders</code> 内的所有子对象移入 <code>Lighting</code>。</li>
+<li>按预设文件夹内的 14 个 Value 数值（或 <code>catalog/custom_lighting.json</code> 中对应的 <code>lighting</code> 字段）设置 <code>Lighting</code> 属性；也可使用官方/社区插件 <em>Lighting-to-Values</em> 一键加载。</li>
+</ol>
+<h2>方式二：在游戏工程中通过脚本一键切换（示例，写在游戏工程中）</h2>
+<pre><code>local Lighting = game:GetService("Lighting")
+
+local function applyLightingPreset(presetFolder: Folder)
+	for _, child in Lighting:GetChildren() do
+		if child:IsA("Sky") or child:IsA("Atmosphere") or child:IsA("PostEffect") or child:IsA("Clouds") then
+			child:Destroy()
+		end
+	end
+	for _, item in presetFolder:GetChildren() do
+		if item:IsA("ValueBase") then
+			pcall(function() (Lighting :: any)[item.Name] = (item :: any).Value end)
+		end
+	end
+	local shaders = presetFolder:FindFirstChild("Shaders")
+	if shaders then
+		for _, s in shaders:GetChildren() do
+			s:Clone().Parent = Lighting
+		end
+	end
+end</code></pre>
+<h2>AI 直接读取参数</h2>
+<p><code>catalog/custom_lighting.json</code> 已将每套预设的 <code>lighting</code>（RGB 0-255）、<code>sky</code>（含 6 面 <code>Skybox*</code> 的 <code>rbxassetid://</code>）、<code>atmosphere</code> 与 <code>effects</code> 完整展开，游戏工程或 AI 助手可直接读 JSON 生成环境配置代码。</p>
+</article>
+</main>
+</body>
+</html>

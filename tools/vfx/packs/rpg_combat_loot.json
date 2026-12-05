@@ -1,0 +1,2101 @@
+{
+ "pack": "rpg_combat_loot",
+ "title": "Ultimate RPG Combat & Loot VFX Pack V1.5",
+ "source": "source/vfx/Ultimate RPG Combat & Loot VFX Pack V1.5/Ultimate RPG Combat & Loot VFX Pack V1.5.rbxl",
+ "parser": "tools/vfx/parsers/rpg_combat_loot.lua",
+ "usage": "Roblox 原生 RPG 战斗与掉落特效。用 browse.bat 打开浏览页，点 RBXM 下载单件（现场从源文件导出），拖进 Studio 即可；含脚本的宝箱/掉落/光环系统如需完整运行逻辑，需一并参考源 rbxl 中的对应脚本。",
+ "markers_note": "environment: 场景类；exclude: 不收录；light: 深色特效，浅色背景录制",
+ "markers": {},
+ "keywords": {
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Dragon's Breath#1": [
+   "龙息",
+   "火焰吐息",
+   "喷火",
+   "红焰",
+   "火焰",
+   "攻击",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Magma Explosion#1": [
+   "岩浆爆炸",
+   "熔岩",
+   "火球爆炸",
+   "烈焰",
+   "爆破",
+   "橙红",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Explosion Impact#1": [
+   "爆炸冲击",
+   "受击爆炸",
+   "火环",
+   "烈焰",
+   "冲击波",
+   "金橙",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Burst#1": [
+   "火焰爆发",
+   "烈焰喷射",
+   "爆燃",
+   "火浪",
+   "橙红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Mirage#1": [
+   "火焰幻影",
+   "燃焰",
+   "火苗",
+   "上升火焰",
+   "金橙",
+   "状态"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Burning#1": [
+   "燃烧",
+   "着火",
+   "持续灼烧",
+   "火苗",
+   "异常状态",
+   "红橙"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Impact II#1": [
+   "火焰冲击",
+   "火柱",
+   "烈焰升腾",
+   "灼烧",
+   "橙黄",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Impact I#1": [
+   "火焰受击",
+   "火花飞溅",
+   "爆裂",
+   "命中",
+   "金白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Impact Hit#1": [
+   "烈火命中",
+   "火团",
+   "受击",
+   "爆燃",
+   "橙黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Heavy Flame Impact#1": [
+   "重击火焰",
+   "火圈",
+   "烈焰冲击",
+   "猛击",
+   "橙红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Impact Halos#1": [
+   "火焰光环",
+   "烈焰环",
+   "火轮",
+   "爆发",
+   "橙红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Hit Bursts#1": [
+   "命中爆发",
+   "受击火花",
+   "打击感",
+   "放射",
+   "橙红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Explode#1": [
+   "爆炸",
+   "火球炸裂",
+   "烈焰爆破",
+   "爆破",
+   "橙黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Whip#1": [
+   "火鞭",
+   "烈焰抽击",
+   "火焰轨迹",
+   "鞭击",
+   "橙红",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Scorch Burst#1": [
+   "灼热爆发",
+   "火柱喷发",
+   "烈焰",
+   "熔岩",
+   "橙红",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Absorption#1": [
+   "火焰吸收",
+   "聚火",
+   "火球充能",
+   "蓄力",
+   "橙红",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Projectile#1": [
+   "火焰弹",
+   "紫焰弹道",
+   "魔焰弹",
+   "飞行物",
+   "紫粉",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Projectile Orb#1": [
+   "火球弹道",
+   "烈焰火球",
+   "火柱",
+   "飞行物",
+   "金橙",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flames#1": [
+   "熊熊烈火",
+   "火焰堆",
+   "大火",
+   "燃烧",
+   "红橙",
+   "环境火"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Blazing Rend#1": [
+   "烈焰撕裂",
+   "火刃斩",
+   "火弧",
+   "斩击",
+   "橙红",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Hit#1": [
+   "火焰击中",
+   "受击火花",
+   "火环命中",
+   "打击",
+   "橙白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Core Flame#1": [
+   "核心烈焰",
+   "火环旋涡",
+   "炙热核心",
+   "圆环",
+   "金橙",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Hit Impact VII#1": [
+   "受击冲击",
+   "白色冲击",
+   "轻击命中",
+   "闪光",
+   "白色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Slash Puff#1": [
+   "斩击气浪",
+   "横斩",
+   "刀气",
+   "粉红弧光",
+   "斩击",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Heavy Wave Impacts#1": [
+   "重波冲击",
+   "粉紫冲击波",
+   "震荡波",
+   "受击",
+   "粉紫",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Resonance#1": [
+   "共鸣",
+   "能量波纹",
+   "蓝白光环",
+   "震荡",
+   "蓝白",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Block Hit#1": [
+   "格挡受击",
+   "盾牌格挡",
+   "护盾图标",
+   "防御",
+   "白色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Crimson Cyclone Impact#1": [
+   "猩红旋风冲击",
+   "红光爆裂",
+   "旋风斩",
+   "重击",
+   "猩红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Stunned#1": [
+   "眩晕",
+   "晕眩状态",
+   "头顶转星",
+   "星星环绕",
+   "异常状态",
+   "黄绿"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Impact Slashes I#1": [
+   "斩击冲击",
+   "十字刀光",
+   "白光斩",
+   "连斩",
+   "白色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Fast Slashes#1": [
+   "快斩",
+   "高速连斩",
+   "粉红刀光",
+   "斩击",
+   "粉红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Impact Slashes II#1": [
+   "强力冲击斩",
+   "白色星爆",
+   "重击受击",
+   "打击感",
+   "白色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Single Slash#1": [
+   "单次斩击",
+   "蓝色弧斩",
+   "剑气",
+   "挥砍",
+   "蓝白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Star Slash Impact#1": [
+   "星芒斩击",
+   "星爆受击",
+   "白芒",
+   "打击",
+   "白色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Energy Curtain#1": [
+   "能量幕布",
+   "白色气流",
+   "升腾气焰",
+   "护幕",
+   "白色",
+   "状态"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Fading Smoke Arrow#1": [
+   "消散烟箭",
+   "白色箭气",
+   "破空轨迹",
+   "飞行物",
+   "白色",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Smoke Trail#1": [
+   "烟雾拖尾",
+   "白烟",
+   "气浪烟尘",
+   "冲刺烟",
+   "灰白",
+   "移动"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Parry#1": [
+   "弹反",
+   "招架",
+   "红白闪光",
+   "完美格挡",
+   "红白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Guard Repeat#1": [
+   "持续防御",
+   "蓝色护盾",
+   "盾牌图标",
+   "格挡环",
+   "蓝色",
+   "防御"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Ground Explosion#1": [
+   "地面爆炸",
+   "土浪震击",
+   "砸地尘烟",
+   "冲击",
+   "土黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Light Wave Impact#1": [
+   "光波冲击",
+   "粉白光环",
+   "震荡冲击",
+   "受击",
+   "粉白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Dirt Projectile Hit#1": [
+   "泥土弹命中",
+   "碎石飞溅",
+   "土块受击",
+   "打击",
+   "土黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Ground Skill III#1": [
+   "地面技能",
+   "红金冲击",
+   "震地爆发",
+   "技能",
+   "红白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Block Break#1": [
+   "破防",
+   "盾破",
+   "红光碎裂",
+   "格挡击破",
+   "红色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Dirt Specs#1": [
+   "微尘粒子",
+   "紫粉星尘",
+   "魔尘",
+   "飘散",
+   "粉紫",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Neon Fire Rupture#1": [
+   "霓虹火焰爆裂",
+   "粉紫爆破",
+   "能量爆裂",
+   "冲击",
+   "粉紫",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Demonic All-Seeing Eye#1": [
+   "恶魔全视之眼",
+   "魔眼",
+   "深渊之眼",
+   "红紫法阵",
+   "暗黑",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Mystic Saw#1": [
+   "神秘锯轮",
+   "紫光飞轮",
+   "能量锯",
+   "旋转切割",
+   "紫色",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Abyssal Slash#1": [
+   "深渊斩击",
+   "暗紫弧斩",
+   "虚空剑气",
+   "斩击",
+   "紫色",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Void Ring#1": [
+   "虚空之环",
+   "猩红光环",
+   "能量环",
+   "暗黑",
+   "红粉",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/X Slash#1": [
+   "十字斩",
+   "X字斩击",
+   "紫白交叉斩",
+   "斩击",
+   "紫白",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Cursed Absorption#1": [
+   "诅咒吸收",
+   "猩红漩涡",
+   "暗黑吸取",
+   "诅咒",
+   "猩红",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Shard Explosion#1": [
+   "碎片爆炸",
+   "白蓝闪爆",
+   "光球爆裂",
+   "冲击",
+   "白蓝",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Hit Impact V#1": [
+   "受击冲击",
+   "蓝紫闪光",
+   "魔法命中",
+   "打击",
+   "蓝紫",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Void Static Orb#1": [
+   "虚空静电球",
+   "紫白能量球",
+   "魔球",
+   "蓄力",
+   "紫白",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Lotus Flower Bloom#1": [
+   "莲花绽放",
+   "粉白花瓣",
+   "花朵爆发",
+   "魔法",
+   "粉白",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Magic Ring Spell I#1": [
+   "魔法环咒语",
+   "红橙法阵",
+   "符文光环",
+   "施法",
+   "红橙",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Spell II#1": [
+   "法术爆发",
+   "紫光法阵",
+   "魔法波纹",
+   "施法",
+   "紫色",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Summon I#1": [
+   "召唤阵",
+   "紫蓝召唤",
+   "魔法召唤",
+   "聚能",
+   "紫蓝",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Fading Crescent Ring#1": [
+   "消散新月环",
+   "白色月轮",
+   "旋风斩环",
+   "月牙",
+   "白色",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Violet Slashes#1": [
+   "紫罗兰斩击",
+   "紫光斜斩",
+   "剑气",
+   "斩击",
+   "紫白",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Rift Tear#1": [
+   "裂隙撕裂",
+   "空间裂缝",
+   "紫电裂痕",
+   "虚空",
+   "紫色",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Mystic Swirls#1": [
+   "神秘漩涡",
+   "红粉微光环",
+   "魔力流转",
+   "漩涡",
+   "粉红",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Magic Projectile#1": [
+   "魔法弹道",
+   "紫粉光束弹",
+   "法球轨迹",
+   "飞行物",
+   "紫粉",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Magic Essence#1": [
+   "魔法精华",
+   "紫焰能量丝",
+   "魔力缠绕",
+   "蓄力",
+   "紫色",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/SoulShroud Hit Impact#1": [
+   "魂幕受击冲击",
+   "紫粉光环",
+   "魔法受击",
+   "冲击",
+   "粉紫",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 5#1": [
+   "倍率弹出",
+   "5倍",
+   "连击倍率",
+   "紫色数字",
+   "文字弹出",
+   "增益"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Electric Impact Bursts#1": [
+   "雷电冲击爆发",
+   "电光爆裂",
+   "青蓝闪电",
+   "受击",
+   "青蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 3#1": [
+   "倍率弹出",
+   "3倍",
+   "连击倍率",
+   "紫色数字",
+   "文字弹出",
+   "增益"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 2#1": [
+   "倍率弹出",
+   "2倍",
+   "连击倍率",
+   "紫色数字",
+   "文字弹出",
+   "增益"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Tether#1": [
+   "雷电羁绊",
+   "电流连线",
+   "电弧束缚",
+   "蓝电",
+   "青蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 4#1": [
+   "倍率弹出",
+   "4倍",
+   "连击倍率",
+   "紫色数字",
+   "文字弹出",
+   "增益"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Ball#1": [
+   "雷电球",
+   "闪电球体",
+   "电光球",
+   "技能",
+   "蓝色",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Summon III#1": [
+   "雷电召唤",
+   "深蓝闪光",
+   "召唤爆点",
+   "魔法",
+   "深蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 1#1": [
+   "倍率弹出",
+   "1倍",
+   "连击倍率",
+   "紫色数字",
+   "文字弹出",
+   "增益"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Electric Wisps#1": [
+   "电光游丝",
+   "白蓝电花",
+   "微电脉冲",
+   "闪电",
+   "白蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 6#1": [
+   "倍率弹出",
+   "6倍",
+   "连击倍率",
+   "紫色数字",
+   "文字弹出",
+   "增益"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Charged Orb#1": [
+   "充能雷球",
+   "蓄力电光",
+   "高亮电球",
+   "蓄力",
+   "青白",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Volt Arch#1": [
+   "伏特电弧",
+   "弧形闪电",
+   "高压电弧",
+   "电流",
+   "蓝白",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Chain Lightning#1": [
+   "连锁闪电",
+   "横向雷电",
+   "电链",
+   "雷击",
+   "蓝白",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Azure Slashes#1": [
+   "蔚蓝斩击",
+   "蓝光十字斩",
+   "星芒剑气",
+   "斩击",
+   "蓝白",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Hit Impact IV#1": [
+   "受击冲击",
+   "蓝环冲击",
+   "电击命中",
+   "受击",
+   "蓝色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Ripped Slash#1": [
+   "撕裂斩",
+   "白色半月斩",
+   "月牙刀气",
+   "斩击",
+   "蓝白",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning I#1": [
+   "闪电爆发",
+   "青蓝雷网",
+   "电弧环绕",
+   "雷电",
+   "青蓝",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning IV#1": [
+   "狂雷电击",
+   "树状闪电",
+   "青蓝雷电",
+   "攻击",
+   "青蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Surge#1": [
+   "雷电涌动",
+   "强电流场",
+   "蓝色电团",
+   "电涌",
+   "亮蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Projectile#1": [
+   "雷电弹道",
+   "电球飞行物",
+   "蓝电冲击",
+   "飞行物",
+   "蓝色",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Celestial Spiral#1": [
+   "星界螺旋",
+   "青白光带",
+   "魔法螺旋",
+   "环绕",
+   "青白",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Absolute Absorption#1": [
+   "绝对吸收",
+   "青蓝聚能",
+   "能量吸取",
+   "蓄力",
+   "青蓝",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Liquid Emission#1": [
+   "液体喷溅",
+   "青蓝水花",
+   "泼洒",
+   "水流",
+   "青色",
+   "水系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Ice Impact Wave#1": [
+   "寒冰冲击波",
+   "冰霜爆裂",
+   "冰晶受击",
+   "冲击",
+   "蓝白",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Ice Explosion#1": [
+   "寒冰爆炸",
+   "冰晶碎裂",
+   "雪花冰刺",
+   "爆破",
+   "冰蓝",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Plasma Projectile#1": [
+   "等离子弹道",
+   "青色光波",
+   "能量弹",
+   "飞行物",
+   "青色",
+   "科幻"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Loot Pickup Flash#1": [
+   "掉落拾取闪光",
+   "白光闪烁",
+   "拾取高亮",
+   "奖励",
+   "白色",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Glitter Bomb#1": [
+   "闪粉爆裂",
+   "星光闪爆",
+   "黄白星辉",
+   "闪耀",
+   "黄白",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/HailStorm#1": [
+   "冰雹风暴",
+   "落冰",
+   "冰霜降雨",
+   "区域技能",
+   "青白",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Magic Wisps#1": [
+   "魔法游丝",
+   "青色灵光",
+   "魔力飘带",
+   "环绕",
+   "青色",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Crescent Swirls I#1": [
+   "新月漩涡",
+   "青白旋风",
+   "月牙光环",
+   "旋转",
+   "青白",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Counter Attack Glint#1": [
+   "反击闪光",
+   "青白十字闪",
+   "弹反提示",
+   "高光",
+   "青白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Vortex#1": [
+   "能量漩涡",
+   "青紫旋风",
+   "空间漩涡",
+   "旋转",
+   "青紫",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Glacial Burst#1": [
+   "冰川爆发",
+   "深蓝冰环",
+   "冰霜震荡",
+   "技能",
+   "蓝紫",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Frost Impact#1": [
+   "寒霜冲击",
+   "冰霜受击",
+   "冰雾溅射",
+   "命中",
+   "冰蓝",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Light Speed Impacts#1": [
+   "光速冲击",
+   "青白放射闪",
+   "高速连击",
+   "爆发",
+   "青白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Frost Slashes#1": [
+   "寒霜斩击",
+   "冰刃弧光",
+   "冰冻斩",
+   "斩击",
+   "冰蓝",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Charge Absorb#1": [
+   "蓄力吸收",
+   "蓝圈聚能",
+   "能量汇聚",
+   "蓄力",
+   "蓝色",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Splash Remnant II#1": [
+   "水花残影",
+   "蓝白飞溅",
+   "水滴受击",
+   "水流",
+   "蓝白",
+   "水系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Ice Hit#1": [
+   "寒冰命中",
+   "冰环受击",
+   "冰晶打击",
+   "命中",
+   "蓝白",
+   "冰霜"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Energy Surge#1": [
+   "能量涌动",
+   "蓝白星爆",
+   "魔力爆发",
+   "脉冲",
+   "蓝白",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Toxic Slashes#1": [
+   "剧毒斩击",
+   "绿光斩痕",
+   "毒刃",
+   "斩击",
+   "绿色",
+   "剧毒"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Acid Splash Impact#1": [
+   "酸液飞溅冲击",
+   "毒液溅射",
+   "腐蚀受击",
+   "酸液",
+   "黄绿",
+   "剧毒"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Lines#1": [
+   "疾风线条",
+   "白色速度线",
+   "风压",
+   "冲刺",
+   "白色",
+   "风系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Jade Explosion#1": [
+   "翡翠爆炸",
+   "碧绿光环",
+   "自然爆发",
+   "爆炸",
+   "翠绿",
+   "自然"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Air Burst#1": [
+   "气浪爆发",
+   "白色烟团",
+   "空气冲击",
+   "气浪",
+   "灰白",
+   "风系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Spore Bloom#1": [
+   "孢子绽放",
+   "黄绿毒雾",
+   "植物孢子",
+   "爆发",
+   "黄绿",
+   "自然"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Swirl#1": [
+   "风之漩涡",
+   "白风旋环",
+   "气流旋转",
+   "旋风",
+   "白色",
+   "风系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Rings II#1": [
+   "风环",
+   "旋转风圈",
+   "白色气流",
+   "气旋",
+   "白色",
+   "风系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Rings I#1": [
+   "强风漩涡",
+   "螺旋气流",
+   "风压圈",
+   "旋风",
+   "灰白",
+   "风系"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Leaf Summon#1": [
+   "落叶召唤",
+   "绿叶飞舞",
+   "自然召唤",
+   "植物",
+   "翠绿",
+   "自然"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Teleport#1": [
+   "传送光效",
+   "黄绿光闪",
+   "瞬移",
+   "空间传送",
+   "黄绿",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/XP Orb Collect#1": [
+   "经验球收集",
+   "绿光聚能",
+   "经验吸收",
+   "升级",
+   "浅绿",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal V#1": [
+   "治疗光束",
+   "绿十字回血",
+   "强效治疗",
+   "恢复",
+   "亮绿",
+   "治疗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal III#1": [
+   "治疗法阵",
+   "翠绿回血环",
+   "群体治疗",
+   "恢复",
+   "翠绿",
+   "治疗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Poison Gas#1": [
+   "毒气烟雾",
+   "绿烟毒雾",
+   "中毒状态",
+   "剧毒",
+   "亮绿",
+   "异常状态"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal II#1": [
+   "治疗加号",
+   "绿色十字",
+   "持续回血",
+   "恢复",
+   "翠绿",
+   "治疗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal I#1": [
+   "基础治疗",
+   "绿滴恢复",
+   "轻量回血",
+   "恢复",
+   "绿色",
+   "治疗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Radiation#1": [
+   "辐射光环",
+   "荧光绿放射",
+   "核能辐射",
+   "剧毒",
+   "黄绿",
+   "异常状态"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Toxic Plasma#1": [
+   "剧毒等离子",
+   "绿液爆裂",
+   "强酸毒爆",
+   "剧毒",
+   "亮绿",
+   "剧毒"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Toxic Splash#1": [
+   "毒液飞溅",
+   "黄绿粘液",
+   "毒溅",
+   "剧毒",
+   "黄绿",
+   "剧毒"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal IV#1": [
+   "治疗光环",
+   "翠绿护圈",
+   "回血脉冲",
+   "恢复",
+   "翠绿",
+   "治疗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Light Bruises#1": [
+   "轻伤淤青",
+   "暗红血雾",
+   "受伤提示",
+   "红紫",
+   "战斗",
+   "状态"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Lightning#1": [
+   "血色闪电",
+   "猩红雷电",
+   "暗黑血雷",
+   "红黑",
+   "攻击",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Drops#1": [
+   "血滴",
+   "滴血效果",
+   "流血",
+   "鲜血",
+   "红色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Siphon#1": [
+   "鲜血虹吸",
+   "吸血特效",
+   "红光汲取",
+   "生命偷取",
+   "猩红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter I#1": [
+   "血迹飞溅",
+   "喷血",
+   "受击血花",
+   "鲜血",
+   "红色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter II#1": [
+   "血花爆溅",
+   "鲜血四溅",
+   "打击出血",
+   "鲜血",
+   "猩红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Energy Burst#1": [
+   "红光能量爆发",
+   "猩红冲击",
+   "爆裂受击",
+   "红白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splash#1": [
+   "血浆飞溅",
+   "大片喷血",
+   "重击出血",
+   "鲜血",
+   "鲜红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Emission#1": [
+   "血雾喷涌",
+   "红雾弥漫",
+   "鲜血爆发",
+   "猩红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Graze#1": [
+   "血痕擦伤",
+   "红环受击",
+   "擦伤提示",
+   "红光",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Small Cuts#1": [
+   "细小刀痕",
+   "白光微斩",
+   "轻斩受击",
+   "白色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Bleed Status#1": [
+   "流血状态",
+   "骷髅图标",
+   "红环流血",
+   "负面状态",
+   "红粉",
+   "异常状态"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter IV#1": [
+   "血花喷射",
+   "横向喷血",
+   "鲜血溅射",
+   "鲜血",
+   "红色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Demonic Wisps#1": [
+   "恶魔鬼火",
+   "暗红魔雾",
+   "黑红邪气",
+   "暗黑",
+   "红黑",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Claw Slash#1": [
+   "利爪撕裂",
+   "三道爪痕",
+   "红白爪击",
+   "抓击",
+   "红白",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Cursed Void#1": [
+   "诅咒虚空",
+   "红环暗域",
+   "诅咒光圈",
+   "猩红",
+   "暗黑",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter III#1": [
+   "血花飞溅",
+   "轻度喷血",
+   "受击出血",
+   "鲜血",
+   "红色",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Abyssal Blood Rift#1": [
+   "深渊血裂隙",
+   "血色裂缝",
+   "暗黑裂口",
+   "红黑",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Essence#1": [
+   "鲜血精华",
+   "黑球血焰",
+   "暗血核心",
+   "红黑",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blurred Blood Splats#1": [
+   "模糊血点",
+   "血雾溅射",
+   "出血效果",
+   "鲜血",
+   "猩红",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Crescent Slash#1": [
+   "血月新月斩",
+   "红弧挥砍",
+   "血刃剑气",
+   "斩击",
+   "鲜红",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Heavy Slashes I#1": [
+   "金光重斩",
+   "金色环形斩",
+   "圣光剑气",
+   "斩击",
+   "金黄",
+   "攻击"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Shockwave#1": [
+   "金色冲击波",
+   "震荡波纹",
+   "强力冲击",
+   "冲击波",
+   "金黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine V#1": [
+   "掉落闪光",
+   "五彩星芒",
+   "稀有掉落光",
+   "闪耀",
+   "金蓝",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Treasure Mark#1": [
+   "宝藏标记",
+   "金色十字星",
+   "目标高亮",
+   "宝箱提示",
+   "金黄",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Light Explosion#1": [
+   "圣光爆炸",
+   "金白光爆",
+   "闪光冲击",
+   "爆破",
+   "金白",
+   "圣光"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Divine Sparks#1": [
+   "神圣火花",
+   "金色星屑",
+   "上升光粒",
+   "圣光",
+   "金黄",
+   "光效"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Hit Impact III#1": [
+   "金色受击冲击",
+   "金芒命中",
+   "暴击打击",
+   "受击",
+   "金黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine III#1": [
+   "掉落光芒",
+   "白色星闪",
+   "物品闪光",
+   "拾取",
+   "白色",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Electricity#1": [
+   "细密电流",
+   "电弧闪烁",
+   "电火花",
+   "电流",
+   "白蓝",
+   "雷电"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Solar Singularity#1": [
+   "太阳奇点",
+   "黑心金日",
+   "烈日黑洞",
+   "太阳环",
+   "金黑",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Solar Eclipse Explosion#1": [
+   "日蚀爆炸",
+   "紫金日食",
+   "黑日爆破",
+   "日蚀",
+   "金紫",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Supernova#1": [
+   "超新星爆发",
+   "金白烈爆",
+   "星体爆炸",
+   "爆破",
+   "金白",
+   "技能"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Spell Glyph#1": [
+   "法术符文",
+   "白金魔法阵",
+   "圣光符印",
+   "施法",
+   "金白",
+   "魔法"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Explosion Hit#1": [
+   "爆炸命中",
+   "金白火球闪",
+   "受击爆点",
+   "命中",
+   "金黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Flare Impact Strikes#1": [
+   "耀斑连击冲击",
+   "金焰爆裂",
+   "强光打击",
+   "受击",
+   "金黄",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Star Shine#1": [
+   "星光闪烁",
+   "四角星芒",
+   "闪亮星星",
+   "装饰光",
+   "白色",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Shine#1": [
+   "高光闪耀",
+   "纯白耀斑",
+   "亮光",
+   "闪光",
+   "白色",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Wisps#1": [
+   "白色光点",
+   "微光星尘",
+   "飘散光粒",
+   "光尘",
+   "白色",
+   "光效"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine IV#1": [
+   "炫彩掉落闪光",
+   "彩虹光芒",
+   "放射星辉",
+   "极品掉落",
+   "蓝绿紫",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine I#1": [
+   "掉落闪光",
+   "白蓝星闪",
+   "物品高亮",
+   "拾取",
+   "蓝白",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine II#1": [
+   "掉落星芒",
+   "白色十字闪",
+   "微光提示",
+   "拾取",
+   "白色",
+   "掉落"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Strike Impact#1": [
+   "重击命中",
+   "橙白斜闪",
+   "强力打击",
+   "受击",
+   "橙白",
+   "战斗"
+  ],
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Aura Bloom#1": [
+   "光环绽放",
+   "蓝白光花",
+   "圣光爆发",
+   "觉醒",
+   "蓝白",
+   "光环"
+  ],
+  "Combat VFX/Typography Popups/Interactions/Positive Interaction#1": [
+   "正面互动",
+   "绿色点赞",
+   "大拇指",
+   "好感提示",
+   "图标弹出",
+   "绿色"
+  ],
+  "Combat VFX/Typography Popups/Interactions/Negative Interaction#1": [
+   "负面互动",
+   "红色踩",
+   "倒大拇指",
+   "差评提示",
+   "图标弹出",
+   "红色"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/Double XP!#1": [
+   "双倍经验",
+   "Double XP",
+   "漫画文字",
+   "文字弹出",
+   "增益提示",
+   "白字"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/Unlocked!#1": [
+   "已解锁",
+   "Unlocked",
+   "漫画文字",
+   "文字弹出",
+   "解锁提示",
+   "青蓝"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/Bonus!#1": [
+   "额外奖励",
+   "Bonus",
+   "漫画文字",
+   "文字弹出",
+   "奖励提示",
+   "白粉"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/HealthUp#1": [
+   "生命提升",
+   "Health Up",
+   "漫画文字",
+   "文字弹出",
+   "属性增益",
+   "青绿"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/DefenseUp#1": [
+   "防御提升",
+   "Defense Up",
+   "漫画文字",
+   "文字弹出",
+   "属性增益",
+   "青蓝"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/LevelUp#1": [
+   "升级",
+   "Level Up",
+   "漫画文字",
+   "文字弹出",
+   "角色升级",
+   "翠绿"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/QuestComplete!#1": [
+   "任务完成",
+   "Quest Complete",
+   "漫画文字",
+   "文字弹出",
+   "成就提示",
+   "粉白"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/DamageUp#1": [
+   "攻击提升",
+   "Damage Up",
+   "漫画文字",
+   "文字弹出",
+   "属性增益",
+   "金黄"
+  ],
+  "Combat VFX/Typography Popups/Comic Popups/RankUp#1": [
+   "段位提升",
+   "Rank Up",
+   "漫画文字",
+   "文字弹出",
+   "晋级提示",
+   "黄白"
+  ],
+  "Combat VFX/Typography Popups/Comic Combat Popups/Hit#1": [
+   "命中",
+   "Hit",
+   "战斗飘字",
+   "漫画文字",
+   "文字弹出",
+   "橙黄"
+  ],
+  "Combat VFX/Typography Popups/Comic Combat Popups/Critical#1": [
+   "暴击",
+   "Critical",
+   "战斗飘字",
+   "漫画文字",
+   "文字弹出",
+   "红橙"
+  ],
+  "Combat VFX/Typography Popups/Comic Combat Popups/Stunned#1": [
+   "眩晕",
+   "Stunned",
+   "战斗飘字",
+   "漫画文字",
+   "文字弹出",
+   "粉紫"
+  ],
+  "Combat VFX/Typography Popups/Comic Combat Popups/Combo#1": [
+   "连击",
+   "Combo",
+   "战斗飘字",
+   "漫画文字",
+   "文字弹出",
+   "青蓝"
+  ],
+  "Combat VFX/Typography Popups/Comic Combat Popups/Smash#1": [
+   "重击粉碎",
+   "Smash",
+   "战斗飘字",
+   "漫画文字",
+   "文字弹出",
+   "金黄"
+  ],
+  "Combat VFX/Typography Popups/Comic Combat Popups/Blocked#1": [
+   "已格挡",
+   "Blocked",
+   "战斗飘字",
+   "漫画文字",
+   "文字弹出",
+   "青蓝"
+  ],
+  "Loot VFX/Stylized Treasure Chests/Scripted Treasure Chests/Stylized Treasure Chest [Legendary] V1.3#1": [
+   "传说宝箱",
+   "金色宝箱特效",
+   "开箱特效",
+   "脚本宝箱",
+   "金光",
+   "宝箱",
+   "掉落"
+  ],
+  "Loot VFX/Stylized Treasure Chests/Scripted Treasure Chests/Stylized Treasure Chest [Default]#1": [
+   "默认宝箱",
+   "标准宝箱特效",
+   "开箱特效",
+   "脚本宝箱",
+   "蓝光",
+   "宝箱",
+   "掉落"
+  ],
+  "Loot VFX/Stylized Treasure Chests/Scripted Treasure Chests/Stylized Treasure Chest [Epic] V1.6#1": [
+   "史诗宝箱",
+   "紫色宝箱特效",
+   "开箱特效",
+   "脚本宝箱",
+   "紫光",
+   "宝箱",
+   "掉落"
+  ],
+  "Loot VFX/Stylized Treasure Chests/Stylized Treasure Chests [Not Scripted]/Stylized Treasure Chest [Epic]#1": [
+   "史诗宝箱",
+   "紫色发光宝箱",
+   "静态宝箱特效",
+   "紫光",
+   "宝箱",
+   "掉落"
+  ],
+  "Loot VFX/Stylized Treasure Chests/Stylized Treasure Chests [Not Scripted]/Stylized Treasure Chest [Common]#1": [
+   "普通宝箱",
+   "金币宝箱",
+   "静态宝箱特效",
+   "橙金",
+   "宝箱",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Magnet#1": [
+   "金币磁铁",
+   "金币吸附",
+   "金环收集",
+   "货币",
+   "金黄",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Spiral Collect#1": [
+   "金币螺旋收集",
+   "金光旋涡",
+   "货币吸取",
+   "金币",
+   "金黄",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Toss#1": [
+   "抛洒金币",
+   "金币爆散",
+   "货币掉落",
+   "金币",
+   "金黄",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Falling Loot#1": [
+   "天降掉落",
+   "蓝光坠落",
+   "空投光柱",
+   "掉落",
+   "蓝色",
+   "金黄"
+  ],
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Stacking#1": [
+   "金币堆叠",
+   "金币落袋",
+   "货币收集",
+   "金币",
+   "金黄",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Loot Explosion#1": [
+   "战利品爆炸",
+   "金橙爆散",
+   "爆装备",
+   "奖励",
+   "金橙",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Loot Refraction#1": [
+   "战利品折射",
+   "白紫光柱",
+   "射线爆发",
+   "奖励",
+   "白紫",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Starfall Loot Drop#1": [
+   "星坠掉落",
+   "流星坠落",
+   "白光降临",
+   "掉落",
+   "白色",
+   "奖励"
+  ],
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Reward Explosion#1": [
+   "奖励爆炸",
+   "金光爆开",
+   "宝箱奖励",
+   "奖励",
+   "金黄",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Legendary Loot#1": [
+   "传说战利品",
+   "金白爆发",
+   "极品奖励",
+   "传说",
+   "金白",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Orb Pull#1": [
+   "经验球牵引",
+   "绿蓝经验球",
+   "吸取经验",
+   "升级",
+   "青绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Fast Collect#1": [
+   "快速收集经验",
+   "青绿星闪",
+   "经验获取",
+   "升级",
+   "青绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Spiral Collect#1": [
+   "经验螺旋收集",
+   "绿色光柱",
+   "经验上升",
+   "升级",
+   "翠绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Explosion & Absorption#1": [
+   "经验爆发吸收",
+   "绿光爆散",
+   "经验获取",
+   "升级",
+   "翠绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Magnet#1": [
+   "经验磁铁",
+   "经验吸附",
+   "青绿光环",
+   "升级",
+   "青绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/Legendary XP Collect#1": [
+   "传说经验收集",
+   "粗绿光柱",
+   "大量经验",
+   "传说",
+   "翠绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/Fragment Absorb#1": [
+   "碎片吸收",
+   "绿球汇聚",
+   "能量碎片",
+   "吸收",
+   "翠绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Common Loot Drop#1": [
+   "普通掉落",
+   "白色稀有度",
+   "装备掉落光柱",
+   "普通",
+   "白色",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Uncommon Loot Drop#1": [
+   "优秀掉落",
+   "绿色稀有度",
+   "装备掉落光柱",
+   "优秀",
+   "翠绿",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Rare Loot Drop#1": [
+   "稀有掉落",
+   "蓝色稀有度",
+   "装备掉落光柱",
+   "稀有",
+   "蓝色",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Epic Loot Drop#1": [
+   "史诗掉落",
+   "紫色稀有度",
+   "装备掉落光柱",
+   "史诗",
+   "紫色",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Legendary Loot Drop#1": [
+   "传说掉落",
+   "金色稀有度",
+   "装备掉落光柱",
+   "传说",
+   "金黄",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Mythic Loot Drop#1": [
+   "神话掉落",
+   "红色稀有度",
+   "装备掉落光柱",
+   "神话",
+   "鲜红",
+   "掉落"
+  ],
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Loot Drop Scatter#1": [
+   "战利品散落",
+   "彩色方块爆散",
+   "多品质掉落",
+   "爆装备",
+   "彩色",
+   "掉落"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Celestial Comet Aura/StarterCharacter#1": [
+   "星辰彗星光环",
+   "彗星拖尾",
+   "青金环绕",
+   "角色光环",
+   "装备光环",
+   "青金"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Rose Ascension Aura/StarterCharacter#1": [
+   "玫瑰飞升光环",
+   "粉色花瓣",
+   "浪漫环绕",
+   "角色光环",
+   "装备光环",
+   "粉紫"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Cursed Aura/StarterCharacter#1": [
+   "诅咒光环",
+   "暗紫拖尾",
+   "邪恶气场",
+   "角色光环",
+   "装备光环",
+   "紫色"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Blood Moon Aura/StarterCharacter#1": [
+   "血月光环",
+   "猩红血环",
+   "恶魔气场",
+   "角色光环",
+   "装备光环",
+   "猩红"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Lotus Aura/StarterCharacter#1": [
+   "莲花光环",
+   "粉紫莲瓣",
+   "仙气法阵",
+   "角色光环",
+   "装备光环",
+   "粉紫"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Solar Dominion Aura/StarterCharacter#1": [
+   "太阳主宰光环",
+   "金色烈日",
+   "圣光气场",
+   "角色光环",
+   "装备光环",
+   "金黄"
+  ],
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Abyssal Rage/StarterCharacter#1": [
+   "深渊狂怒光环",
+   "暗红狂气",
+   "血焰气场",
+   "角色光环",
+   "装备光环",
+   "暗红"
+  ],
+  "Loot VFX/Combat Skills/BZ1 Energy Orb Caster#1": [
+   "能量球施法",
+   "蓝球浮空",
+   "法师蓄力技能",
+   "角色技能",
+   "蓝色",
+   "魔法"
+  ],
+  "Loot VFX/Combat Skills/BZ1 Flame Channeler#1": [
+   "烈焰引导者",
+   "火焰引导",
+   "火系施法",
+   "角色技能",
+   "橙红",
+   "火焰"
+  ],
+  "Loot VFX/Combat Skills/BZ1 Leaf Orb Caster#1": [
+   "自然叶球施法",
+   "绿球浮空",
+   "自然法阵技能",
+   "角色技能",
+   "翠绿",
+   "自然"
+  ],
+  "Loot VFX/Combat Skills/BZ1 Bloomed Supernova#1": [
+   "绽放超新星",
+   "粉紫巨球",
+   "终极大招",
+   "角色技能",
+   "粉紫",
+   "魔法"
+  ],
+  "Loot VFX/Combat Skills/BZ1 Eclipse#1": [
+   "日蚀大招",
+   "橙黑巨日",
+   "黑洞太阳技能",
+   "角色技能",
+   "橙黑",
+   "暗黑"
+  ],
+  "Loot VFX/Combat Skills/BZ1 Nebula#1": [
+   "星云大招",
+   "青蓝星盘",
+   "宇宙天体技能",
+   "角色技能",
+   "青蓝",
+   "宇宙"
+  ]
+ },
+ "names": {
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Dragon's Breath#1": "point_001",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Magma Explosion#1": "point_002",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Explosion Impact#1": "point_003",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Burst#1": "point_004",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Mirage#1": "point_005",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Burning#1": "point_006",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Impact II#1": "area_001",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Impact I#1": "point_007",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Impact Hit#1": "point_008",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Heavy Flame Impact#1": "point_009",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Impact Halos#1": "point_010",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Hit Bursts#1": "point_011",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Explode#1": "point_012",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Whip#1": "area_002",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Scorch Burst#1": "area_003",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Absorption#1": "area_004",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flame Projectile#1": "area_005",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Projectile Orb#1": "area_006",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Flames#1": "area_007",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Blazing Rend#1": "area_008",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Fire Hit#1": "point_013",
+  "Combat VFX/Combat VFX Rows/Row 1 - Fire & Flame/Core Flame#1": "area_009",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Hit Impact VII#1": "point_014",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Slash Puff#1": "point_015",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Heavy Wave Impacts#1": "point_016",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Resonance#1": "point_017",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Block Hit#1": "point_018",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Crimson Cyclone Impact#1": "point_019",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Stunned#1": "area_010",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Impact Slashes I#1": "point_020",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Fast Slashes#1": "point_021",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Impact Slashes II#1": "point_022",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Single Slash#1": "point_023",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Star Slash Impact#1": "area_011",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Energy Curtain#1": "point_024",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Fading Smoke Arrow#1": "point_025",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Smoke Trail#1": "area_012",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Parry#1": "point_026",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Guard Repeat#1": "area_013",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Ground Explosion#1": "point_027",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Light Wave Impact#1": "point_028",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Dirt Projectile Hit#1": "point_029",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Ground Skill III#1": "point_030",
+  "Combat VFX/Combat VFX Rows/Row 8 - Slashes, Impacts, Defense & Status/Block Break#1": "area_014",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Dirt Specs#1": "point_031",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Neon Fire Rupture#1": "point_032",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Demonic All-Seeing Eye#1": "area_015",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Mystic Saw#1": "point_033",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Abyssal Slash#1": "point_034",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Void Ring#1": "point_035",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/X Slash#1": "point_036",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Cursed Absorption#1": "point_037",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Shard Explosion#1": "point_038",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Hit Impact V#1": "point_039",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Void Static Orb#1": "point_040",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Lotus Flower Bloom#1": "point_041",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Magic Ring Spell I#1": "point_042",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Spell II#1": "point_043",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Summon I#1": "point_044",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Fading Crescent Ring#1": "point_045",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Violet Slashes#1": "point_046",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Rift Tear#1": "point_047",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Mystic Swirls#1": "point_048",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Magic Projectile#1": "point_049",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/Magic Essence#1": "point_050",
+  "Combat VFX/Combat VFX Rows/Row 7 - Magic & Energy/SoulShroud Hit Impact#1": "point_051",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 5#1": "point_052",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Electric Impact Bursts#1": "point_053",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 3#1": "point_054",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 2#1": "point_055",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Tether#1": "area_016",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 4#1": "point_056",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Ball#1": "area_017",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Summon III#1": "area_018",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 1#1": "point_057",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Electric Wisps#1": "area_019",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Multiplier 6#1": "point_058",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Charged Orb#1": "point_059",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Volt Arch#1": "area_020",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Chain Lightning#1": "point_060",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Azure Slashes#1": "point_061",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Hit Impact IV#1": "point_062",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Ripped Slash#1": "point_063",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning I#1": "area_021",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning IV#1": "point_064",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Surge#1": "area_022",
+  "Combat VFX/Combat VFX Rows/Row 6 - Lightning/Lightning Projectile#1": "area_023",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Celestial Spiral#1": "point_065",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Absolute Absorption#1": "area_024",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Liquid Emission#1": "point_066",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Ice Impact Wave#1": "point_067",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Ice Explosion#1": "area_025",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Plasma Projectile#1": "point_068",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Loot Pickup Flash#1": "point_069",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Glitter Bomb#1": "point_070",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/HailStorm#1": "area_026",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Magic Wisps#1": "point_071",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Crescent Swirls I#1": "point_072",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Counter Attack Glint#1": "point_073",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Vortex#1": "point_074",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Glacial Burst#1": "area_027",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Frost Impact#1": "point_075",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Light Speed Impacts#1": "point_076",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Frost Slashes#1": "area_028",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Charge Absorb#1": "area_029",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Splash Remnant II#1": "point_077",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Ice Hit#1": "point_078",
+  "Combat VFX/Combat VFX Rows/Row 5 - Ice, Water & Magic/Energy Surge#1": "point_079",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Toxic Slashes#1": "area_030",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Acid Splash Impact#1": "point_080",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Lines#1": "area_031",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Jade Explosion#1": "point_081",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Air Burst#1": "point_082",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Spore Bloom#1": "point_083",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Swirl#1": "point_084",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Rings II#1": "area_032",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Wind Rings I#1": "area_033",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Leaf Summon#1": "point_085",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Teleport#1": "area_034",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/XP Orb Collect#1": "area_035",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal V#1": "point_086",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal III#1": "area_036",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Poison Gas#1": "point_087",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal II#1": "area_037",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal I#1": "point_088",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Radiation#1": "point_089",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Toxic Plasma#1": "area_038",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Toxic Splash#1": "point_090",
+  "Combat VFX/Combat VFX Rows/Row 4 - Poison, Nature, Health & Wind/Heal IV#1": "point_091",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Light Bruises#1": "area_039",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Lightning#1": "point_092",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Drops#1": "area_040",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Siphon#1": "area_041",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter I#1": "point_093",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter II#1": "point_094",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Energy Burst#1": "point_095",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splash#1": "point_096",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Emission#1": "point_097",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Graze#1": "point_098",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Small Cuts#1": "area_042",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Bleed Status#1": "area_043",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter IV#1": "area_044",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Demonic Wisps#1": "area_045",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Claw Slash#1": "point_099",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Cursed Void#1": "point_100",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Splatter III#1": "point_101",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Abyssal Blood Rift#1": "area_046",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blood Essence#1": "point_102",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Blurred Blood Splats#1": "point_103",
+  "Combat VFX/Combat VFX Rows/Row 3 - Blood & Slashes/Crescent Slash#1": "point_104",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Heavy Slashes I#1": "point_105",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Shockwave#1": "point_106",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine V#1": "area_047",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Treasure Mark#1": "point_107",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Light Explosion#1": "point_108",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Divine Sparks#1": "area_048",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Hit Impact III#1": "point_109",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine III#1": "point_110",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Electricity#1": "area_049",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Solar Singularity#1": "area_050",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Solar Eclipse Explosion#1": "area_051",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Supernova#1": "point_111",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Spell Glyph#1": "point_112",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Explosion Hit#1": "point_113",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Flare Impact Strikes#1": "point_114",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Star Shine#1": "area_052",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Shine#1": "point_115",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Wisps#1": "point_116",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine IV#1": "point_117",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine I#1": "area_053",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Loot Shine II#1": "area_054",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Strike Impact#1": "point_118",
+  "Combat VFX/Combat VFX Rows/Row 2 - Shines, Light & Loot/Aura Bloom#1": "point_119",
+  "Combat VFX/Typography Popups/Interactions/Positive Interaction#1": "point_120",
+  "Combat VFX/Typography Popups/Interactions/Negative Interaction#1": "point_121",
+  "Combat VFX/Typography Popups/Comic Popups/Double XP!#1": "point_122",
+  "Combat VFX/Typography Popups/Comic Popups/Unlocked!#1": "point_123",
+  "Combat VFX/Typography Popups/Comic Popups/Bonus!#1": "point_124",
+  "Combat VFX/Typography Popups/Comic Popups/HealthUp#1": "point_125",
+  "Combat VFX/Typography Popups/Comic Popups/DefenseUp#1": "point_126",
+  "Combat VFX/Typography Popups/Comic Popups/LevelUp#1": "point_127",
+  "Combat VFX/Typography Popups/Comic Popups/QuestComplete!#1": "point_128",
+  "Combat VFX/Typography Popups/Comic Popups/DamageUp#1": "point_129",
+  "Combat VFX/Typography Popups/Comic Popups/RankUp#1": "point_130",
+  "Combat VFX/Typography Popups/Comic Combat Popups/Hit#1": "point_131",
+  "Combat VFX/Typography Popups/Comic Combat Popups/Critical#1": "point_132",
+  "Combat VFX/Typography Popups/Comic Combat Popups/Stunned#1": "point_133",
+  "Combat VFX/Typography Popups/Comic Combat Popups/Combo#1": "point_134",
+  "Combat VFX/Typography Popups/Comic Combat Popups/Smash#1": "point_135",
+  "Combat VFX/Typography Popups/Comic Combat Popups/Blocked#1": "point_136",
+  "Loot VFX/Stylized Treasure Chests/Scripted Treasure Chests/Stylized Treasure Chest [Legendary] V1.3#1": "area_055",
+  "Loot VFX/Stylized Treasure Chests/Scripted Treasure Chests/Stylized Treasure Chest [Default]#1": "area_056",
+  "Loot VFX/Stylized Treasure Chests/Scripted Treasure Chests/Stylized Treasure Chest [Epic] V1.6#1": "area_057",
+  "Loot VFX/Stylized Treasure Chests/Stylized Treasure Chests [Not Scripted]/Stylized Treasure Chest [Epic]#1": "area_058",
+  "Loot VFX/Stylized Treasure Chests/Stylized Treasure Chests [Not Scripted]/Stylized Treasure Chest [Common]#1": "point_137",
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Magnet#1": "point_138",
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Spiral Collect#1": "area_059",
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Toss#1": "point_139",
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Falling Loot#1": "area_060",
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Coin Stacking#1": "point_140",
+  "Loot VFX/Scripted Loot VFX/03 - Coins & Currency VFX/Loot Explosion#1": "area_061",
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Loot Refraction#1": "area_062",
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Starfall Loot Drop#1": "area_063",
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Reward Explosion#1": "area_064",
+  "Loot VFX/Scripted Loot VFX/04 - Reward VFX/Legendary Loot#1": "area_065",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Orb Pull#1": "area_066",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Fast Collect#1": "area_067",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Spiral Collect#1": "area_068",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Explosion & Absorption#1": "area_069",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/XP Magnet#1": "point_141",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/Legendary XP Collect#1": "area_070",
+  "Loot VFX/Scripted Loot VFX/01 - XP Absorption VFX/Fragment Absorb#1": "area_071",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Common Loot Drop#1": "area_072",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Uncommon Loot Drop#1": "area_073",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Rare Loot Drop#1": "area_074",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Epic Loot Drop#1": "area_075",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Legendary Loot Drop#1": "area_076",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Mythic Loot Drop#1": "area_077",
+  "Loot VFX/Scripted Loot VFX/02 - Loot Drop VFX/Loot Drop Scatter#1": "point_142",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Celestial Comet Aura/StarterCharacter#1": "point_143",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Rose Ascension Aura/StarterCharacter#1": "point_144",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Cursed Aura/StarterCharacter#1": "point_145",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Blood Moon Aura/StarterCharacter#1": "point_146",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Lotus Aura/StarterCharacter#1": "point_147",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Solar Dominion Aura/StarterCharacter#1": "point_148",
+  "Loot VFX/Auras [Scripted + Equipable] - {R6}/Abyssal Rage/StarterCharacter#1": "point_149",
+  "Loot VFX/Combat Skills/BZ1 Energy Orb Caster#1": "point_150",
+  "Loot VFX/Combat Skills/BZ1 Flame Channeler#1": "point_151",
+  "Loot VFX/Combat Skills/BZ1 Leaf Orb Caster#1": "point_152",
+  "Loot VFX/Combat Skills/BZ1 Bloomed Supernova#1": "point_153",
+  "Loot VFX/Combat Skills/BZ1 Eclipse#1": "point_154",
+  "Loot VFX/Combat Skills/BZ1 Nebula#1": "point_155"
+ }
+}

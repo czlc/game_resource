@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dragon Wings · Roblox 使用说明</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:28px;margin:0 0 14px}h2{font-size:20px;margin:24px 0 10px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px}ul{padding-left:24px}</style>
+</head>
+<body>
+<main>
+<a href="../../../conventions.html">资源整理规范</a> · <a href="../../../resource/model/dragon_wings/index.html">浏览本包预览</a>
+<article>
+<h1>Dragon Wings · Roblox 使用说明</h1>
+<p>本目录下每个 <code>.rbxm</code> 是一对纯净的蒙皮骨骼龙翼 <code>Model</code>（无脚本），网格和贴图位于 Roblox 云端，直接拖入 Studio 即可使用。</p>
+<ul>
+<li><strong>挂接方式</strong>：<code>PrimaryPart</code> 为 <code>WingRoot</code>，用 <code>Weld</code> 绑到角色的 <code>UpperTorso</code>（R15）或 <code>Torso</code>（R6）背部；模型自带 <code>HolderRel</code> 属性记录相对偏移。</li>
+<li><strong>骨骼动画</strong>：20 对龙翼共享同一套 29 根主翼骨骼（部分款额外含触手/齿轮/眼珠/锦鲤副骨）。本目录不放脚本；若游戏工程需要作者原版的程序化拍翼、飞行、收拢与粒子效果驱动，可到 <code>source/model/Dragon_Wings/Dragon_Wings.rbxl</code> 参考 <code>ReplicatedStorage/DragonWings/Engine</code> 与 <code>Config</code>。</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

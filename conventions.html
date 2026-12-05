@@ -38,7 +38,7 @@ catalog/&lt;包名&gt;.json
 tools/&lt;类型&gt;/parsers/&lt;包名&gt;.&lt;py|lua&gt;   该包的解析器
 tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工标记（需要时）</pre>
 <ul>
-<li><strong>类型</strong>：<code>model</code>（模型）、<code>image</code>（图片：图标、界面图与平面图）、<code>vfx</code>（特效）、<code>texture</code>（3D 表面贴图与材质）、<code>audio</code>（音频）、<code>animation</code>（动画）。新类型先在本页登记再建目录。</li>
+<li><strong>类型</strong>：<code>model</code>（模型）、<code>image</code>（图片：图标、界面图与平面图）、<code>vfx</code>（特效）、<code>lighting</code>（环境光与天空盒）、<code>texture</code>（3D 表面贴图与材质）、<code>audio</code>（音频）、<code>animation</code>（动画）。新类型先在本页登记再建目录。</li>
 <li><strong>包名</strong>：小写英文 <code>snake_case</code>，短、稳定、表达内容，例如 <code>nature_lite</code>、<code>soulshroud</code>。包名与原始目录名的对应只记在 <code>catalog/&lt;包名&gt;.json</code> 的 <code>source</code> 字段里。</li>
 <li><strong>素材名</strong>：<code>&lt;分类前缀&gt;_&lt;三位编号&gt;</code> 或语义名，小写 <code>snake_case</code>，例如 <code>tree_003</code>、<code>point_022</code>。素材 ID 为 <code>&lt;包名&gt;/&lt;素材名&gt;</code>，全库唯一。</li>
 </ul>
@@ -83,7 +83,10 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 <tr><td><code>axe_pack</code></td><td>model</td><td><code>tools/model/parsers/axe_pack.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/model/parsers/axe_pack.html">tools/model/parsers/axe_pack.html</a></td></tr>
 <tr><td><code>pickaxe_pack</code></td><td>model</td><td><code>tools/model/parsers/pickaxe_pack.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/model/parsers/pickaxe_pack.html">tools/model/parsers/pickaxe_pack.html</a></td></tr>
 <tr><td><code>training_anims</code></td><td>animation</td><td><code>tools/animation/parsers/training_anims.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/animation/parsers/training_anims.html">tools/animation/parsers/training_anims.html</a></td></tr>
+<tr><td><code>dragon_wings</code></td><td>model</td><td><code>tools/model/parsers/dragon_wings.py</code>（Python + Lune + Studio 预览）</td><td><a href="tools/model/parsers/dragon_wings.html">tools/model/parsers/dragon_wings.html</a></td></tr>
 <tr><td><code>soulshroud</code></td><td>vfx</td><td><code>tools/vfx/parsers/soulshroud.lua</code>（Roblox Studio）+ <code>tools/vfx/packs/soulshroud.json</code></td><td><a href="tools/vfx/readme.html">tools/vfx/readme.html</a></td></tr>
+<tr><td><code>rpg_combat_loot</code></td><td>vfx</td><td><code>tools/vfx/parsers/rpg_combat_loot.lua</code>（Roblox Studio）+ <code>tools/vfx/packs/rpg_combat_loot.json</code></td><td><a href="tools/vfx/readme.html">tools/vfx/readme.html</a></td></tr>
+<tr><td><code>custom_lighting</code></td><td>lighting</td><td><code>tools/lighting/parsers/custom_lighting.py</code>（Python + Lune + Studio 实景预览）</td><td><a href="tools/lighting/parsers/custom_lighting.html">tools/lighting/parsers/custom_lighting.html</a></td></tr>
 </tbody></table>
 </section>
 
@@ -97,6 +100,7 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 <tr><td>texture</td><td><code>&lt;素材名&gt;_&lt;贴图类型&gt;.png</code></td><td>贴图类型：<code>color</code>、<code>normal</code>、<code>roughness</code>、<code>metalness</code>；边长为 2 的幂，不超过 2048</td></tr>
 <tr><td>audio</td><td><code>&lt;素材名&gt;.ogg</code></td><td>48 kHz，单声道或双声道按原样；时长与响度记入 catalog</td></tr>
 <tr><td>animation</td><td><code>previews/&lt;素材名&gt;.webp</code> + <code>index.html</code>；非 Roblox 来源的动作另存 <code>&lt;素材名&gt;.blend</code>（绑定到参考骨架，帧率 30）</td><td>320×320 循环动图，15 帧/秒，按动画原速播放，短于 1 秒的连放几遍凑够 1 秒；单帧姿势为一帧静图。在 Studio 里用默认 R15 身体逐帧摆姿势（<code>Animator:StepAnimations</code>）后抓图，偏侧面视角，每段一个能装下全部帧的镜头，地板放在全部帧里身体最低点之下；手持物不显示，需要手持物的在 catalog 的 <code>held</code> 和 <code>notes</code> 里注明</td></tr>
+<tr><td>lighting</td><td><code>previews/&lt;素材名&gt;.png</code> + <code>index.html</code></td><td>480×360 实景预览图：在 Roblox Studio 中使用统一的标准参考景观（地面、天空视野、参考人物、漫反射与金属参考球/立柱，<code>Technology = Future</code>），逐套真实应用该预设的全部 <code>Lighting</code> 属性与 <code>Sky</code> / <code>Atmosphere</code> / <code>PostEffect</code> 后截屏，便于肉眼直观对比天空盒、光照色温、雾效和泛光</td></tr>
 </tbody></table>
 <div class="callout pending"><code>texture</code>、<code>audio</code> 还没有素材包，格式是初版约定，接入第一个包时确认并更新本节。</div>
 
@@ -109,6 +113,7 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 <tr><td>texture</td><td><code>&lt;素材名&gt;_&lt;贴图类型&gt;.png</code></td><td>边长不超过 1024，用于 SurfaceAppearance</td></tr>
 <tr><td>audio</td><td><code>&lt;素材名&gt;.ogg</code> 或 <code>.mp3</code></td><td>不超过 7 分钟、20 MB（Roblox 上传限制）</td></tr>
 <tr><td>animation</td><td><code>&lt;素材名&gt;.rbxm</code>（一个 KeyframeSequence）+ <code>readme.html</code></td><td>R15，符合 §4.3 的动画规范；授权条款记进 catalog 的 <code>license</code></td></tr>
+<tr><td>lighting</td><td><code>&lt;素材名&gt;.rbxm</code>（纯数据 <code>Folder</code>，无脚本）+ <code>readme.html</code></td><td>每个 <code>.rbxm</code> 是一个以素材名命名的 <code>Folder</code>，包含 <code>Lighting</code> 属性 Value 对象（<code>Ambient</code>、<code>Brightness</code>、<code>ClockTime</code>、<code>OutdoorAmbient</code>、<code>ExposureCompensation</code> 等）和 <code>Shaders</code> 子文件夹（<code>Sky</code>、<code>Atmosphere</code>、<code>BloomEffect</code>、<code>ColorCorrectionEffect</code>、<code>SunRaysEffect</code>、<code>DepthOfFieldEffect</code>、<code>BlurEffect</code> 等），不放脚本。<code>catalog/&lt;包名&gt;.json</code> 中同步展开 <code>time_of_day</code>、<code>lighting</code>、<code>sky</code>（含六面 <code>Skybox*</code> ID）、<code>atmosphere</code>、<code>effects</code> 完整数值，方便游戏代码直接套用或 AI 检索</td></tr>
 </tbody></table>
 
 <h3 id="model-icons">4.2.1 模型物品图标</h3>
@@ -211,7 +216,7 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 
 <h3>8.1 放进 source/</h3>
 <ol>
-<li>整包放进 <code>source/&lt;类型&gt;/</code>（类型：<code>model</code>、<code>image</code>、<code>vfx</code>、<code>texture</code>、<code>audio</code>、<code>animation</code>），保持原名、不改内部文件。确认已下载完整（没有 <code>.baiduyun.p.downloading</code> 之类的残留），缺的贴图要找回来再开始。</li>
+<li>整包放进 <code>source/&lt;类型&gt;/</code>（类型：<code>model</code>、<code>image</code>、<code>vfx</code>、<code>lighting</code>、<code>texture</code>、<code>audio</code>、<code>animation</code>），保持原名、不改内部文件。确认已下载完整（没有 <code>.baiduyun.p.downloading</code> 之类的残留），缺的贴图要找回来再开始。</li>
 <li>先看清包里有什么：格式、对象数量、贴图、单位和尺寸；Unity 包（<code>.unitypackage</code>）按里面的 <code>pathname</code> 列出全部文件；Roblox place（<code>.rbxl</code>）用 Lune 列出 Workspace 结构。看它是不是和库里已有的包重复（例如 Pandazole 和 C1832 是同一套模型，只留一个）。</li>
 <li>定包名：小写英文 <code>snake_case</code>，见 §2。</li>
 </ol>
@@ -228,8 +233,9 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 <tr><td>Unity 包，每个 FBX 一件</td><td>Vegetation 2、Platformer 3</td><td><code>model/parsers/vegetation_2.py</code>、<code>platformer_chocolate.py</code>（多材质）</td></tr>
 <tr><td>Unity 包，预制体把多个 FBX 摆成一件</td><td>Marketplace Cute Series</td><td><code>model/parsers/cute_marketplace.py</code></td></tr>
 <tr><td>Unity 包，同一造型多种颜色的预制体</td><td>Ultimate Crystal Pack</td><td><code>model/parsers/ultimate_crystal.py</code></td></tr>
-<tr><td>Roblox place，模型的网格在 Roblox 上</td><td>Axe Pack BBB、Pickaxe Pack BBB</td><td><code>model/parsers/axe_pack.py</code>（带物品图标）</td></tr>
-<tr><td>Roblox 特效 place</td><td>SoulShroud</td><td><code>tools/vfx/</code> 共用流程 + <code>vfx/parsers/soulshroud.lua</code></td></tr>
+<tr><td>Roblox place，模型的网格在 Roblox 上</td><td>Axe Pack BBB、Pickaxe Pack BBB、Dragon Wings</td><td><code>model/parsers/axe_pack.py</code>（带物品图标）、<code>model/parsers/dragon_wings.py</code>（蒙皮骨骼模型）</td></tr>
+<tr><td>Roblox 特效 place</td><td>SoulShroud、Ultimate RPG Combat &amp; Loot VFX Pack</td><td><code>tools/vfx/</code> 共用流程 + <code>vfx/parsers/soulshroud.lua</code> / <code>rpg_combat_loot.lua</code></td></tr>
+<tr><td>Roblox 光照与天空盒预设 place</td><td>Advanced Custom Lighting Presets</td><td><code>lighting/parsers/custom_lighting.py</code>（Lune 提取参数与无脚本 rbxm + Studio 实景预览）</td></tr>
 <tr><td>图标与界面图集</td><td>vector-icon-pack、GUI Bundle</td><td><code>image/parsers/vector_icons.py</code>、<code>gui_bundle.py</code></td></tr>
 </table>
 <p>D:\blender_models\tools 下有这些包当初导入 <code>studs.blend</code> 的脚本，<code>studs_spec.md</code> 记了每个包的比例和特殊处理；新包和它们相关时先看一遍，照它的规则做，有不同要说明原因。</p>
@@ -251,9 +257,10 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 <li>名字以预览为准：先导出一遍看预览再定名，不凭文件名猜（例如 “tent” 实际是集市摊位）。</li>
 <li>分类：全库统一使用 <code>大类/小类</code> 英文，只表达稳定的结构或功能类别（题材、风格、细名称一律写进 <code>keywords</code>，不按包题材扩充孤儿分类）。新词要在 <code>tools/build_browse.py</code> 的 <code>CATEGORY_ZH</code> 里补中文，否则浏览页显示英文：
   <ul>
-    <li><strong>model</strong>：<code>Nature/</code>（Tree、Bush、Flower、Grass、Mushroom、Plant、Rock、Crystal、Wood、Terrain、Sea、Bone）、<code>Building/</code>（House、Facility、Structure）、<code>Prop/</code>（Container、Decor、Fence、Food、Furniture、Market、Tool、Training、Vehicle、Weapon）、<code>Gameplay/</code>（Obstacle、Pickup、Interactive）、<code>Character/</code>（NPC、Creature、Pet，预留）。</li>
+    <li><strong>model</strong>：<code>Nature/</code>（Tree、Bush、Flower、Grass、Mushroom、Plant、Rock、Crystal、Wood、Terrain、Sea、Bone）、<code>Building/</code>（House、Facility、Structure）、<code>Prop/</code>（Container、Decor、Fence、Food、Furniture、Market、Tool、Training、Vehicle、Weapon）、<code>Gameplay/</code>（Obstacle、Pickup、Interactive）、<code>Character/</code>（Accessory、NPC、Creature、Pet）。</li>
     <li><strong>image</strong>：<code>Icon/</code>（Item、Weapon、Clothing、Currency、Material、Tool、UI、General、Player、Sport、Nature、Town、Transport、Tech、Music、Holiday、Shape）、<code>UI/</code>（Button、Panel、Frame、Banner、Bar、Overlay、Text、Decor）、<code>Graphic/</code>（Background、Illustration、Flag、Glow、Decal）。</li>
     <li><strong>vfx</strong>：<code>VFX/</code>（Point、Area、Beam、Environment）。</li>
+    <li><strong>lighting</strong>：<code>Lighting/</code>（Day、Sunset、Night、Weather、Fantasy）。</li>
     <li><strong>animation</strong>：<code>Animation/</code>（Training，以及预留的 Locomotion、Combat、Interaction、Emote）。</li>
   </ul>
 </li>

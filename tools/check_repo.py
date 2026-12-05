@@ -22,7 +22,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VALID_KINDS = {'model', 'image', 'vfx', 'texture', 'audio', 'animation'}
+VALID_KINDS = {'model', 'image', 'vfx', 'lighting', 'texture', 'audio', 'animation'}
 UNFINISHED_SUFFIXES = ('.baiduyun.p.downloading', '.baiduyun.downloading', '.crdownload', '.part')
 LARGE_BIN_EXTS = {'.fbx', '.blend', '.unitypackage', '.rbxl', '.webp', '.zip', '.7z', '.rar'}
 LARGE_NON_LFS_BYTES = 5 * 1024 * 1024  # 5 MiB

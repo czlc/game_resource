@@ -1,0 +1,580 @@
+{
+  "pack": "dragon_wings",
+  "kind": "model",
+  "title": "Dragon Wings - 20 Skinned Wings",
+  "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl",
+  "source_sha256": "a0e675b0298e1e3b959deb794231c5e155a2113b194d02c6b4538034be346f57",
+  "tool": "tools/model/parsers/dragon_wings.py",
+  "usage": "把 roblox/model/dragon_wings/ 中的 .rbxm 拖进 Studio 得到蒙皮骨骼龙翼 Model（PrimaryPart = WingRoot，0 脚本），挂在角色背部；网格与贴图在 Roblox 云端。如需原版飞行/拍翼脚本引擎，见源 .rbxl 的 ReplicatedStorage/DragonWings。",
+  "reference": "block figure of the 5.719-stud reference player, in the Studio previews",
+  "processing": {
+    "scale": 1.0,
+    "units": "Roblox studs, as in the source place",
+    "format": "one script-free .rbxm per wing template written from ReplicatedStorage/DragonWings/Templates via Lune",
+    "left_out": "DragonWingsServer, DragonWingsClient, Config, Engine, showcase pedestals and backup copies"
+  },
+  "assets": [
+    {
+      "asset_id": "dragon_wings/wing_cosmic_dragon",
+      "name": "wing_cosmic_dragon",
+      "display_name": "宇宙巨龙翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "巨龙",
+        "宇宙",
+        "星空",
+        "紫色",
+        "黑紫",
+        "紫红",
+        "蒙皮骨骼",
+        "飞行"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Dragon",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 9,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_cosmic_dragon.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_cosmic_dragon.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_inferno",
+      "name": "wing_inferno",
+      "display_name": "炼狱烈焰翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "火焰",
+        "烈焰",
+        "炼狱",
+        "岩浆",
+        "熔岩",
+        "黑橙",
+        "橙色"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Inferno",
+      "dimensions": [
+        8.874,
+        4.66,
+        7.188
+      ],
+      "parts": 9,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_inferno.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_inferno.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_frost_wyvern",
+      "name": "wing_frost_wyvern",
+      "display_name": "寒霜飞龙翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "冰霜",
+        "寒冰",
+        "冰龙",
+        "冰晶",
+        "雪花",
+        "蓝色",
+        "青色"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Frost",
+      "dimensions": [
+        9.216,
+        4.402,
+        7.121
+      ],
+      "parts": 9,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_frost_wyvern.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_frost_wyvern.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_bone_reaper",
+      "name": "wing_bone_reaper",
+      "display_name": "骸骨死神翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "骸骨",
+        "骨翼",
+        "死神",
+        "亡灵",
+        "骷髅",
+        "青绿",
+        "黑绿",
+        "幽灵"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Bone",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 9,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_bone_reaper.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_bone_reaper.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_storm_dragon",
+      "name": "wing_storm_dragon",
+      "display_name": "风暴雷龙翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "风暴",
+        "雷电",
+        "闪电",
+        "雷龙",
+        "蓝金",
+        "蓝黄",
+        "电光"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Storm",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 9,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_storm_dragon.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_storm_dragon.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_abyss_kraken",
+      "name": "wing_abyss_kraken",
+      "display_name": "深渊海怪翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "海怪",
+        "触手",
+        "章鱼",
+        "深渊",
+        "海洋",
+        "深蓝",
+        "荧光蓝",
+        "克苏鲁"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Kraken",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 11,
+      "bones": 57,
+      "output": "roblox/model/dragon_wings/wing_abyss_kraken.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_abyss_kraken.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_venom_slime",
+      "name": "wing_venom_slime",
+      "display_name": "剧毒史莱姆翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "剧毒",
+        "毒液",
+        "史莱姆",
+        "绿色",
+        "荧光绿",
+        "酸液",
+        "生化"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Venom",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 11,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_venom_slime.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_venom_slime.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_nightmare_eyes",
+      "name": "wing_nightmare_eyes",
+      "display_name": "噩梦魔眼翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "噩梦",
+        "魔眼",
+        "眼球",
+        "暗黑",
+        "暗红",
+        "黑红",
+        "恐怖"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Nightmare",
+      "dimensions": [
+        8.863,
+        4.625,
+        7.153
+      ],
+      "parts": 11,
+      "bones": 37,
+      "output": "roblox/model/dragon_wings/wing_nightmare_eyes.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_nightmare_eyes.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_chrono_gears",
+      "name": "wing_chrono_gears",
+      "display_name": "时空齿轮翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "时空",
+        "齿轮",
+        "机械",
+        "蒸汽朋克",
+        "蓝金",
+        "蓝色",
+        "星盘",
+        "钟表"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Chrono",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 9,
+      "bones": 39,
+      "output": "roblox/model/dragon_wings/wing_chrono_gears.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_chrono_gears.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_pharaoh_sun",
+      "name": "wing_pharaoh_sun",
+      "display_name": "法老烈日翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "法老",
+        "太阳",
+        "埃及",
+        "黄金",
+        "荷鲁斯之眼",
+        "彩色",
+        "金色"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Pharaoh",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 9,
+      "bones": 33,
+      "output": "roblox/model/dragon_wings/wing_pharaoh_sun.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_pharaoh_sun.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_sakura_spirit",
+      "name": "wing_sakura_spirit",
+      "display_name": "樱花灵翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "樱花",
+        "粉色",
+        "玫红",
+        "花瓣",
+        "仙气",
+        "国风",
+        "精灵"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Sakura",
+      "dimensions": [
+        8.755,
+        4.268,
+        7.068
+      ],
+      "parts": 11,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_sakura_spirit.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_sakura_spirit.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_cyber_glitch",
+      "name": "wing_cyber_glitch",
+      "display_name": "赛博故障翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "赛博朋克",
+        "科幻",
+        "电路",
+        "故障风",
+        "黑蓝",
+        "青色",
+        "霓虹"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Cyber",
+      "dimensions": [
+        9.019,
+        4.218,
+        7.072
+      ],
+      "parts": 13,
+      "bones": 31,
+      "output": "roblox/model/dragon_wings/wing_cyber_glitch.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_cyber_glitch.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_black_hole",
+      "name": "wing_black_hole",
+      "display_name": "黑洞虚空翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "黑洞",
+        "虚空",
+        "吸积盘",
+        "宇宙",
+        "黑金",
+        "橙黑",
+        "重力"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/BlackHole",
+      "dimensions": [
+        8.853,
+        4.589,
+        7.144
+      ],
+      "parts": 11,
+      "bones": 31,
+      "output": "roblox/model/dragon_wings/wing_black_hole.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_black_hole.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_shadow_emperor",
+      "name": "wing_shadow_emperor",
+      "display_name": "暗影君王翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "暗影",
+        "君王",
+        "星尘",
+        "黑金",
+        "黑紫",
+        "霸气",
+        "帝王"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Emperor",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 13,
+      "bones": 29,
+      "output": "roblox/model/dragon_wings/wing_shadow_emperor.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_shadow_emperor.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_prism",
+      "name": "wing_prism",
+      "display_name": "棱镜彩虹翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "棱镜",
+        "水晶",
+        "彩虹",
+        "七彩",
+        "绿紫",
+        "折射",
+        "宝石"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Prism",
+      "dimensions": [
+        8.863,
+        4.214,
+        7.231
+      ],
+      "parts": 7,
+      "bones": 31,
+      "output": "roblox/model/dragon_wings/wing_prism.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_prism.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_jungle_vine",
+      "name": "wing_jungle_vine",
+      "display_name": "丛林藤蔓翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "丛林",
+        "藤蔓",
+        "植物",
+        "树叶",
+        "红花",
+        "翠绿",
+        "森林"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Jungle",
+      "dimensions": [
+        8.799,
+        4.411,
+        7.102
+      ],
+      "parts": 11,
+      "bones": 37,
+      "output": "roblox/model/dragon_wings/wing_jungle_vine.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_jungle_vine.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_arachne",
+      "name": "wing_arachne",
+      "display_name": "蛛后蛛网翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "蜘蛛",
+        "蛛网",
+        "蛛后",
+        "紫色",
+        "紫黑",
+        "暗黑",
+        "虫族"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Arachne",
+      "dimensions": [
+        8.842,
+        4.553,
+        7.136
+      ],
+      "parts": 11,
+      "bones": 41,
+      "output": "roblox/model/dragon_wings/wing_arachne.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_arachne.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_hive_queen",
+      "name": "wing_hive_queen",
+      "display_name": "蜂后蜂巢翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "蜂后",
+        "蜂巢",
+        "蜜蜂",
+        "虫翼",
+        "金黄",
+        "六边形"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/Hive",
+      "dimensions": [
+        8.988,
+        4.165,
+        7.058
+      ],
+      "parts": 11,
+      "bones": 31,
+      "output": "roblox/model/dragon_wings/wing_hive_queen.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_hive_queen.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_blood_moon",
+      "name": "wing_blood_moon",
+      "display_name": "血月魔翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "血月",
+        "恶魔",
+        "吸血鬼",
+        "红黑",
+        "暗红",
+        "魔翼"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/BloodMoon",
+      "dimensions": [
+        8.832,
+        4.518,
+        7.127
+      ],
+      "parts": 11,
+      "bones": 31,
+      "output": "roblox/model/dragon_wings/wing_blood_moon.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_blood_moon.png"
+    },
+    {
+      "asset_id": "dragon_wings/wing_shadow_koi",
+      "name": "wing_shadow_koi",
+      "display_name": "影锦鲤翼",
+      "keywords": [
+        "龙翼",
+        "翅膀",
+        "背饰",
+        "锦鲤",
+        "鱼尾",
+        "黑金",
+        "金红",
+        "国风",
+        "东方",
+        "飘带"
+      ],
+      "category": "Character/Accessory",
+      "source": "source/model/Dragon_Wings/Dragon_Wings.rbxl#ReplicatedStorage/DragonWings/Templates/ShadowKoi",
+      "dimensions": [
+        10.312,
+        4.791,
+        7.102
+      ],
+      "parts": 11,
+      "bones": 55,
+      "output": "roblox/model/dragon_wings/wing_shadow_koi.rbxm",
+      "preview": "resource/model/dragon_wings/previews/wing_shadow_koi.png"
+    }
+  ]
+}

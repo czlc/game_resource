@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advanced Custom Lighting Presets · 解析器说明</title>
+<style>:root{color-scheme:light;--ink:#18312e;--muted:#61736d;--line:#dce5df;--green:#176b51}*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:40px 30px}article{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 32px}h1{font-size:28px;margin:0 0 14px}h2{font-size:20px;margin:24px 0 10px}p{margin:10px 0}a{color:var(--green)}code{font-family:Consolas,monospace;background:#edf2ed;padding:2px 5px;border-radius:4px}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}pre code{background:none;padding:0}ul{padding-left:24px}</style>
+</head>
+<body>
+<main>
+<a href="../../../conventions.html">资源整理规范</a> · <a href="../../../index.html">使用手册</a>
+<article>
+<h1>Advanced Custom Lighting Presets V1.4 解析器</h1>
+<p>源包：<code>source/lighting/Advanced Custom Lighting Presets V1.4 - BZ1 Studios.rbxl</code>（BuiltByBit #58300，BZ1 Studios，共 21 套风格化环境光与天空盒预设）。</p>
+<h2>运行环境与命令</h2>
+<p>需要 Python 3.10+、Pillow、Lune（<code>LUNE</code> 环境变量、<code>~/bin/lune/lune.exe</code> 或 <code>PATH</code> 中的 <code>lune</code>）。</p>
+<pre><code># 沿用已发布的实景预览图重建 .rbxm、catalog 和页面
+python tools/lighting/parsers/custom_lighting.py --reuse-previews
+
+# 使用新拍的原始预览图目录重建（文件名 &lt;素材名&gt;.png）
+python tools/lighting/parsers/custom_lighting.py --previews-dir tools/work/custom_lighting/raw_previews</code></pre>
+<h2>输入与输出</h2>
+<ul>
+<li><strong>输入</strong>：源 <code>.rbxl</code> 中 <code>Workspace["Stylized Custom Lighting Presets"]</code> 下的 21 个预设文件夹（忽略说明脚本与 Map 地板）。</li>
+<li><strong>中间层</strong>：<code>resource/lighting/custom_lighting/previews/*.png</code>（480×360，在独立 Studio 副本中以统一参考景观与 <code>Future</code> 光照实景渲染）、<code>resource/lighting/custom_lighting/index.html</code>。</li>
+<li><strong>生产层</strong>：<code>roblox/lighting/custom_lighting/&lt;素材名&gt;.rbxm</code>（纯数据 <code>Folder</code>，0 脚本，保留 14 项 Lighting Value 和 <code>Shaders</code> 下的 Sky/Atmosphere/PostEffects）及 <code>readme.html</code>。</li>
+<li><strong>导出记录</strong>：<code>catalog/custom_lighting.json</code>，完整展开每套预设的 <code>time_of_day</code>、<code>lighting</code>、<code>sky</code>（含六面 <code>Skybox*</code> ID）、<code>atmosphere</code> 与 <code>effects</code> 参数。</li>
+</ul>
+<h2>注意事项与限制</h2>
+<ul>
+<li><code>roblox/</code> 下仅放纯数据预设，不包含脚本；游戏工程可参考 <code>roblox/lighting/custom_lighting/readme.html</code> 中的通用切换函数，或直接读取 <code>catalog/custom_lighting.json</code> 参数。</li>
+<li><code>Oblivion - Darkness</code> 源天空盒使用 Roblox 默认贴图路径 <code>rbxasset://textures/sky/sky512_*.tex</code>，其余 20 套均为自定义云端 <code>rbxassetid://</code>。</li>
+<li>拍摄预览时必须另开独立 Studio 窗口打开 <code>tools/work/custom_lighting/custom_lighting.rbxl</code> 副本，绝不保存 <code>source/</code> 源文件。</li>
+</ul>
+</article>
+</main>
+</body>
+</html>
