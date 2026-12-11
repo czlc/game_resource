@@ -1,5 +1,7 @@
 {
  "note": "在浏览页“删除”的素材 ID：只是不在 browse.html 中显示，文件和导出记录都保留。去掉某一行后运行 python tools/build_browse.py 即恢复。（“删除整包”是真删除，见 tools/serve_browse.py。）",
- "hidden": [],
+ "hidden": [
+  "custom_lighting/stylized_day_03"
+ ],
  "hidden_packs": []
 }

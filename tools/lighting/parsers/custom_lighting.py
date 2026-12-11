@@ -133,6 +133,13 @@ PRESETS = {
 assert len({v[0] for v in PRESETS.values()}) == len(PRESETS), 'Duplicate asset names'
 assert all(len(v[4]) >= 3 for v in PRESETS.values()), 'At least 3 keywords per preset'
 
+# Per-preset visual/structure caveats surfaced in catalog notes.
+PRESET_NOTES = {
+    'stylized_day_03': ['与 stylized_day_02 参数与贴图相同，仅 SkyboxOrientation 旋转 -40°'],
+    'twilight_dusk': ['天空盒贴图自带写实巨岩剪影'],
+    'heavy_fog': ['天空盒 Ft/Lf/Rt 三面共用同一张灰雾贴图'],
+}
+
 
 def rel(p):
     return Path(p).relative_to(ROOT).as_posix()
@@ -182,6 +189,22 @@ local function extractUri(obj, prop)
     return nil
 end
 
+local function isDeadPostEffect(inst)
+    local cn = inst.ClassName
+    if cn ~= "BloomEffect" and cn ~= "ColorCorrectionEffect" and cn ~= "SunRaysEffect"
+        and cn ~= "DepthOfFieldEffect" and cn ~= "BlurEffect" then
+        return false
+    end
+    if not inst.Enabled then return true end
+    if cn == "DepthOfFieldEffect" and inst.FarIntensity <= 0 and inst.NearIntensity <= 0 then
+        return true
+    end
+    if cn == "BlurEffect" and inst.Size <= 0 then
+        return true
+    end
+    return false
+end
+
 local found = {}
 local listed = {}
 for _, ch in ipairs(root:GetChildren()) do
@@ -197,14 +220,19 @@ for srcName, spec in pairs(job.presets) do
     local folder = found[srcName]
     assert(folder, "Preset missing from source: " .. srcName)
 
-    -- Clone as clean script-free .rbxm Folder named after stable asset name
+    -- Clone as clean script-free .rbxm Folder named after stable asset name,
+    -- stripping disabled or zero-effect PostEffects (e.g. disabled/zero-intensity DoF, Size=0 Blur).
     local copy = folder:Clone()
     copy.Name = spec.name
     local scriptsRemoved = 0
+    local cleanedEffects = {}
     for _, d in ipairs(copy:GetDescendants()) do
         if d.ClassName == "Script" or d.ClassName == "LocalScript" or d.ClassName == "ModuleScript" then
             d.Parent = nil
             scriptsRemoved += 1
+        elseif isDeadPostEffect(d) then
+            table.insert(cleanedEffects, d.ClassName .. ":" .. d.Name)
+            d.Parent = nil
         end
     end
     assert(scriptsRemoved == 0, "Unexpected script inside lighting preset: " .. srcName)
@@ -212,7 +240,7 @@ for srcName, spec in pairs(job.presets) do
 
     -- Extract structured Lighting properties
     local lighting = {}
-    for _, ch in ipairs(folder:GetChildren()) do
+    for _, ch in ipairs(copy:GetChildren()) do
         if ch.ClassName == "Color3Value" then
             lighting[ch.Name] = rgb(ch.Value)
         elseif ch.ClassName == "NumberValue" then
@@ -224,14 +252,16 @@ for srcName, spec in pairs(job.presets) do
         end
     end
 
-    -- Extract Sky, Atmosphere, and PostEffects from Shaders
+    -- Extract Sky, Atmosphere, and active PostEffects from cleaned Shaders
     local sky = nil
     local atmosphere = nil
     local effects = {}
-    local shaders = folder:FindFirstChild("Shaders")
+    local shaders = copy:FindFirstChild("Shaders")
     if shaders then
         for _, s in ipairs(shaders:GetChildren()) do
             if s.ClassName == "Sky" then
+                local okOri, ori = pcall(function() return s.SkyboxOrientation end)
+                local oriArr = (okOri and ori) and { round(ori.X), round(ori.Y), round(ori.Z) } or { 0, 0, 0 }
                 sky = {
                     name = s.Name,
                     SkyboxBk = extractUri(s, "SkyboxBackContent") or extractUri(s, "SkyboxBk"),
@@ -240,6 +270,7 @@ for srcName, spec in pairs(job.presets) do
                     SkyboxLf = extractUri(s, "SkyboxLeftContent") or extractUri(s, "SkyboxLf"),
                     SkyboxRt = extractUri(s, "SkyboxRightContent") or extractUri(s, "SkyboxRt"),
                     SkyboxUp = extractUri(s, "SkyboxUpContent") or extractUri(s, "SkyboxUp"),
+                    SkyboxOrientation = oriArr,
                     SunTextureId = extractUri(s, "SunTextureContent") or extractUri(s, "SunTextureId"),
                     MoonTextureId = extractUri(s, "MoonTextureContent") or extractUri(s, "MoonTextureId"),
                     CelestialBodiesShown = s.CelestialBodiesShown,
@@ -293,6 +324,7 @@ for srcName, spec in pairs(job.presets) do
         sky = sky,
         atmosphere = atmosphere,
         effects = effects,
+        cleaned_effects = cleanedEffects,
     }
 end
 
@@ -363,7 +395,15 @@ local function applyLightingPreset(presetFolder: Folder)
 \tend
 end</code></pre>
 <h2>AI 直接读取参数</h2>
-<p><code>catalog/custom_lighting.json</code> 已将每套预设的 <code>lighting</code>（RGB 0-255）、<code>sky</code>（含 6 面 <code>Skybox*</code> 的 <code>rbxassetid://</code>）、<code>atmosphere</code> 与 <code>effects</code> 完整展开，游戏工程或 AI 助手可直接读 JSON 生成环境配置代码。</p>
+<p><code>catalog/custom_lighting.json</code> 已将每套预设的 <code>lighting</code>（RGB 0-255）、<code>sky</code>（含 6 面 <code>Skybox*</code> 的 <code>rbxassetid://</code> 及 <code>SkyboxOrientation</code> 旋转角）、<code>atmosphere</code> 与生效的 <code>effects</code> 完整展开，游戏工程或 AI 助手可直接读 JSON 生成环境配置代码。</p>
+<h2>注意事项</h2>
+<ul>
+<li><strong>已清理无效后期节点</strong>：导出 <code>.rbxm</code> 和 <code>catalog</code> 时已自动移除源包中禁用或强度为 0 的冗余 <code>DepthOfFieldEffect</code> / <code>BlurEffect(Size=0)</code>，不改变任何视觉表现。</li>
+<li><strong>常驻全屏模糊</strong>：<code>aurora_borealis_01/02</code>、<code>twilight_dusk</code>（<code>Size=4</code>）、<code>cosmic_mirage</code>、<code>stylized_sunset_01</code>、<code>pop_art_moonlight</code>（<code>Size=2</code>）、<code>stellar_divide</code>（<code>Size=1</code>）默认开启了全屏 <code>BlurEffect</code>，进入玩法场景前建议关闭或删除。</li>
+<li><strong>天空盒旋转角</strong>：按 JSON 代码还原 <code>Sky</code> 时，务必一并设置 <code>Sky.SkyboxOrientation = Vector3.new(unpack(sky.SkyboxOrientation))</code>（<code>cloudy_day</code>、<code>stylized_sunset_02</code>、<code>twilight_dusk</code>、<code>stylized_day_03</code> 含非零旋转角）。</li>
+<li><strong>夜景 <code>ClockTime</code></strong>：多套夜景（如 <code>starlit_night</code>、<code>aurora_borealis_01/02</code>、<code>stellar_divide</code>、<code>pop_art_moonlight</code>）的 <code>ClockTime</code> 设为白天 12.5~15.9，靠夜空贴图营造夜色；业务代码请勿仅凭 <code>ClockTime</code> 判断昼夜。</li>
+<li><strong>外部云端贴图依赖</strong>：除 <code>oblivion_darkness</code> 使用内置路径 <code>rbxasset://textures/sky/sky512_*.tex</code> 外，其余 20 套天空盒贴图归属外部卖家账号（BZ1 Studios，源包无本地原图 PNG）；当前云端可正常加载，正式发版前建议在真机客户端再核查一次。</li>
+</ul>
 </article>
 </main>
 </body>
@@ -380,12 +420,13 @@ def write_index(path, assets):
         img_link = f"previews/{a['name']}.png"
         rbxm_link = Path(os.path.relpath(RBX_DIR / f"{a['name']}.rbxm", RES_DIR)).as_posix()
         tags = ''.join(f'<span class="tag">{html.escape(t)}</span>' for t in ([a['category']] + efx))
+        warn_tags = ''.join(f'<span class="tag warn">{html.escape(n)}</span>' for n in a.get('notes', []))
         cards.append(
             f'<article data-search="{html.escape(search)}">'
             f'<img src="{img_link}" loading="lazy" alt="{html.escape(a["display_name"])}">'
             f'<h2>{html.escape(a["display_name"])}</h2>'
             f'<p class="meta">{html.escape(a["name"])} · 时间 {L.get("ClockTime", "-"):.1f} · 亮度 {L.get("Brightness", "-"):.2f}</p>'
-            f'<div class="tags">{tags}</div>'
+            f'<div class="tags">{tags}{warn_tags}</div>'
             f'<p class="links"><a href="{rbxm_link}" download>下载 RBXM</a> · <a href="{img_link}">大图</a></p>'
             f'</article>'
         )
@@ -396,7 +437,7 @@ def write_index(path, assets):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(TITLE)} · 预览</title>
-<style>body{{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;background:#eef2ee;color:#18312e;margin:28px}}header{{max-width:1160px;margin:0 auto 24px}}input{{padding:10px 14px;width:100%;max-width:520px;border:1px solid #cdd8d0;border-radius:8px;font:inherit}}.grid{{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}}article{{background:white;padding:12px;border-radius:12px;border:1px solid #dce5df;display:flex;flex-direction:column}}img{{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#1e2624}}h2{{font-size:17px;margin:8px 0 2px}}.meta{{font-size:12px;color:#61736d;margin:2px 0}}.tags{{margin:6px 0}}.tag{{display:inline-block;font-size:11px;background:#e7f1ea;color:#176b51;border-radius:4px;padding:1px 6px;margin:2px 4px 2px 0}}.links{{margin-top:auto;padding-top:8px;font-size:13px}}a{{color:#176b51}}</style>
+<style>body{{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;background:#eef2ee;color:#18312e;margin:28px}}header{{max-width:1160px;margin:0 auto 24px}}input{{padding:10px 14px;width:100%;max-width:520px;border:1px solid #cdd8d0;border-radius:8px;font:inherit}}.grid{{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}}article{{background:white;padding:12px;border-radius:12px;border:1px solid #dce5df;display:flex;flex-direction:column}}img{{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#1e2624}}h2{{font-size:17px;margin:8px 0 2px}}.meta{{font-size:12px;color:#61736d;margin:2px 0}}.tags{{margin:6px 0}}.tag{{display:inline-block;font-size:11px;background:#e7f1ea;color:#176b51;border-radius:4px;padding:1px 6px;margin:2px 4px 2px 0}}.tag.warn{{background:#fbf0d9;color:#8a5200}}.links{{margin-top:auto;padding-top:8px;font-size:13px}}a{{color:#176b51}}</style>
 </head>
 <body>
 <header>
@@ -466,8 +507,26 @@ def main():
             notes.append('高浓度雾效')
         if ext['lighting'].get('Brightness', 0) <= 1.2:
             notes.append('低亮度暗景')
-        if any(e['type'] == 'DepthOfFieldEffect' and e.get('enabled') for e in ext['effects']):
+        if any(
+            e['type'] == 'DepthOfFieldEffect' and e.get('enabled', True)
+            and (e.get('FarIntensity', 0) > 0 or e.get('NearIntensity', 0) > 0)
+            for e in ext['effects']
+        ):
             notes.append('含景深')
+        for e in ext['effects']:
+            if e['type'] == 'BlurEffect' and e.get('enabled', True) and e.get('Size', 0) > 0:
+                sz = e['Size']
+                sz_s = f'{int(sz)}' if float(sz).is_integer() else f'{sz:g}'
+                notes.append(f'默认含常驻全屏模糊(Blur Size={sz_s})，玩法场景建议关闭')
+            elif e['type'] == 'ColorCorrectionEffect' and e.get('enabled', True):
+                if e.get('Saturation', 0) >= 0.7:
+                    notes.append(f'高饱和度(Saturation={e["Saturation"]:g})')
+                if e.get('Contrast', 0) >= 0.7:
+                    notes.append(f'高对比度(Contrast={e["Contrast"]:g})')
+        ct = ext['lighting'].get('ClockTime')
+        if tod == 'night' and ct is not None and 6.0 <= ct <= 18.0:
+            notes.append(f'夜景但 ClockTime={ct:g}（靠天空盒实现夜色）')
+        notes.extend(PRESET_NOTES.get(name, ()))
 
         assets.append({
             'asset_id': f'{PACK}/{name}',
@@ -507,9 +566,10 @@ def main():
             'version': 'v1.4',
         },
         'license': 'BZ1 Studios Standard Commercial License: use/modify inside your own Roblox experiences (including monetized games); do not redistribute, resell, or reupload as an asset pack.',
-        'usage': '每件为纯数据 .rbxm Folder（含 14 项 Lighting Value 和 Shaders 文件夹，无脚本），详见 roblox/lighting/custom_lighting/readme.html；也可直接读取本 catalog 中的 lighting/sky/atmosphere/effects 参数由脚本或 AI 配置。推荐 Lighting.Technology = Future。',
+        'usage': '每件为纯数据 .rbxm Folder（含 14 项 Lighting Value 和 Shaders 文件夹，无脚本，已清理禁用或零强度冗余后处理），详见 roblox/lighting/custom_lighting/readme.html；也可直接读取本 catalog 中的 lighting/sky（含 SkyboxOrientation）/atmosphere/effects 参数由脚本或 AI 配置。推荐 Lighting.Technology = Future；注意含常驻 BlurEffect 的条目在玩法场景中建议关闭模糊，且非内置天空盒贴图归属外部卖家账号，发版前建议真机核查加载。',
         'processing': {
             'format': 'one script-free .rbxm Folder per preset written from the source place via Lune',
+            'cleaned': 'removed disabled PostEffects, zero-intensity DepthOfFieldEffect (FarIntensity=0 & NearIntensity=0), and BlurEffect(Size=0) from exported .rbxm and catalog effects',
             'preview': '480x360 PNG captured in Roblox Studio (Future lighting) over a uniform landscape & reference character',
         },
         'assets': assets,

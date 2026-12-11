@@ -23,13 +23,15 @@ python tools/lighting/parsers/custom_lighting.py --previews-dir tools/work/custo
 <ul>
 <li><strong>输入</strong>：源 <code>.rbxl</code> 中 <code>Workspace["Stylized Custom Lighting Presets"]</code> 下的 21 个预设文件夹（忽略说明脚本与 Map 地板）。</li>
 <li><strong>中间层</strong>：<code>resource/lighting/custom_lighting/previews/*.png</code>（480×360，在独立 Studio 副本中以统一参考景观与 <code>Future</code> 光照实景渲染）、<code>resource/lighting/custom_lighting/index.html</code>。</li>
-<li><strong>生产层</strong>：<code>roblox/lighting/custom_lighting/&lt;素材名&gt;.rbxm</code>（纯数据 <code>Folder</code>，0 脚本，保留 14 项 Lighting Value 和 <code>Shaders</code> 下的 Sky/Atmosphere/PostEffects）及 <code>readme.html</code>。</li>
-<li><strong>导出记录</strong>：<code>catalog/custom_lighting.json</code>，完整展开每套预设的 <code>time_of_day</code>、<code>lighting</code>、<code>sky</code>（含六面 <code>Skybox*</code> ID）、<code>atmosphere</code> 与 <code>effects</code> 参数。</li>
+<li><strong>生产层</strong>：<code>roblox/lighting/custom_lighting/&lt;素材名&gt;.rbxm</code>（纯数据 <code>Folder</code>，0 脚本，保留 14 项 Lighting Value 和 <code>Shaders</code> 下生效的 Sky/Atmosphere/PostEffects；自动清理源包中禁用或强度为 0 的冗余 <code>DepthOfFieldEffect</code> / <code>BlurEffect(Size=0)</code>）及 <code>readme.html</code>。</li>
+<li><strong>导出记录</strong>：<code>catalog/custom_lighting.json</code>，完整展开每套预设的 <code>time_of_day</code>、<code>lighting</code>、<code>sky</code>（含六面 <code>Skybox*</code> ID 与 <code>SkyboxOrientation</code> 旋转角）、<code>atmosphere</code>、生效的 <code>effects</code> 与 <code>notes</code>（常驻全屏模糊、夜景正午 <code>ClockTime</code>、高饱和/对比、重复项与构图提示）。</li>
 </ul>
 <h2>注意事项与限制</h2>
 <ul>
-<li><code>roblox/</code> 下仅放纯数据预设，不包含脚本；游戏工程可参考 <code>roblox/lighting/custom_lighting/readme.html</code> 中的通用切换函数，或直接读取 <code>catalog/custom_lighting.json</code> 参数。</li>
-<li><code>Oblivion - Darkness</code> 源天空盒使用 Roblox 默认贴图路径 <code>rbxasset://textures/sky/sky512_*.tex</code>，其余 20 套均为自定义云端 <code>rbxassetid://</code>。</li>
+<li><code>roblox/</code> 下仅放纯数据预设，不包含脚本；游戏工程可参考 <code>roblox/lighting/custom_lighting/readme.html</code> 中的通用切换函数，或直接读取 <code>catalog/custom_lighting.json</code> 参数（代码还原 <code>Sky</code> 时需同步设置 <code>SkyboxOrientation</code>）。</li>
+<li><code>Oblivion - Darkness</code> 源天空盒使用 Roblox 默认贴图路径 <code>rbxasset://textures/sky/sky512_*.tex</code>，其余 20 套均为外部卖家账号（BZ1 Studios）云端 <code>rbxassetid://</code>（源包无本地原图 PNG），正式发版前建议在真机客户端再核查加载情况。</li>
+<li>7 套预设（<code>aurora_borealis_01/02</code>、<code>twilight_dusk</code>、<code>cosmic_mirage</code>、<code>stylized_sunset_01</code>、<code>pop_art_moonlight</code>、<code>stellar_divide</code>）默认开启常驻全屏 <code>BlurEffect</code>，已写入 <code>notes</code> 提醒；玩法场景使用时建议关闭。</li>
+<li><code>stylized_day_03</code> 与 <code>stylized_day_02</code> 参数及贴图相同，仅 <code>SkyboxOrientation</code> 旋转 -40°，保留文件与稳定 <code>asset_id</code>、在 <code>notes</code> 注明，并记入 <code>tools/browse_hidden.json</code> 在浏览页与 AI 检索中默认隐藏。</li>
 <li>拍摄预览时必须另开独立 Studio 窗口打开 <code>tools/work/custom_lighting/custom_lighting.rbxl</code> 副本，绝不保存 <code>source/</code> 源文件。</li>
 </ul>
 </article>

@@ -41,7 +41,15 @@ local function applyLightingPreset(presetFolder: Folder)
 	end
 end</code></pre>
 <h2>AI 直接读取参数</h2>
-<p><code>catalog/custom_lighting.json</code> 已将每套预设的 <code>lighting</code>（RGB 0-255）、<code>sky</code>（含 6 面 <code>Skybox*</code> 的 <code>rbxassetid://</code>）、<code>atmosphere</code> 与 <code>effects</code> 完整展开，游戏工程或 AI 助手可直接读 JSON 生成环境配置代码。</p>
+<p><code>catalog/custom_lighting.json</code> 已将每套预设的 <code>lighting</code>（RGB 0-255）、<code>sky</code>（含 6 面 <code>Skybox*</code> 的 <code>rbxassetid://</code> 及 <code>SkyboxOrientation</code> 旋转角）、<code>atmosphere</code> 与生效的 <code>effects</code> 完整展开，游戏工程或 AI 助手可直接读 JSON 生成环境配置代码。</p>
+<h2>注意事项</h2>
+<ul>
+<li><strong>已清理无效后期节点</strong>：导出 <code>.rbxm</code> 和 <code>catalog</code> 时已自动移除源包中禁用或强度为 0 的冗余 <code>DepthOfFieldEffect</code> / <code>BlurEffect(Size=0)</code>，不改变任何视觉表现。</li>
+<li><strong>常驻全屏模糊</strong>：<code>aurora_borealis_01/02</code>、<code>twilight_dusk</code>（<code>Size=4</code>）、<code>cosmic_mirage</code>、<code>stylized_sunset_01</code>、<code>pop_art_moonlight</code>（<code>Size=2</code>）、<code>stellar_divide</code>（<code>Size=1</code>）默认开启了全屏 <code>BlurEffect</code>，进入玩法场景前建议关闭或删除。</li>
+<li><strong>天空盒旋转角</strong>：按 JSON 代码还原 <code>Sky</code> 时，务必一并设置 <code>Sky.SkyboxOrientation = Vector3.new(unpack(sky.SkyboxOrientation))</code>（<code>cloudy_day</code>、<code>stylized_sunset_02</code>、<code>twilight_dusk</code>、<code>stylized_day_03</code> 含非零旋转角）。</li>
+<li><strong>夜景 <code>ClockTime</code></strong>：多套夜景（如 <code>starlit_night</code>、<code>aurora_borealis_01/02</code>、<code>stellar_divide</code>、<code>pop_art_moonlight</code>）的 <code>ClockTime</code> 设为白天 12.5~15.9，靠夜空贴图营造夜色；业务代码请勿仅凭 <code>ClockTime</code> 判断昼夜。</li>
+<li><strong>外部云端贴图依赖</strong>：除 <code>oblivion_darkness</code> 使用内置路径 <code>rbxasset://textures/sky/sky512_*.tex</code> 外，其余 20 套天空盒贴图归属外部卖家账号（BZ1 Studios，源包无本地原图 PNG）；当前云端可正常加载，正式发版前建议在真机客户端再核查一次。</li>
+</ul>
 </article>
 </main>
 </body>

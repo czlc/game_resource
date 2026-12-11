@@ -13,9 +13,10 @@
     "version": "v1.4"
   },
   "license": "BZ1 Studios Standard Commercial License: use/modify inside your own Roblox experiences (including monetized games); do not redistribute, resell, or reupload as an asset pack.",
-  "usage": "每件为纯数据 .rbxm Folder（含 14 项 Lighting Value 和 Shaders 文件夹，无脚本），详见 roblox/lighting/custom_lighting/readme.html；也可直接读取本 catalog 中的 lighting/sky/atmosphere/effects 参数由脚本或 AI 配置。推荐 Lighting.Technology = Future。",
+  "usage": "每件为纯数据 .rbxm Folder（含 14 项 Lighting Value 和 Shaders 文件夹，无脚本，已清理禁用或零强度冗余后处理），详见 roblox/lighting/custom_lighting/readme.html；也可直接读取本 catalog 中的 lighting/sky（含 SkyboxOrientation）/atmosphere/effects 参数由脚本或 AI 配置。推荐 Lighting.Technology = Future；注意含常驻 BlurEffect 的条目在玩法场景中建议关闭模糊，且非内置天空盒贴图归属外部卖家账号，发版前建议真机核查加载。",
   "processing": {
     "format": "one script-free .rbxm Folder per preset written from the source place via Lune",
+    "cleaned": "removed disabled PostEffects, zero-intensity DepthOfFieldEffect (FarIntensity=0 & NearIntensity=0), and BlurEffect(Size=0) from exported .rbxm and catalog effects",
     "preview": "480x360 PNG captured in Roblox Studio (Future lighting) over a uniform landscape & reference character"
   },
   "assets": [
@@ -82,6 +83,11 @@
         "SkyboxDn": "rbxassetid://103690573216816",
         "SkyboxFt": "rbxassetid://110880675022633",
         "SkyboxLf": "rbxassetid://110880675022633",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://110880675022633",
         "SkyboxUp": "rbxassetid://93751762690006",
         "StarCount": 3000,
@@ -123,15 +129,6 @@
           "type": "BloomEffect"
         },
         {
-          "FarIntensity": 0.1,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 30,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0,
           "Contrast": 0,
           "Saturation": 0,
@@ -146,7 +143,8 @@
         }
       ],
       "notes": [
-        "高浓度雾效"
+        "高浓度雾效",
+        "天空盒 Ft/Lf/Rt 三面共用同一张灰雾贴图"
       ],
       "output": "roblox/lighting/custom_lighting/heavy_fog.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/heavy_fog.png"
@@ -214,6 +212,11 @@
         "SkyboxDn": "rbxasset://textures/sky/sky512_dn.tex",
         "SkyboxFt": "rbxasset://textures/sky/sky512_ft.tex",
         "SkyboxLf": "rbxasset://textures/sky/sky512_lf.tex",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxasset://textures/sky/sky512_rt.tex",
         "SkyboxUp": "rbxasset://textures/sky/sky512_up.tex",
         "StarCount": 3000,
@@ -269,7 +272,8 @@
         }
       ],
       "notes": [
-        "高浓度雾效"
+        "高浓度雾效",
+        "高对比度(Contrast=0.8)"
       ],
       "output": "roblox/lighting/custom_lighting/oblivion_darkness.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/oblivion_darkness.png"
@@ -337,6 +341,11 @@
         "SkyboxDn": "rbxassetid://110575593505439",
         "SkyboxFt": "rbxassetid://135936285546687",
         "SkyboxLf": "rbxassetid://132968851263810",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://131232484638348",
         "SkyboxUp": "rbxassetid://128331350129891",
         "StarCount": 3000,
@@ -370,15 +379,6 @@
           "type": "SunRaysEffect"
         },
         {
-          "FarIntensity": 0,
-          "FocusDistance": 200,
-          "InFocusRadius": 8.14,
-          "NearIntensity": 0,
-          "enabled": true,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0.1,
           "Contrast": 0.3,
           "Saturation": 0.3,
@@ -407,7 +407,8 @@
         }
       ],
       "notes": [
-        "含景深"
+        "默认含常驻全屏模糊(Blur Size=4)，玩法场景建议关闭",
+        "夜景但 ClockTime=12.9（靠天空盒实现夜色）"
       ],
       "output": "roblox/lighting/custom_lighting/aurora_borealis_01.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/aurora_borealis_01.png"
@@ -475,6 +476,11 @@
         "SkyboxDn": "rbxassetid://132764860195527",
         "SkyboxFt": "rbxassetid://99948666444529",
         "SkyboxLf": "rbxassetid://126165338262384",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://83135908480096",
         "SkyboxUp": "rbxassetid://74670743171802",
         "StarCount": 3000,
@@ -508,15 +514,6 @@
           "type": "SunRaysEffect"
         },
         {
-          "FarIntensity": 0,
-          "FocusDistance": 200,
-          "InFocusRadius": 8.14,
-          "NearIntensity": 0,
-          "enabled": true,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0.1,
           "Contrast": 0.3,
           "Saturation": 0.3,
@@ -545,7 +542,8 @@
         }
       ],
       "notes": [
-        "含景深"
+        "默认含常驻全屏模糊(Blur Size=4)，玩法场景建议关闭",
+        "夜景但 ClockTime=12.9（靠天空盒实现夜色）"
       ],
       "output": "roblox/lighting/custom_lighting/aurora_borealis_02.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/aurora_borealis_02.png"
@@ -613,6 +611,11 @@
         "SkyboxDn": "rbxassetid://110127933729303",
         "SkyboxFt": "rbxassetid://113429139108058",
         "SkyboxLf": "rbxassetid://71344921968539",
+        "SkyboxOrientation": [
+          0,
+          -25,
+          0
+        ],
         "SkyboxRt": "rbxassetid://129161169341408",
         "SkyboxUp": "rbxassetid://87156292377189",
         "StarCount": 3000,
@@ -638,15 +641,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 1.8,
           "Size": 65,
@@ -745,6 +739,11 @@
         "SkyboxDn": "rbxassetid://100933878551583",
         "SkyboxFt": "rbxassetid://119964316513124",
         "SkyboxLf": "rbxassetid://108028977823985",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://125549580762516",
         "SkyboxUp": "rbxassetid://130011918038756",
         "StarCount": 3000,
@@ -778,15 +777,6 @@
           "type": "SunRaysEffect"
         },
         {
-          "FarIntensity": 0,
-          "FocusDistance": 200,
-          "InFocusRadius": 8.14,
-          "NearIntensity": 0,
-          "enabled": true,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0.1,
           "Contrast": 0.3,
           "Saturation": 0.3,
@@ -815,7 +805,8 @@
         }
       ],
       "notes": [
-        "含景深"
+        "默认含常驻全屏模糊(Blur Size=2)，玩法场景建议关闭",
+        "夜景但 ClockTime=6.3（靠天空盒实现夜色）"
       ],
       "output": "roblox/lighting/custom_lighting/cosmic_mirage.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/cosmic_mirage.png"
@@ -883,6 +874,11 @@
         "SkyboxDn": "rbxassetid://137879929408745",
         "SkyboxFt": "rbxassetid://89328129315640",
         "SkyboxLf": "rbxassetid://97065062936498",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://83658236382699",
         "SkyboxUp": "rbxassetid://110082493752286",
         "StarCount": 3000,
@@ -908,15 +904,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 0.125,
           "Spread": 1,
@@ -946,7 +933,9 @@
           "type": "BloomEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "高饱和度(Saturation=0.7)"
+      ],
       "output": "roblox/lighting/custom_lighting/stylized_day_01.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/stylized_day_01.png"
     },
@@ -1013,6 +1002,11 @@
         "SkyboxDn": "rbxassetid://102630761074602",
         "SkyboxFt": "rbxassetid://129383697714436",
         "SkyboxLf": "rbxassetid://122556781115820",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://110962010385221",
         "SkyboxUp": "rbxassetid://132967535929660",
         "StarCount": 3000,
@@ -1039,21 +1033,6 @@
       },
       "effects": [
         {
-          "Size": 0,
-          "enabled": true,
-          "name": "Blur",
-          "type": "BlurEffect"
-        },
-        {
-          "FarIntensity": 1,
-          "FocusDistance": 15,
-          "InFocusRadius": 0,
-          "NearIntensity": 0,
-          "enabled": false,
-          "name": "Depth",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0.1,
           "Contrast": 0.5,
           "Saturation": 0.4,
@@ -1073,15 +1052,6 @@
           "enabled": true,
           "name": "Bloom",
           "type": "BloomEffect"
-        },
-        {
-          "FarIntensity": 0.1,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 30,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
         }
       ],
       "notes": [],
@@ -1151,6 +1121,11 @@
         "SkyboxDn": "rbxassetid://105544224682047",
         "SkyboxFt": "rbxassetid://87736299219488",
         "SkyboxLf": "rbxassetid://82527951098571",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://136939928904822",
         "SkyboxUp": "rbxassetid://124658635254760",
         "StarCount": 3000,
@@ -1176,15 +1151,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 0.125,
           "Spread": 1,
@@ -1214,7 +1180,9 @@
           "type": "BloomEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "高饱和度(Saturation=0.7)"
+      ],
       "output": "roblox/lighting/custom_lighting/hillside_day.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/hillside_day.png"
     },
@@ -1281,6 +1249,11 @@
         "SkyboxDn": "rbxassetid://79299817987907",
         "SkyboxFt": "rbxassetid://89116309812432",
         "SkyboxLf": "rbxassetid://130130314459049",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://105038644875284",
         "SkyboxUp": "rbxassetid://78568508290166",
         "StarCount": 3000,
@@ -1314,15 +1287,6 @@
           "type": "SunRaysEffect"
         },
         {
-          "FarIntensity": 0,
-          "FocusDistance": 200,
-          "InFocusRadius": 8.14,
-          "NearIntensity": 0,
-          "enabled": true,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0,
           "Contrast": 0.7,
           "Saturation": 0.3,
@@ -1345,7 +1309,7 @@
         }
       ],
       "notes": [
-        "含景深"
+        "高对比度(Contrast=0.7)"
       ],
       "output": "roblox/lighting/custom_lighting/divine_horizon.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/divine_horizon.png"
@@ -1413,6 +1377,11 @@
         "SkyboxDn": "rbxassetid://113387291563583",
         "SkyboxFt": "rbxassetid://83008240498373",
         "SkyboxLf": "rbxassetid://84328378096283",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://88900372717005",
         "SkyboxUp": "rbxassetid://120929053719922",
         "StarCount": 3000,
@@ -1467,7 +1436,9 @@
           "type": "BloomEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "高饱和度(Saturation=0.7)"
+      ],
       "output": "roblox/lighting/custom_lighting/hillside_sunrise.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/hillside_sunrise.png"
     },
@@ -1534,6 +1505,11 @@
         "SkyboxDn": "rbxassetid://126825159849846",
         "SkyboxFt": "rbxassetid://113306203020769",
         "SkyboxLf": "rbxassetid://103613756895248",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://132147766959157",
         "SkyboxUp": "rbxassetid://127209683976098",
         "StarCount": 3000,
@@ -1559,15 +1535,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 0.125,
           "Spread": 1,
@@ -1597,7 +1564,9 @@
           "type": "BloomEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "高饱和度(Saturation=0.9)"
+      ],
       "output": "roblox/lighting/custom_lighting/pastel_day.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/pastel_day.png"
     },
@@ -1664,6 +1633,11 @@
         "SkyboxDn": "rbxassetid://70581926704384",
         "SkyboxFt": "rbxassetid://122574995767741",
         "SkyboxLf": "rbxassetid://138928741584010",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://84417835881443",
         "SkyboxUp": "rbxassetid://95153414787182",
         "StarCount": 3000,
@@ -1689,15 +1663,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 1.8,
           "Size": 65,
@@ -1728,7 +1693,8 @@
         }
       ],
       "notes": [
-        "低亮度暗景"
+        "低亮度暗景",
+        "夜景但 ClockTime=12.5（靠天空盒实现夜色）"
       ],
       "output": "roblox/lighting/custom_lighting/starlit_night.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/starlit_night.png"
@@ -1796,6 +1762,11 @@
         "SkyboxDn": "rbxassetid://110438763460744",
         "SkyboxFt": "rbxassetid://130358082182347",
         "SkyboxLf": "rbxassetid://89978672153921",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://106812381799388",
         "SkyboxUp": "rbxassetid://117522413489491",
         "StarCount": 3000,
@@ -1829,15 +1800,6 @@
           "type": "SunRaysEffect"
         },
         {
-          "FarIntensity": 0,
-          "FocusDistance": 200,
-          "InFocusRadius": 8.14,
-          "NearIntensity": 0,
-          "enabled": true,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0,
           "Contrast": 0.9,
           "Saturation": 0.3,
@@ -1866,7 +1828,9 @@
         }
       ],
       "notes": [
-        "含景深"
+        "高对比度(Contrast=0.9)",
+        "默认含常驻全屏模糊(Blur Size=1)，玩法场景建议关闭",
+        "夜景但 ClockTime=13（靠天空盒实现夜色）"
       ],
       "output": "roblox/lighting/custom_lighting/stellar_divide.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/stellar_divide.png"
@@ -1934,6 +1898,11 @@
         "SkyboxDn": "rbxassetid://91509889435801",
         "SkyboxFt": "rbxassetid://82842337382897",
         "SkyboxLf": "rbxassetid://126484507379548",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://127178703230143",
         "SkyboxUp": "rbxassetid://78301109340142",
         "StarCount": 3000,
@@ -1959,15 +1928,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 1.8,
           "Size": 65,
@@ -2066,6 +2026,11 @@
         "SkyboxDn": "rbxassetid://77379476937702",
         "SkyboxFt": "rbxassetid://90505452914440",
         "SkyboxLf": "rbxassetid://76841918432797",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://78500841979910",
         "SkyboxUp": "rbxassetid://84657538942730",
         "StarCount": 3000,
@@ -2126,7 +2091,9 @@
           "type": "BlurEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "默认含常驻全屏模糊(Blur Size=2)，玩法场景建议关闭"
+      ],
       "output": "roblox/lighting/custom_lighting/stylized_sunset_01.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/stylized_sunset_01.png"
     },
@@ -2193,6 +2160,11 @@
         "SkyboxDn": "rbxassetid://90234927251875",
         "SkyboxFt": "rbxassetid://104256496306990",
         "SkyboxLf": "rbxassetid://79312076216207",
+        "SkyboxOrientation": [
+          0,
+          87,
+          0
+        ],
         "SkyboxRt": "rbxassetid://113420397800082",
         "SkyboxUp": "rbxassetid://109591255887834",
         "StarCount": 3000,
@@ -2247,7 +2219,9 @@
           "type": "BloomEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "高饱和度(Saturation=0.7)"
+      ],
       "output": "roblox/lighting/custom_lighting/stylized_sunset_02.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/stylized_sunset_02.png"
     },
@@ -2314,6 +2288,11 @@
         "SkyboxDn": "rbxassetid://79770040630983",
         "SkyboxFt": "rbxassetid://79853009120956",
         "SkyboxLf": "rbxassetid://116467229414917",
+        "SkyboxOrientation": [
+          0,
+          32.6,
+          -2
+        ],
         "SkyboxRt": "rbxassetid://74064386150590",
         "SkyboxUp": "rbxassetid://118318799322734",
         "StarCount": 3000,
@@ -2347,15 +2326,6 @@
           "type": "SunRaysEffect"
         },
         {
-          "FarIntensity": 0,
-          "FocusDistance": 200,
-          "InFocusRadius": 8.14,
-          "NearIntensity": 0,
-          "enabled": true,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0.1,
           "Contrast": 0.3,
           "Saturation": 1,
@@ -2384,7 +2354,9 @@
         }
       ],
       "notes": [
-        "含景深"
+        "高饱和度(Saturation=1)",
+        "默认含常驻全屏模糊(Blur Size=4)，玩法场景建议关闭",
+        "天空盒贴图自带写实巨岩剪影"
       ],
       "output": "roblox/lighting/custom_lighting/twilight_dusk.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/twilight_dusk.png"
@@ -2453,6 +2425,11 @@
         "SkyboxDn": "rbxassetid://123744113904767",
         "SkyboxFt": "rbxassetid://108266489283130",
         "SkyboxLf": "rbxassetid://83648038988615",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://91326790143356",
         "SkyboxUp": "rbxassetid://95591384976822",
         "StarCount": 3000,
@@ -2478,15 +2455,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Intensity": 1.8,
           "Size": 65,
@@ -2523,7 +2491,9 @@
         }
       ],
       "notes": [
-        "低亮度暗景"
+        "低亮度暗景",
+        "默认含常驻全屏模糊(Blur Size=2)，玩法场景建议关闭",
+        "夜景但 ClockTime=15.9（靠天空盒实现夜色）"
       ],
       "output": "roblox/lighting/custom_lighting/pop_art_moonlight.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/pop_art_moonlight.png"
@@ -2591,6 +2561,11 @@
         "SkyboxDn": "rbxassetid://112894971263754",
         "SkyboxFt": "rbxassetid://79147006335936",
         "SkyboxLf": "rbxassetid://93195375566304",
+        "SkyboxOrientation": [
+          0,
+          0,
+          0
+        ],
         "SkyboxRt": "rbxassetid://127383599906979",
         "SkyboxUp": "rbxassetid://136916204024382",
         "StarCount": 3000,
@@ -2616,15 +2591,6 @@
         "name": "Atmosphere"
       },
       "effects": [
-        {
-          "FarIntensity": 0.084,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 10,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
-        },
         {
           "Brightness": 0.2,
           "Contrast": 0.5,
@@ -2654,7 +2620,9 @@
           "type": "SunRaysEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "高饱和度(Saturation=0.7)"
+      ],
       "output": "roblox/lighting/custom_lighting/heavenly_bloom_evening.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/heavenly_bloom_evening.png"
     },
@@ -2721,6 +2689,11 @@
         "SkyboxDn": "rbxassetid://102630761074602",
         "SkyboxFt": "rbxassetid://129383697714436",
         "SkyboxLf": "rbxassetid://122556781115820",
+        "SkyboxOrientation": [
+          0,
+          -40,
+          0
+        ],
         "SkyboxRt": "rbxassetid://110962010385221",
         "SkyboxUp": "rbxassetid://132967535929660",
         "StarCount": 3000,
@@ -2747,21 +2720,6 @@
       },
       "effects": [
         {
-          "Size": 0,
-          "enabled": true,
-          "name": "Blur",
-          "type": "BlurEffect"
-        },
-        {
-          "FarIntensity": 1,
-          "FocusDistance": 15,
-          "InFocusRadius": 0,
-          "NearIntensity": 0,
-          "enabled": false,
-          "name": "Depth",
-          "type": "DepthOfFieldEffect"
-        },
-        {
           "Brightness": 0.1,
           "Contrast": 0.5,
           "Saturation": 0.4,
@@ -2781,18 +2739,11 @@
           "enabled": true,
           "name": "Bloom",
           "type": "BloomEffect"
-        },
-        {
-          "FarIntensity": 0.1,
-          "FocusDistance": 0.05,
-          "InFocusRadius": 30,
-          "NearIntensity": 0.75,
-          "enabled": false,
-          "name": "DepthOfField",
-          "type": "DepthOfFieldEffect"
         }
       ],
-      "notes": [],
+      "notes": [
+        "与 stylized_day_02 参数与贴图相同，仅 SkyboxOrientation 旋转 -40°"
+      ],
       "output": "roblox/lighting/custom_lighting/stylized_day_03.rbxm",
       "preview": "resource/lighting/custom_lighting/previews/stylized_day_03.png"
     }
