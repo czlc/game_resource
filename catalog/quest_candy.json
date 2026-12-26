@@ -1,0 +1,182 @@
+{
+  "pack": "quest_candy",
+  "kind": "image",
+  "title": "糖果任务立绘与星旗",
+  "source": "source/image/quest_candy",
+  "tool": "tools/image/parsers/quest_candy.py",
+  "usage": "彩色透明 PNG，Fit 等比显示，保持白色着色。",
+  "assets": [
+    {
+      "asset_id": "quest_candy/ranger_offer",
+      "name": "ranger_offer",
+      "display_name": "森林守卫招手",
+      "category": "Graphic/Illustration",
+      "keywords": [
+        "森林",
+        "守卫",
+        "绿色",
+        "探险家",
+        "接任务",
+        "招手"
+      ],
+      "source": "source/image/quest_candy/ranger_offer.png",
+      "source_dimensions": [
+        1122,
+        1402
+      ],
+      "source_sha256": "5ad6e7cbfe31b048bcb44b5144c35a1bbde57d4a5592f81367beaf186f32c919",
+      "dimensions": [
+        615,
+        768
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/quest_candy/ranger_offer.png",
+      "output": "roblox/image/quest_candy/ranger_offer.png",
+      "output_sha256": "dac8e1531491d3da4ccc7c746aa88dfa8e2c7c1a4571ac28c5378fc96bf3b757"
+    },
+    {
+      "asset_id": "quest_candy/ranger_complete",
+      "name": "ranger_complete",
+      "display_name": "森林守卫点赞",
+      "category": "Graphic/Illustration",
+      "keywords": [
+        "森林",
+        "守卫",
+        "绿色",
+        "探险家",
+        "交任务",
+        "眨眼",
+        "点赞"
+      ],
+      "source": "source/image/quest_candy/ranger_complete.png",
+      "source_dimensions": [
+        1122,
+        1402
+      ],
+      "source_sha256": "eb806211dc6640a87e741ce2bd3bf40617a8a0361eb03305bf517c9b07e21cf3",
+      "dimensions": [
+        615,
+        768
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/quest_candy/ranger_complete.png",
+      "output": "roblox/image/quest_candy/ranger_complete.png",
+      "output_sha256": "ac1d5257cb708465f527af436c6772cdb25cc8cc99d91d882f00c3d578a0b52c"
+    },
+    {
+      "asset_id": "quest_candy/quest_flag",
+      "name": "quest_flag",
+      "display_name": "金星任务旗",
+      "category": "Icon/Flag",
+      "keywords": [
+        "任务",
+        "蓝色",
+        "金色",
+        "星星",
+        "旗帜",
+        "追踪"
+      ],
+      "source": "source/image/quest_candy/quest_flag.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "9161802abde23a93cc8ed4e1bc4d2a3dcbf4b27a85ce062a6758d91b31484649",
+      "dimensions": [
+        256,
+        256
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/quest_candy/quest_flag.png",
+      "output": "roblox/image/quest_candy/quest_flag.png",
+      "output_sha256": "fc70b7ecaa97a01a59b93acd90cb44e41b049252970f9329965db6b34d822ba4"
+    },
+    {
+      "asset_id": "quest_candy/auto_run",
+      "name": "auto_run",
+      "display_name": "解锁自动跑",
+      "category": "Icon/General",
+      "keywords": [
+        "任务",
+        "奖励",
+        "红色",
+        "跑鞋",
+        "飞翼",
+        "解锁",
+        "循环",
+        "自动跑"
+      ],
+      "source": "source/image/quest_candy/auto_run.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "0391ac1ad1f18de038266c78ce6d2fa8209e17583295d114432dbc15e6476dc6",
+      "dimensions": [
+        256,
+        256
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/quest_candy/auto_run.png",
+      "output": "roblox/image/quest_candy/auto_run.png",
+      "output_sha256": "b4e1c6a806aa65d7272abf0ff9961256bbe0acdc9bdc8ebc2e7927bd0d49dd33"
+    },
+    {
+      "asset_id": "quest_candy/first_run",
+      "name": "first_run",
+      "display_name": "幸运方块冲浪",
+      "category": "Graphic/Illustration",
+      "keywords": [
+        "任务",
+        "跑门",
+        "方块",
+        "海浪",
+        "首跑",
+        "插画"
+      ],
+      "source": "source/image/quest_candy/first_run.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_sha256": "8544e671de3e0f05c9c80457b1d0ecbf5e6bad937b102ffd4ca8ff061009ad2c",
+      "dimensions": [
+        512,
+        341
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/quest_candy/first_run.png",
+      "output": "roblox/image/quest_candy/first_run.png",
+      "output_sha256": "c63b221afa5628e3c86c14d6723b47a8c843fdf4f612fdcf2b8190f443db2069"
+    },
+    {
+      "asset_id": "quest_candy/gate_valley",
+      "name": "gate_valley",
+      "display_name": "跑道山谷",
+      "category": "Graphic/Illustration",
+      "keywords": [
+        "任务",
+        "跑门",
+        "跑道",
+        "山谷",
+        "幸运方块",
+        "背景",
+        "插画"
+      ],
+      "source": "source/image/quest_candy/gate_valley.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "6483fb31030cf1956cd75ce9f107c1856dfd8539b749c0ffb1c45103e25ea1e6",
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/quest_candy/gate_valley.png",
+      "output": "roblox/image/quest_candy/gate_valley.png",
+      "output_sha256": "84d4bda46327ad979612aa19ac356016ed0f54500e5325a185e4e052eaea13d3"
+    }
+  ]
+}

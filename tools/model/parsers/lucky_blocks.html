@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幸运方块（Lv01–Lv18）导出脚本</title>
+<style>body{margin:0;background:#f4f6f2;color:#18312e;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:920px;margin:auto;padding:40px 30px}article{background:white;border:1px solid #dce5df;border-radius:16px;padding:28px 32px}code{background:#edf2ed;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#f0f4ef;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.6 Consolas,monospace}a{color:#176b51}</style>
+</head>
+<body>
+<main>
+<p><a href="../../../conventions.html">资源整理规范</a> · <a href="../../../resource/model/lucky_blocks/index.html">浏览本包预览</a></p>
+<article>
+<h1>幸运方块（Lv01–Lv18）导出脚本</h1>
+<p>源：<code>source/model/lucky_blocks/lucky_blocks.blend</code>（来自 <code>D:\blender_models\lucky_blocks.blend</code>）。18 个独立 Collection（<code>LuckyBlock_Lv01</code>～<code>Lv18</code>），三阶翼展递进（0.55× → 0.70× → 0.90×/0.94×），每级为 3 个刚体分件（<code>_Body</code> / <code>_Wing_L</code> / <code>_Wing_R</code>）100% 刚性绑定至 4 根骨骼（<code>Root → Body → Wing_L / Wing_R</code>），附 24 帧（0.8 秒 @ 30 fps）无缝循环 <code>_Fly</code> 飞翔动画，共用打包在 blend 中的 <code>PixPal_Palette</code> 调色板。</p>
+<h2>运行</h2>
+<pre>blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/lucky_blocks.py                 # 全部导出并发布
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/lucky_blocks.py -- --sample 4  # 试跑：均匀抽 4 件到 stage
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/lucky_blocks.py -- --pick lucky_block_lv01,lucky_block_lv18
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/lucky_blocks.py -- --stage-only
+blender --background --factory-startup --python-exit-code 1 --python tools/model/parsers/lucky_blocks.py -- --reuse-previews</pre>
+<h2>输出</h2>
+<ul>
+<li><code>roblox/model/lucky_blocks/</code>：每级 <code>&lt;名字&gt;.fbx</code>（贴图版静置绑定模型）、<code>&lt;名字&gt;_vc.fbx</code>（顶点色版静置绑定模型，与 <code>D:\blender_models\scripts\roblox_export.py</code> 一致）、<code>&lt;名字&gt;_fly.fbx</code>（仅骨架 30 fps 飞翔循环动画）与 <code>&lt;名字&gt;_icon.png</code>（512×512 透明描边物品图标），以及共享 <code>pixpal.png</code> 和 <code>readme.html</code>。</li>
+<li><code>resource/model/lucky_blocks/</code>：<code>library.blend</code>（保留 18 套完整骨架与 Fly 动作）、<code>previews/&lt;名字&gt;.png</code>（360×360 带 5.719 stud 参考人物静置图）、<code>previews/&lt;名字&gt;_fly.webp</code>（320×320 15 fps 飞翔循环动图）和 <code>index.html</code>。</li>
+<li><code>catalog/lucky_blocks.json</code>：记录模型尺寸、面数、部件数、骨骼链、<code>icon</code> 以及 <code>animations</code>（飞翔动画 FBX、循环动图与帧率/时长元数据）。</li>
+</ul>
+<h2>处理规则</h2>
+<ul>
+<li><strong>缩放与导出</strong>：源模型按 1 单位 = 1 stud 制作（主体 3×3×3 studs），整包保持 1 倍；绑定模型与动画 FBX 均遵循 <code>D:\blender_models\scripts\roblox_export.py</code> 规范（<code>global_scale=0.01</code>、以骨架原点下移 1 stud 适配 Roblox 2×2×1 RootPart、<code>-Z</code> 前 / <code>Y</code> 上、不加末端骨）。</li>
+<li><strong>颜色</strong>：共享调色板贴图 <code>pixpal.png</code>；<code>_vc.fbx</code> 按面角取 UV 像素烘焙至 sRGB 顶点色 <code>Col</code> 并清空材质贴图。</li>
+<li><strong>物品图标</strong>：由 <code>tools/model/packs/lucky_blocks.json</code> 的 <code>generated_icons</code> 控制，本包 18 级全部按规范 §4.2.1 生成。</li>
+<li><strong>排除</strong>：排除源文件中的参考对象（<code>player</code> / <code>stud</code>）；18 级全部收录。</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

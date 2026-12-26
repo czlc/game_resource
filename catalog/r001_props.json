@@ -55,6 +55,31 @@
       "preview": "resource/model/r001_props/previews/pet_follower_selector.png"
     },
     {
+      "asset_id": "r001_props/run_start_pad",
+      "name": "run_start_pad",
+      "display_name": "圆形起跑台",
+      "keywords": [
+        "起跑台",
+        "圆柱",
+        "草地",
+        "赛道",
+        "跑门",
+        "红色包边",
+        "圆形平台"
+      ],
+      "category": "Gameplay/Interactive",
+      "source": "source/model/r001/RunStartPad.fbx",
+      "dimensions": [
+        30.0,
+        30.0,
+        0.66
+      ],
+      "triangles": 1152,
+      "output": "roblox/model/r001_props/run_start_pad_vc.fbx",
+      "vc_note": "源文件只有顶点色，没有贴图，所以只有顶点色版",
+      "preview": "resource/model/r001_props/previews/run_start_pad.png"
+    },
+    {
       "asset_id": "r001_props/wave_wall",
       "name": "wave_wall",
       "display_name": "巨浪墙",

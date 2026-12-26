@@ -1,0 +1,1020 @@
+{
+  "pack": "lucky_blocks",
+  "kind": "model",
+  "title": "Lucky Blocks Lv01-18",
+  "source": "source/model/lucky_blocks",
+  "source_sha256": "aecb7d1cba138a116e12eab3eec1131e365d2213d873d747696dcd3ea4519816",
+  "tool": "tools/model/parsers/lucky_blocks.py",
+  "usage": "每级包含静置绑定模型 FBX（贴图版与 _vc 顶点色版，已按 Roblox RootPart 规则下移 1 stud 并以 0.01 导出）、配套 30fps 飞翔循环骨架动画 _fly.fbx 与 512×512 透明物品图标 _icon.png；详见 roblox/model/lucky_blocks/readme.html，或在 Blender 打开 resource/model/lucky_blocks/library.blend。",
+  "blender": "4.5.8 LTS",
+  "reference": "tools/model/reference.blend",
+  "master": "resource/model/lucky_blocks/library.blend",
+  "processing": {
+    "scale": 1.0,
+    "units": "source authored in Roblox studs (3x3x3 cube + 3-stage wings); rigged FBX exported with global_scale=0.01, -Z forward, Y up, Z shifted -1 stud for Roblox 2x2x1 RootPart (matching D:/blender_models/scripts/roblox_export.py)",
+    "axis": "Blender Z-up facing -Y -> Roblox Y-up facing -Z",
+    "pivot": "Rig Root at ground contact center (Z=0 in rest pose)",
+    "rig": "3 rigid MeshParts (_body, _wing_l, _wing_r) bound 100% rigidly to 4 bones (Root -> Body -> Wing_L / Wing_R)",
+    "animations": "per-tier 24-frame (0.8s @ 30fps) seamless looping Fly action exported as rig-only <name>_fly.fbx + 320x320 15fps WebP preview",
+    "material": "shared PixPal_Palette (pixpal.png); <name>.fbx keeps UV + embedded texture, <name>_vc.fbx bakes palette colour into sRGB vertex colour Col with no materials"
+  },
+  "studio_import": {
+    "scale_unit": "Stud",
+    "world_forward": "Front",
+    "world_up": "Top"
+  },
+  "textures": [
+    "roblox/model/lucky_blocks/pixpal.png"
+  ],
+  "assets": [
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv01",
+      "name": "lucky_block_lv01",
+      "display_name": "原木幸运方块（1 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "原木",
+        "木头",
+        "棕色",
+        "初级"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv01",
+      "dimensions": [
+        6.151,
+        3.1,
+        3.0
+      ],
+      "triangles": 3132,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv01.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv01_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv01_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv01_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv01.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv01_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv02",
+      "name": "lucky_block_lv02",
+      "display_name": "草地幸运方块（2 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "草地",
+        "草方块",
+        "绿色",
+        "泥土"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv02",
+      "dimensions": [
+        6.194,
+        3.34,
+        3.02
+      ],
+      "triangles": 3048,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv02.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv02_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv02_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv02_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv02.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv02_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv03",
+      "name": "lucky_block_lv03",
+      "display_name": "石砖幸运方块（3 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "石砖",
+        "石头",
+        "灰色"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv03",
+      "dimensions": [
+        6.213,
+        3.12,
+        3.06
+      ],
+      "triangles": 4332,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv03.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv03_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv03_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv03_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv03.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv03_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv04",
+      "name": "lucky_block_lv04",
+      "display_name": "赤铜幸运方块（4 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "赤铜",
+        "红铜",
+        "铜色",
+        "橙棕",
+        "金属"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv04",
+      "dimensions": [
+        6.213,
+        3.14,
+        3.07
+      ],
+      "triangles": 4068,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv04.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv04_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv04_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv04_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv04.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv04_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv05",
+      "name": "lucky_block_lv05",
+      "display_name": "精铁幸运方块（5 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "精铁",
+        "钢铁",
+        "黑灰",
+        "金属",
+        "蓝问号"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv05",
+      "dimensions": [
+        6.213,
+        3.26,
+        3.06
+      ],
+      "triangles": 4464,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv05.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv05_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv05_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv05_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv05.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv05_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv06",
+      "name": "lucky_block_lv06",
+      "display_name": "黄金幸运方块（6 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "黄金",
+        "金色",
+        "黄色",
+        "金块",
+        "白翼"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv06",
+      "dimensions": [
+        6.213,
+        3.14,
+        3.15
+      ],
+      "triangles": 2968,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv06.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv06_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv06_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv06_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv06.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv06_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv07",
+      "name": "lucky_block_lv07",
+      "display_name": "翡翠幸运方块（7 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "翡翠",
+        "绿宝石",
+        "绿色",
+        "宝石"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv07",
+      "dimensions": [
+        6.79,
+        3.309,
+        3.6
+      ],
+      "triangles": 3032,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv07.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv07_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv07_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv07_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv07.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv07_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv08",
+      "name": "lucky_block_lv08",
+      "display_name": "红宝幸运方块（8 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "红宝石",
+        "红色",
+        "红金",
+        "宝石"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv08",
+      "dimensions": [
+        7.113,
+        3.14,
+        3.72
+      ],
+      "triangles": 4496,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv08.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv08_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv08_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv08_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv08.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv08_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv09",
+      "name": "lucky_block_lv09",
+      "display_name": "紫晶幸运方块（9 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "紫晶",
+        "紫水晶",
+        "水晶",
+        "紫色"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv09",
+      "dimensions": [
+        6.79,
+        3.384,
+        4.06
+      ],
+      "triangles": 3006,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv09.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv09_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv09_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv09_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv09.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv09_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv10",
+      "name": "lucky_block_lv10",
+      "display_name": "钻石幸运方块（10 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "钻石",
+        "浅蓝",
+        "冰蓝",
+        "宝石",
+        "白翼"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv10",
+      "dimensions": [
+        6.79,
+        3.1,
+        3.98
+      ],
+      "triangles": 2776,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv10.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv10_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv10_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv10_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv10.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv10_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv11",
+      "name": "lucky_block_lv11",
+      "display_name": "熔岩幸运方块（11 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "熔岩",
+        "岩浆",
+        "火焰",
+        "橙黑",
+        "黑曜石"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv11",
+      "dimensions": [
+        6.79,
+        3.38,
+        4.27
+      ],
+      "triangles": 4562,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv11.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv11_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv11_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv11_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv11.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv11_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv12",
+      "name": "lucky_block_lv12",
+      "display_name": "寒冰幸运方块（12 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "寒冰",
+        "冰霜",
+        "冰雪",
+        "冰刺",
+        "蓝白"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv12",
+      "dimensions": [
+        6.79,
+        3.14,
+        3.909
+      ],
+      "triangles": 3314,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv12.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv12_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv12_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv12_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv12.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv12_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv13",
+      "name": "lucky_block_lv13",
+      "display_name": "雷霆幸运方块（13 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "雷霆",
+        "闪电",
+        "雷电",
+        "深蓝",
+        "金黄"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv13",
+      "dimensions": [
+        8.299,
+        3.14,
+        4.183
+      ],
+      "triangles": 4372,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv13.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv13_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv13_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv13_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv13.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv13_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv14",
+      "name": "lucky_block_lv14",
+      "display_name": "赛博幸运方块（14 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "赛博朋克",
+        "科幻",
+        "黑绿",
+        "霓虹",
+        "荧光绿",
+        "青蓝"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv14",
+      "dimensions": [
+        8.312,
+        3.22,
+        4.082
+      ],
+      "triangles": 5332,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv14.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv14_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv14_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv14_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv14.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv14_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv15",
+      "name": "lucky_block_lv15",
+      "display_name": "彩虹幸运方块（15 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "彩虹",
+        "七彩",
+        "彩色",
+        "白框",
+        "彩翼"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv15",
+      "dimensions": [
+        8.32,
+        3.26,
+        4.294
+      ],
+      "triangles": 6828,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv15.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv15_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv15_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv15_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv15.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv15_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv16",
+      "name": "lucky_block_lv16",
+      "display_name": "暗影魔龙幸运方块（16 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "暗影",
+        "魔龙",
+        "龙角",
+        "蝠翼",
+        "黑紫",
+        "紫红"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv16",
+      "dimensions": [
+        8.304,
+        3.32,
+        4.48
+      ],
+      "triangles": 4856,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv16.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv16_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv16_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv16_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv16.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv16_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv17",
+      "name": "lucky_block_lv17",
+      "display_name": "星河幸运方块（17 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "星河",
+        "银河",
+        "星空",
+        "星环",
+        "星星",
+        "蓝紫",
+        "金星"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv17",
+      "dimensions": [
+        8.313,
+        4.719,
+        4.04
+      ],
+      "triangles": 6514,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv17.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv17_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv17_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv17_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv17.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv17_icon.png"
+    },
+    {
+      "asset_id": "lucky_blocks/lucky_block_lv18",
+      "name": "lucky_block_lv18",
+      "display_name": "神话皇冠幸运方块（18 级）",
+      "keywords": [
+        "幸运方块",
+        "盲盒",
+        "方块",
+        "翅膀",
+        "飞翔",
+        "宝箱",
+        "问号",
+        "刚体骨骼",
+        "神话",
+        "皇冠",
+        "王冠",
+        "白金",
+        "天使翼",
+        "金色",
+        "终极"
+      ],
+      "category": "Gameplay/Pickup",
+      "source": "source/model/lucky_blocks/lucky_blocks.blend#LuckyBlock_Lv18",
+      "dimensions": [
+        8.553,
+        3.501,
+        4.31
+      ],
+      "triangles": 5984,
+      "parts": 3,
+      "bones": [
+        "Root",
+        "Body",
+        "Wing_L",
+        "Wing_R"
+      ],
+      "rig": "Custom (Root/Body/Wing_L/Wing_R)",
+      "output": "roblox/model/lucky_blocks/lucky_block_lv18.fbx",
+      "output_vc": "roblox/model/lucky_blocks/lucky_block_lv18_vc.fbx",
+      "animations": [
+        {
+          "name": "fly",
+          "display_name": "飞翔循环",
+          "output": "roblox/model/lucky_blocks/lucky_block_lv18_fly.fbx",
+          "preview": "resource/model/lucky_blocks/previews/lucky_block_lv18_fly.webp",
+          "length": 0.8,
+          "fps": 30,
+          "keyframes": 25,
+          "loop": true
+        }
+      ],
+      "notes": [
+        "刚体分件骨骼（Root→Body→Wing_L/Wing_R），附 30fps 飞翔循环动画 FBX"
+      ],
+      "preview": "resource/model/lucky_blocks/previews/lucky_block_lv18.png",
+      "icon": "roblox/model/lucky_blocks/lucky_block_lv18_icon.png"
+    }
+  ]
+}

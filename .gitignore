@@ -5,6 +5,18 @@ tools/work/
 __pycache__/
 *.rbxl.lock
 
+# 本机 Python 环境和测试缓存，限定在仓库根目录和工具目录
+/.venv/
+/.pytest_cache/
+/tools/**/.venv/
+/tools/**/.pytest_cache/
+
+# tools/publish.py 替换正式产物时可能留下的备份
+/resource/*/*.old/
+/resource/vfx/*/previews.old/
+/roblox/*/*.old/
+/catalog/*.json.old
+/tools/vfx/packs/*.json.old
 
 # unfinished downloads (Baidu Netdisk and browsers)
 *.baiduyun.p.downloading
@@ -19,3 +31,5 @@ roblox/audio
 browse.html
 resource/model/*/library.blend
 roblox/model/**/*.fbx
+# 特效 RBXM 按需生成，旧版导出的本地副本不入库
+/roblox/vfx/*/rbxm/

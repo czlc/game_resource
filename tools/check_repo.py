@@ -150,6 +150,12 @@ def main():
                     ref_paths.append((k, a[k]))
             for c_path in a.get('companions') or []:
                 ref_paths.append(('companions', c_path))
+            for anim in a.get('animations') or []:
+                if isinstance(anim, dict):
+                    if anim.get('output'):
+                        ref_paths.append(('animations.output', anim['output']))
+                    if anim.get('preview'):
+                        ref_paths.append(('animations.preview', anim['preview']))
 
             for field, rel_path in ref_paths:
                 if not (ROOT / rel_path).exists():

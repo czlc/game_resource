@@ -1,0 +1,42 @@
+{
+  "pack": "candy_tabs",
+  "kind": "image",
+  "title": "糖果页签",
+  "source": "source/image/candy_tabs",
+  "tool": "tools/image/parsers/candy_tabs.py",
+  "usage": "横向九切片，ImageColor3 染色，文字由界面叠加。",
+  "assets": [
+    {
+      "asset_id": "candy_tabs/ribbon_tab",
+      "name": "ribbon_tab",
+      "display_name": "白色右凹书签",
+      "category": "UI/Button",
+      "keywords": [
+        "书签",
+        "标签页",
+        "页签",
+        "缎带",
+        "右侧",
+        "燕尾",
+        "图鉴",
+        "白色",
+        "染色",
+        "导航"
+      ],
+      "source": "source/image/candy_tabs/ribbon_tab.png",
+      "source_dimensions": [
+        1610,
+        977
+      ],
+      "source_sha256": "9eb743c180aaac2b02e9aeabf71e6ee00f30617e991468983ad6d0cc931c1584",
+      "dimensions": [
+        256,
+        93
+      ],
+      "color_space": "sRGB",
+      "preview": "resource/image/candy_tabs/ribbon_tab.png",
+      "output": "roblox/image/candy_tabs/ribbon_tab.png",
+      "output_sha256": "8bc31ee0bbc5ee5596a25189251fcdcc7bf87ec06ce1f6f2b705020c2bee1277"
+    }
+  ]
+}
