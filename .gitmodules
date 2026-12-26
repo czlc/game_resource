@@ -1,0 +1,3 @@
+[submodule "blender-skills"]
+	path = blender-skills
+	url = git@github.com:czlc/blender-skills.git

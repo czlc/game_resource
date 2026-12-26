@@ -11,6 +11,15 @@
 - 不要读 `browse.html`：它是由 catalog 生成的文件，体积大，内容与 catalog 相同。
 - 浏览页隐藏的素材记在 `tools/browse_hidden.json`，找素材时也应跳过它们。
 
+## Blender 建模
+
+- 新建或修改模型时，按 `D:\blender-skills\CLAUDE.md` 和该库 `.claude/skills/` 下的指导执行。先读 `blender-director/SKILL.md`，明确用途、尺度、面数预算和交付内容，再按任务选用专业技能。Roblox 玩具风角色同时使用 `roblox-toy-style`。本库的单位、命名、调色板和导出约定以 `conventions.html` 及已有资产接口为准。
+- 有原画时，在操作 Blender 前按 `references/reference-image-match.md` 分析机位、轮廓、比例、配色与关键特征。先匹配相机和大体块，再细化结构、材质和灯光。分阶段通过 MCP 截图与原图同角度对照，修正后复查正面、两侧、背面和反向斜视。批量制作也要逐件检查。
+- 新建或重配色的模型以原画或设计目标为准。可按单件或系列自定义调色板，`pixpal.png` 可选。缺色时直接另建或扩展一份调色板，保留原文件。游戏版和预览使用同一套配色，按 `conventions.html` §4.2、§8.3 核对贴图版与顶点色版。
+- 建模前必须连通 Blender MCP。先用 `get_addon_status` 和 `get_scene_info` 检查插件与当前场景。未运行时启动带界面的 Blender，等插件自动启动并重试。已运行但未连通时，排查插件服务和本机端口（默认 `localhost:9876`），按 `D:\blender-skills\docs\BLENDER_MCP_SETUP.md` 恢复连接。多窗口时先确认接入的文件和场景，保护未保存的工作，不清空或覆盖无关工程。
+- 按 `references/mcp-integration.md` 和当前 MCP 工具说明，在已连接的 Blender 中逐步建模、调整、绑定、检查和导出。优先用专用工具，需要 Python 时通过 `execute_blender_code` 运行，使用 `look` 或等效截图工具查看结果。断线时先重连并核对现场，确实无法恢复就说明阻塞，未经用户同意不改用后台 `blender -b` 代替 MCP 建模。
+- 导出前按 `asset-optimization`、`qa-review` 和 `references/validation-checklist.md` 检查。有原画时加查 `references/visual-match-checklist.md`，有动作时检查连续播放、循环和接地。交付时说明实际验证范围及剩余差异。
+
 ## 整理素材
 
 - 每个素材包有自己完整的导出脚本 `tools/<类型>/parsers/<包名>.py`，不写给所有包共用的导出库（特效的录制流程除外，见 `conventions.html` §3）。
