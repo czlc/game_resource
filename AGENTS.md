@@ -13,6 +13,8 @@
 
 ## Blender 建模
 
+- 今后生成或修订角色原画一律按 [§4.1.1 标准姿势](conventions.html#concept-pose) 出图。人形默认 A 姿，四足自然站立，特殊体型先定静止姿势和支撑基准。单张设定图、三视图、斜视补图共用同一姿势，动作示意另列。审核时逐件核对标准姿势、正背镜像轮廓和各视图共同高度，局部修订后也要复核整套图。
+- 新角色或重新设计造型时，先按 [concept-artist](blender-skills/.claude/skills/concept-artist/SKILL.md) 出正面、侧面、背面三视图。视频先选取主视角、侧背结构和关键细节的参考帧，斜前图可作补充。已有三视图直接按 [concept-review](blender-skills/.claude/skills/concept-review/SKILL.md) 逐件审核，核对共同尺度、站姿、地面线、五官所在面和遮挡。结构矛盾先修图再复审，审核通过并经用户确认该版本后再建模。仅改动作或导出已有模型时不重走原画流程。
 - 建模使用本仓库的 Git 子模块 `blender-skills/`，以主仓库记录的版本为准。若尚未初始化，在仓库根目录运行 `git submodule update --init --recursive -- blender-skills`。若已有本地修改，先保护这些修改，不强制切换版本。
 - 新建或修改模型时，先读 [技能库工作流程](blender-skills/CLAUDE.md) 和 [blender-director](blender-skills/.claude/skills/blender-director/SKILL.md)，明确用途、尺度、面数预算和交付内容，再按任务选用专业技能。Roblox 玩具风角色同时使用 [roblox-toy-style](blender-skills/.claude/skills/roblox-toy-style/SKILL.md)。本节的技能名和 `references/` 路径均相对于 `blender-skills/.claude/skills/`，即使全局安装了同名技能，也读取这里的版本。资源库的单位、命名、调色板和导出约定以 `conventions.html` 及已有资产接口为准。
 - 有原画时，在操作 Blender 前按 `references/reference-image-match.md` 分析机位、轮廓、比例、配色与关键特征。先匹配相机和大体块，再细化结构、材质和灯光。分阶段通过 MCP 截图与原图同角度对照，修正后复查正面、两侧、背面和反向斜视。批量制作也要逐件检查。
