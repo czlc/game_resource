@@ -196,6 +196,9 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 
 <section id="git"><h2>6. Git</h2>
 <p>Git 暂存与提交由人手动执行，不属于资源整理或导出流程；助手和脚本不自动暂存、提交，也不将提交作为运行前提。</p>
+<p><strong>Blender 建模技能</strong>　<code>blender-skills/</code> 是 Git 子模块。首次克隆可加 <code>--recurse-submodules</code>。已有仓库在首次使用或拉取主仓库的技能版本变更后，从仓库根目录运行以下命令，检出主仓库指定的版本。</p>
+<pre>git submodule update --init --recursive -- blender-skills</pre>
+<p>主仓库记录技能库的地址和提交号。新电脑需要有权访问 <code>.gitmodules</code> 指向的远端。修改技能时，先在技能库提交并推送，再在主仓库提交更新后的子模块指针。Blender 和 MCP 插件需在本机安装。</p>
 <ul>
 <li><code>source/</code> 下所有文件都走 Git LFS（<code>.gitattributes</code>：<code>source/**</code>）。<code>resource/</code> 中的 <code>.webp</code> 与非模型 <code>.blend</code>、<code>tools/model/reference.blend</code> 等也走 LFS。</li>
 <li><strong>重型可重建派生文件不提交</strong>（已在 <code>.gitignore</code> 中忽略，以控制 GitHub 免费配额和仓库体积）：<code>browse.html</code>（双击 <code>browse.bat</code> 或运行 <code>python tools/build_browse.py</code> 自动生成）、<code>resource/model/*/library.blend</code>、<code>roblox/model/**/*.fbx</code>。换机或需要时运行对应包的解析器即可从 <code>source/</code> 无损重建。</li>
@@ -250,7 +253,7 @@ tools/&lt;类型&gt;/packs/&lt;包名&gt;.json         该包的配置与人工�
 <li><strong>一件是什么</strong>：源文件里明确的一个对象、一个 FBX 或一个预制体就是一件。零散对象只在能确定属于同一件时合并（如树干和树冠），不能只凭包围盒相碰就合并；拿不准的单独成件。只是零件、本身不完整的（组合用的空篮子、单个水果之类）按需要排除，排除要写进脚本说明。</li>
 <li><strong>朝向</strong>：一个包里同类素材朝向一致；个别反了的在脚本里列出来统一转正（如 <code>axe_pack.py</code> 的 <code>FLIP</code>），不在 Roblox 里手动转。</li>
 <li><strong>原点</strong>：底部支撑带中心，落在地面。</li>
-<li><strong>调色板</strong>　整理已有素材时保留源 UV 和贴图。新建或重配色时可为单件或系列自定义 PNG 调色板，也可复用 <code>pixpal.png</code>。以原画或设计配色为准，缺色时在副本上补色或另建调色板，避免改动其他模型使用的共享文件。将实际使用的调色板打包进母版，并随贴图版 FBX 提供。</li>
+<li><strong>调色板</strong>　整理已有素材时保留源 UV 和贴图。新建或重配色时，按单件或系列自定义 PNG 调色板，随素材包保存。以原画或设计配色为准，缺色时在副本上补色或另建调色板，避免改动其他模型使用的共享文件。将实际使用的调色板打包进母版，并随贴图版 FBX 提供。</li>
 <li><strong>颜色导出</strong>　按实际调色板尺寸定位像素中心，用 Closest 采样。合并网格前统一颜色 UV 层名，避免缺失的 UV 被补为 (0,0)。贴图版 <code>&lt;名字&gt;.fbx</code> 和顶点色版 <code>&lt;名字&gt;_vc.fbx</code> 使用同一套配色。按 §4.2 将调色板颜色按面角烘焙，木纹等细节贴图按每面平均色烘焙。在相同光照下对照两版和预览。</li>
 <li><strong>Roblox 原生模型</strong>（网格在 Roblox 上）：不转 FBX，每件一个 <code>.rbxm</code>，预览在 Studio 里拍；有物品图标的一起下载成 <code>&lt;名字&gt;_icon.png</code>，按名字和模型配对。</li>
 </ul>
