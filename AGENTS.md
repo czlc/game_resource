@@ -13,6 +13,9 @@
 
 ## Blender 建模
 
+- 从零构思生物、扩充图鉴或先看不同造型时，先用 [creature-concept-designer](blender-skills/.claude/skills/creature-concept-designer/SKILL.md)。可先交付标准姿势的斜前选稿，逐件检查小图辨识度、细节丰富度和构造难度，三视图记待补证。选定造型后沿用该稿补正侧背，按下文复审。给定造型直接还原时跳过创意选型。
+
+- 角色原画只采用 [§4.1.2 建模难度](conventions.html#concept-difficulty) 中的「低」或「较低」两档。新画、重设计和修订时，`concept-artist` 出图前逐件拆成基本体，按最难的必要部件筛选；`concept-analysis` 和 `concept-review` 按实际成图复核小图辨识度、部件间隙与难度。中等及以上先简化或换题，不能靠增加视图放行。单独记录难度依据与三视图结论，批量制作也逐件执行。单张概念图、旧稿衍生和补画同样先筛选。按[绿洲巨蝎复盘](conventions.html#concept-shape-risk)避开双指内扣、依赖狭缝或精确遮挡的造型，把替代形状写入出图说明。
 - 今后生成或修订角色原画一律按 [§4.1.1 标准姿势](conventions.html#concept-pose) 出图。人形默认 A 姿，四足自然站立，特殊体型先定静止姿势和支撑基准。单张设定图、三视图、斜视补图共用同一姿势，动作示意另列。审核时逐件核对标准姿势、正背镜像轮廓和各视图共同高度，局部修订后也要复核整套图。
 - 新角色或重新设计造型时，先按 [concept-artist](blender-skills/.claude/skills/concept-artist/SKILL.md) 出正面、侧面、背面三视图。视频先选取主视角、侧背结构和关键细节的参考帧，斜前图可作补充。已有三视图直接按 [concept-review](blender-skills/.claude/skills/concept-review/SKILL.md) 逐件审核，核对共同尺度、站姿、地面线、五官所在面和遮挡。结构矛盾先修图再复审，审核通过并经用户确认该版本后再建模。仅改动作或导出已有模型时不重走原画流程。
 - 建模使用本仓库的 Git 子模块 `blender-skills/`，以主仓库记录的版本为准。若尚未初始化，在仓库根目录运行 `git submodule update --init --recursive -- blender-skills`。若已有本地修改，先保护这些修改，不强制切换版本。
