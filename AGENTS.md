@@ -13,11 +13,13 @@
 
 ## Blender 建模
 
-- 从零构思生物、扩充图鉴或先看不同造型时，先用 [creature-concept-designer](blender-skills/.claude/skills/creature-concept-designer/SKILL.md)。可先交付标准姿势的斜前选稿，逐件检查小图辨识度、细节丰富度和构造难度，三视图记待补证。选定造型后沿用该稿补正侧背，按下文复审。给定造型直接还原时跳过创意选型。
+- 从零构思生物、扩充图鉴或先看不同造型时，先用 [creature-concept-designer](blender-skills/.claude/skills/creature-concept-designer/SKILL.md)。可先交付标准姿势的斜前选稿，逐件检查小图辨识度、细节丰富度和构造难度，其余视图记待补证。选定造型后保留斜前原稿，补正侧背，按下文复审。给定造型直接还原时跳过创意选型。
 
-- 角色原画只采用 [§4.1.2 建模难度](conventions.html#concept-difficulty) 中的「低」或「较低」两档。新画、重设计和修订时，`concept-artist` 出图前逐件拆成基本体，按最难的必要部件筛选；`concept-analysis` 和 `concept-review` 按实际成图复核小图辨识度、部件间隙与难度。中等及以上先简化或换题，不能靠增加视图放行。单独记录难度依据与三视图结论，批量制作也逐件执行。单张概念图、旧稿衍生和补画同样先筛选。按[绿洲巨蝎复盘](conventions.html#concept-shape-risk)避开双指内扣、依赖狭缝或精确遮挡的造型，把替代形状写入出图说明。
-- 今后生成或修订角色原画一律按 [§4.1.1 标准姿势](conventions.html#concept-pose) 出图。人形默认 A 姿，四足自然站立，特殊体型先定静止姿势和支撑基准。单张设定图、三视图、斜视补图共用同一姿势，动作示意另列。审核时逐件核对标准姿势、正背镜像轮廓和各视图共同高度，局部修订后也要复核整套图。
-- 新角色或重新设计造型时，先按 [concept-artist](blender-skills/.claude/skills/concept-artist/SKILL.md) 出正面、侧面、背面三视图。视频先选取主视角、侧背结构和关键细节的参考帧，斜前图可作补充。已有三视图直接按 [concept-review](blender-skills/.claude/skills/concept-review/SKILL.md) 逐件审核，核对共同尺度、站姿、地面线、五官所在面和遮挡。结构矛盾先修图再复审，审核通过并经用户确认该版本后再建模。仅改动作或导出已有模型时不重走原画流程。
+- 角色原画只采用 [§4.1.2 建模难度](conventions.html#concept-difficulty) 中的「低」或「较低」两档。新画、重设计和修订时，`concept-artist` 出图前逐件拆成基本体，按最难的必要部件筛选；`concept-analysis` 和 `concept-review` 按实际成图复核小图辨识度、部件间隙与难度。中等及以上先简化或换题，不能靠增加视图放行。单独记录难度依据与四视图结论，批量制作也逐件执行。单张概念图、旧稿衍生和补画同样先筛选。按[绿洲巨蝎复盘](conventions.html#concept-shape-risk)避开双指内扣、依赖狭缝或精确遮挡的造型，把替代形状写入出图说明。
+- 今后生成或修订角色原画一律按 [§4.1.1 标准姿势](conventions.html#concept-pose) 出图。人形默认 A 姿，四足自然站立，特殊体型先定静止姿势和支撑基准。单张设定图、四视图和补图共用同一姿势，动作示意另列。审核时逐件核对标准姿势、正背镜像轮廓和正交三面共同高度，局部修订后也要复核整套图。
+- 新角色或重设计按 [concept-artist](blender-skills/.claude/skills/concept-artist/SKILL.md) 准备[四视图](conventions.html#concept-views)。沿用选定的斜前稿（新画约 45°）定神态、体积和配色，正面、严格侧面、背面用同尺度平视正交图定尺寸与连接。视频先取多角度和细节帧。前后布局不明时补俯视，非对称且被遮挡时补另一侧。已有图先核对，只补缺项。
+- 按 [concept-review](blender-skills/.claude/skills/concept-review/SKILL.md) 逐件对照斜前原稿和正交三面，查五官、层次、遮挡与结构。视图有矛盾先修订复审，整套通过且用户确认该版本后再建模。仅选稿、审核或指定局部出图时按请求交付，标明缺失视图。仅改动作或导出已有模型时不重走原画流程。
+- 新设计或重做可动角色时，按 [§4.1.3 动作可行性](conventions.html#concept-motion) 和 [动作规划](blender-skills/.claude/skills/roblox-toy-style/references/motion-planning.md) 先定体型、移动和攻击方式，分清后续预留与本次交付。四视图确认后，用未绑定的灰模副本试摆跑步收展、攻击等关键姿势，检查过渡和复位后再细化。只制作用户指定的动作。
 - 建模使用本仓库的 Git 子模块 `blender-skills/`，以主仓库记录的版本为准。若尚未初始化，在仓库根目录运行 `git submodule update --init --recursive -- blender-skills`。若已有本地修改，先保护这些修改，不强制切换版本。
 - 新建或修改模型时，先读 [技能库工作流程](blender-skills/CLAUDE.md) 和 [blender-director](blender-skills/.claude/skills/blender-director/SKILL.md)，明确用途、尺度、面数预算和交付内容，再按任务选用专业技能。Roblox 玩具风角色同时使用 [roblox-toy-style](blender-skills/.claude/skills/roblox-toy-style/SKILL.md)。本节的技能名和 `references/` 路径均相对于 `blender-skills/.claude/skills/`，即使全局安装了同名技能，也读取这里的版本。资源库的单位、命名、调色板和导出约定以 `conventions.html` 及已有资产接口为准。
 - 有原画时，在操作 Blender 前按 `references/reference-image-match.md` 分析机位、轮廓、比例、配色与关键特征。先匹配相机和大体块，再细化结构、材质和灯光。分阶段通过 MCP 截图与原图同角度对照，修正后复查正面、两侧、背面和反向斜视。批量制作也要逐件检查。
